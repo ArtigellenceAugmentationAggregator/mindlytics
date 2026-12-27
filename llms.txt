@@ -5,7 +5,7 @@
 ## Key facts
 - Two moats: (1) podcast moment search with Read/Listen/Watch output and minutes filters; (2) Bloomscroll time-budget feed designer.
 - Positioning: "the only one that turns the moment into a plan." Related tools (Snipd, Flect AI, Tapesearch) stop at capture or timestamp; Mindlytics adds the plan layer.
-- Free at the core; Pro $9.99 one-time lifetime; Team $29/month; first 500 founding members lock 50% off for life.
+- Free today. Planned prices (reset 28 December 2026, nothing on sale yet): US$29 for one use of one app; US$39 a month for every app in the Library; teams US$35 a seat a month. No discounts; founding members get 10% extra for life.
 - 25 input languages (15 world + 10 Indian). Multimodal in and out. Browser-only; nothing stored; no ad trackers.
 - Honest-data policy: engagement counts shown only where a real public source exists, dated; income shown as ranges, never promises.
 - Sister product: https://tools.mindlytics.xyz — situation-first roadmap engine on the same underlying engine.

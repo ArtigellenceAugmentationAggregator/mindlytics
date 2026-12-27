@@ -119,7 +119,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
   <div class="key" aria-label="What the marks mean">
     <div><span class="st pre">In preview</span><p>Built in the new look, not yet public.</p></div>
     <div><span class="st old">Earlier build</span><p>Open on the current site. To be rebuilt.</p></div>
-    <div><span class="st plan">Planned</span><p>Not built yet. Say you are keen and it moves up.</p></div>
+    <div><span class="st plan">Planned</span><p>Not built yet. The price shown is the planned price.</p></div>
   </div>
 </section>
 
@@ -178,7 +178,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     </li>
     <li class="row" data-st="plan">
       <div class="job"><h3>How do I get from here to that income?</h3><p class="what"><b>Plot my path.</b> Your work, your hours and your goal in. Six checkpoints out, from week 1 to year 3.</p></div>
-      <div class="meta"><span class="st plan">Planned</span><span class="dt">Not built</span><span class="pr">Price not set</span><a class="lnk go" href="mailto:raj@artigellence.com?subject=I%27m%20keen%3A%20Plot%20my%20path">I'm keen</a></div>
+      <div class="meta"><span class="st plan">Planned</span><span class="dt">Not built</span><span class="pr">US$29 a use</span><a class="lnk go" href="mailto:raj@artigellence.com?subject=I%27m%20keen%3A%20Plot%20my%20path">I'm keen</a></div>
     </li>
   </ul>
 </section>
@@ -202,7 +202,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     </li>
     <li class="row" data-st="plan">
       <div class="job"><h3>Has someone already built my idea?</h3><p class="what"><b>Check my idea.</b> Who built it, who proved it and what they missed.</p></div>
-      <div class="meta"><span class="st plan">Planned</span><span class="dt">Not built</span><span class="pr">Price not set</span><a class="lnk go" href="mailto:raj@artigellence.com?subject=I%27m%20keen%3A%20Check%20my%20idea">I'm keen</a></div>
+      <div class="meta"><span class="st plan">Planned</span><span class="dt">Not built</span><span class="pr">US$29 a use</span><a class="lnk go" href="mailto:raj@artigellence.com?subject=I%27m%20keen%3A%20Check%20my%20idea">I'm keen</a></div>
     </li>
   </ul>
 </section>
@@ -238,9 +238,37 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     </li>
     <li class="row" data-st="plan">
       <div class="job"><h3>Can I just ask?</h3><p class="what"><b>Ask Mindlytics.</b> One question, one answer, with its sources.</p></div>
-      <div class="meta"><span class="st plan">Planned</span><span class="dt">Not built</span><span class="pr">Price not set</span><a class="lnk go" href="mailto:raj@artigellence.com?subject=I%27m%20keen%3A%20Ask%20Mindlytics">I'm keen</a></div>
+      <div class="meta"><span class="st plan">Planned</span><span class="dt">Not built</span><span class="pr">US$29 a use</span><a class="lnk go" href="mailto:raj@artigellence.com?subject=I%27m%20keen%3A%20Ask%20Mindlytics">I'm keen</a></div>
     </li>
   </ul>
+</section>
+
+<style>
+.prices{border-bottom:1px solid var(--line)}
+.prices .head{padding:56px 56px 28px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.prices h2{font-size:clamp(28px,3vw,38px);line-height:1.1}
+.prices .cells{display:flex;flex-wrap:wrap}
+.prices .cell{flex:1 1 240px;padding:30px 56px 32px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.prices .cell:last-child{border-right:0}
+.prices .cell b{font-family:var(--display);font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.02em}
+.prices .cell b small{font-family:var(--body);font-size:15px;font-weight:500;letter-spacing:0;color:var(--muted)}
+.prices .cell span{font-weight:600}
+.prices .cell p{color:var(--muted);font-size:15px}
+.prices .foot{padding:22px 56px 26px;border-top:1px solid var(--line);color:var(--muted);font-size:15px;max-width:none}
+.prices .foot b{color:var(--ink);font-weight:600}
+@media (max-width:760px){.prices .head{padding:44px 20px 22px}.prices .cell{padding:22px 20px;border-right:0;border-top:1px solid var(--line)}.prices .cell:first-child{border-top:0}.prices .foot{padding:20px}}
+</style>
+<section class="prices" id="prices">
+  <div class="head">
+    <span class="tag">Planned prices</span>
+    <h2>No discounts. 10% extra instead.</h2>
+  </div>
+  <div class="cells">
+    <div class="cell"><span>One app, one use</span><b>US$29</b><p>For example, one Check my idea report. Pay for 10, get 11.</p></div>
+    <div class="cell"><span>Library membership</span><b>US$39 <small>a month</small></b><p>Every app in the Library. Pay for a year, get 36 extra days.</p></div>
+    <div class="cell"><span>Team</span><b>US$35 <small>a seat, a month</small></b><p>The membership, for a team.</p></div>
+  </div>
+  <p class="foot"><b>These are planned prices.</b> Nothing is on sale yet. They apply from the day the first paid app opens. They are totals, and for buyers in Australia they include GST. Founding members get 10% extra on everything they buy, for life. <a class="lnk" href="mailto:raj@artigellence.com?subject=Founding%20member%20list">Join the founding list</a>.</p>
 </section>
 
 <style>
