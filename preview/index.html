@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Mindlytics preview</title>
 <meta name="claude:search" content="A working preview of the Mindlytics home page. Visitors enter where they are now, the hours they have and the income they want, then browse five doors: Stories, Income, Skills, Tools and AI Today. Light, editorial layout with serif headlines, thin rules, one accent colour and a path chart. Stories, prices and dates are placeholders in brackets.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -458,23 +459,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 
 </div>
 
-<style>
-.pv{position:fixed;left:14px;bottom:14px;z-index:5;background:var(--white);border:1px solid var(--ink);padding:10px 12px;display:flex;align-items:center;gap:10px;font-size:13px;box-shadow:4px 4px 0 rgba(14,27,46,.12)}
-.pv button{width:30px;height:30px;border-radius:50%;border:2px solid var(--white);outline:1px solid var(--line);cursor:pointer;padding:0}
-.pv button[aria-pressed="true"]{outline:2px solid var(--ink)}
-.pv{flex-wrap:wrap;max-width:calc(100vw - 28px)}
-.pv .sep{width:1px;align-self:stretch;background:var(--line)}
-.pv button.lg{width:auto;min-width:32px;height:32px;border-radius:2px;border:1px solid var(--line);outline:0;background:var(--white);color:var(--ink);padding:0 9px;font:inherit;font-size:13px}
-.pv button.lg[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff;outline:0}
-</style>
-<div class="pv" id="pv" role="group" aria-label="Preview only: accent colour">
-  <span>Preview only. Accent</span>
-  <button type="button" data-c="#B4232C" aria-pressed="true" aria-label="Ruby" style="background:#B4232C"></button>
-  <button type="button" data-c="#1E6FD0" aria-pressed="false" aria-label="Blue" style="background:#1E6FD0"></button>
-  <button type="button" data-c="#12805A" aria-pressed="false" aria-label="Green" style="background:#12805A"></button>
-  <button type="button" data-c="#946000" aria-pressed="false" aria-label="Sun gold" style="background:#946000"></button>
-</div>
-
 <script>
 (function () {
   "use strict";
@@ -535,27 +519,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     byId("keen-note").textContent = "Preview: votes are not saved yet.";
   });
 
-  /* Preview accent switch */
-  var sw = Array.prototype.slice.call(document.querySelectorAll("#pv button[data-c]"));
-  sw.forEach(function (b) {
-    b.addEventListener("click", function () {
-      document.documentElement.style.setProperty("--accent", b.getAttribute("data-c"));
-      sw.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
-    });
-  });
-
-  /* Preview logo switch */
-  var lg = Array.prototype.slice.call(document.querySelectorAll("#pv button[data-mk]"));
-  lg.forEach(function (b) {
-    b.addEventListener("click", function () {
-      lg.forEach(function (o) {
-        var on = o === b;
-        o.setAttribute("aria-pressed", on ? "true" : "false");
-        var el = byId(o.getAttribute("data-mk"));
-        if (el) { el.hidden = !on; }
-      });
-    });
-  });
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
