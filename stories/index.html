@@ -187,6 +187,25 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
   <div class="note" id="start-note" aria-live="polite"></div>
 </div>
 
+<style>
+.waysnote{padding:18px 56px;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted);box-shadow:inset 5px 0 0 #0B969C}
+.in3{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.in3 .w{flex:1 1 220px;display:flex;flex-direction:column;gap:3px;align-items:flex-start;font-size:15px}
+.in3 b{font-size:13px;font-weight:600;color:#0B969C}
+.in3 .sm{font-size:13px;color:var(--muted)}
+.result{border-bottom:1px solid var(--line)}
+.result .head{padding:44px 56px 24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.result h3{font-size:30px;line-height:1.12}
+.result .cells{display:flex;flex-wrap:wrap;border-top:1px solid var(--line)}
+.result .c{flex:1 1 190px;padding:24px 28px 28px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:6px;align-items:flex-start;font-size:15px}
+.result .c:last-child{border-right:0}
+.result .c:first-child{flex:1.4 1 260px;padding-left:56px;background:var(--white)}
+.result .c b{font-family:var(--display);font-weight:400;font-size:21px;letter-spacing:-.01em}
+.result .c span{color:var(--muted)}
+.result .c img{width:30px;height:30px}
+@media (max-width:820px){.waysnote{padding:16px 20px}.result .head{padding:36px 20px 20px}.result .c,.result .c:first-child{padding:20px;border-right:0;border-top:1px solid var(--line)}}
+</style>
+<div class="waysnote">Every story has three ways in: read it, watch or listen where a recording exists, and a free course that fits the work.</div>
 <ul class="list" id="people-list">
   <li class="story" data-start="office">
     <div class="top"><h3>Kayli Robles <small>26, Bellingham, Washington</small></h3><span class="src">Source: <a class="lnk" href="https://www.entrepreneur.com/side-hustle/at-age-26-she-helps-people-run-their-businesses-with-a-side-hustle-that-brings-in-2800-a-month" rel="noopener">Entrepreneur, 24 July 2026</a></span></div>
@@ -194,6 +213,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s1"><span class="where">Started from</span><p>An accounting job she lost without warning.</p></div>
       <div class="stop s2"><span class="where">What she did</span><p>Opened a bookkeeping firm on the side and earned a QuickBooks certification. She also works full time as a bookkeeping coach.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">About US$2,800 a month. About US$1,977 after expenses.</p><span class="kind">Revenue, and take-home after expenses.</span></div>
+    </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/at-age-26-she-helps-people-run-their-businesses-with-a-side-hustle-that-brings-in-2800-a-month" rel="noopener">Entrepreneur, 24 July 2026</a></div>
+      <div class="w"><b>Watch or listen</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/at-age-26-she-helps-people-run-their-businesses-with-a-side-hustle-that-brings-in-2800-a-month" rel="noopener">Listen on Entrepreneur</a><span class="sm">The article has a listen button.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">AI in Excel</a><span class="sm">Free course, on the Skills tab.</span></div>
     </div>
   </li>
   <li class="story" data-start="health">
@@ -203,6 +227,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s2"><span class="where">What she did</span><p>Launched a non-alcoholic sparkling drink in 2026. Used ChatGPT to research flavour houses, co-packers and distributors. Later left therapy to run it full time.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">About US$10,000 a month from Amazon sales.</p><span class="kind">Revenue. She says the business is not yet consistently profitable.</span></div>
     </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/this-54-year-old-left-her-full-time-therapist-job-to-focus-on-a-flavorful-side-hustle-making-10k-a-month-on-amazon-i-used-chatgpt" rel="noopener">Entrepreneur, 18 November 2026</a></div>
+      <div class="w"><b>Watch or listen</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/this-54-year-old-left-her-full-time-therapist-job-to-focus-on-a-flavorful-side-hustle-making-10k-a-month-on-amazon-i-used-chatgpt" rel="noopener">Listen on Entrepreneur</a><span class="sm">The article has a listen button.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">Prompt engineering</a><span class="sm">Free course, on the Skills tab.</span></div>
+    </div>
   </li>
   <li class="story" data-start="marketing">
     <div class="top"><h3>Lauren Mahurin <small>32, New York City</small></h3><span class="src">Source: <a class="lnk" href="https://www.entrepreneur.com/side-hustle/claude-was-my-first-employee-her-tasty-side-hustle-sold-out-fast-and-makes-15000-a-month" rel="noopener">Entrepreneur, 25 November 2026</a></span></div>
@@ -210,6 +239,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s1"><span class="where">Started from</span><p>A full-time marketing job at a media agency.</p></div>
       <div class="stop s2"><span class="where">What she did</span><p>Launched a soy sauce alternative, now stocked by more than 50 retailers. Uses Claude to run the back-end systems. Turned down a promotion and left her job.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">About US$15,000 a month.</p><span class="kind">Revenue. Margins vary, the source says.</span></div>
+    </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/claude-was-my-first-employee-her-tasty-side-hustle-sold-out-fast-and-makes-15000-a-month" rel="noopener">Entrepreneur, 25 November 2026</a></div>
+      <div class="w"><b>Watch or listen</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/claude-was-my-first-employee-her-tasty-side-hustle-sold-out-fast-and-makes-15000-a-month" rel="noopener">Listen on Entrepreneur</a><span class="sm">The article has a listen button.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">Generative AI for business</a><span class="sm">Free course, on the Skills tab.</span></div>
     </div>
   </li>
   <li class="story" data-start="marketing">
@@ -219,6 +253,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s2"><span class="where">What she did</span><p>Since 2022 she has written LinkedIn posts for executives. She took a LinkedIn course costing about US$150 and works with Canva and Notion.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">US$9,000 to US$12,000 a month.</p><span class="kind">Revenue, on top of her salary.</span></div>
     </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/i-turned-a-simple-observation-into-a-linkedin-based-side-hustle-that-makes-9000-to-12000-a-month" rel="noopener">Entrepreneur, 30 July 2026</a></div>
+      <div class="w"><b>Watch or listen</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/i-turned-a-simple-observation-into-a-linkedin-based-side-hustle-that-makes-9000-to-12000-a-month" rel="noopener">Listen on Entrepreneur</a><span class="sm">The article has a listen button.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">AI for content marketing</a><span class="sm">Free course, on the Skills tab.</span></div>
+    </div>
   </li>
   <li class="story" data-start="law">
     <div class="top"><h3>Jennifer Clinchy <small>Pacific Northwest, United States</small></h3><span class="src">Source: <a class="lnk" href="https://www.entrepreneur.com/side-hustle/my-resume-side-hustle-hit-250k-on-fiverr-and-400k-total-clinchy-career-consulting" rel="noopener">Entrepreneur, 29 April 2026</a></span></div>
@@ -226,6 +265,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s1"><span class="where">Started from</span><p>A government legal career. She was a hiring manager and legal counsel at the White House from 2010 to 2017, and still works as an attorney.</p></div>
       <div class="stop s2"><span class="where">What she did</span><p>In mid-2020 she began writing résumés, cover letters and LinkedIn profiles, mainly through Fiverr.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">About US$70,000 a year on average. Over US$400,000 in six years.</p><span class="kind">Revenue, on top of her job.</span></div>
+    </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/my-resume-side-hustle-hit-250k-on-fiverr-and-400k-total-clinchy-career-consulting" rel="noopener">Entrepreneur, 29 April 2026</a></div>
+      <div class="w"><b>Watch or listen</b><span class="sm">None found yet.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">Prompt engineering</a><span class="sm">Free course, on the Skills tab.</span></div>
     </div>
   </li>
   <li class="story" data-start="transport">
@@ -235,6 +279,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s2"><span class="where">What he did</span><p>Started a healthy meal delivery service with his wife in 2015, using $2,500 of savings. Left UPS in 2017.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">About $4,000 a month at first, then $20,000 to $30,000 a month. Seven figures a year by 2022.</p><span class="kind">Revenue. The source does not name the currency.</span></div>
     </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/the-flavorful-side-hustle-he-started-while-working-at-ups-made-30k-a-month" rel="noopener">Entrepreneur, 16 October 2026</a></div>
+      <div class="w"><b>Watch or listen</b><a class="lnk" href="https://www.entrepreneur.com/side-hustle/the-flavorful-side-hustle-he-started-while-working-at-ups-made-30k-a-month" rel="noopener">Listen on Entrepreneur</a><span class="sm">The article has a listen button.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">Generative AI for business</a><span class="sm">Free course, on the Skills tab.</span></div>
+    </div>
   </li>
   <li class="story" data-start="defence">
     <div class="top"><h3>Monalisa Escobedo <small>38, Chula Vista, California</small></h3><span class="src">Source: <a class="lnk" href="https://www.entrepreneur.com/building-a-business/im-in-the-navy-and-have-a-side-hustle-making-8000-to-11000-a-month-poplin" rel="noopener">Entrepreneur</a>. The page shows no date. Read 28 December 2026.</span></div>
@@ -242,6 +291,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s1"><span class="where">Started from</span><p>Service in the US Navy as a personnel specialist.</p></div>
       <div class="stop s2"><span class="where">What she did</span><p>From April 2025 she has washed, dried and folded laundry for customers through the Poplin app, with two machines at home.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">US$8,000 to US$11,000 a month.</p><span class="kind">The source does not say if this is revenue or profit.</span></div>
+    </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.entrepreneur.com/building-a-business/im-in-the-navy-and-have-a-side-hustle-making-8000-to-11000-a-month-poplin" rel="noopener">Entrepreneur</a></div>
+      <div class="w"><b>Watch or listen</b><span class="sm">None found yet.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">AI agents</a><span class="sm">Free course, on the Skills tab.</span></div>
     </div>
   </li>
   <li class="story" data-start="student">
@@ -251,6 +305,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s2"><span class="where">What he did</span><p>Taught himself AI art in late 2022. Sells character art on Fiverr, made with Stable Diffusion.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">"$500-plus" a week.</p><span class="kind">An Australian report. It does not say if this is revenue or profit.</span></div>
     </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://au.finance.yahoo.com/news/side-hustles-creative-way-aussie-is-earning-an-extra-500-a-week-000149500.html" rel="noopener">Yahoo Finance Australia, 8 May 2023</a></div>
+      <div class="w"><b>Watch or listen</b><span class="sm">None found yet.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">Image and video AI</a><span class="sm">Free course, on the Skills tab.</span></div>
+    </div>
   </li>
   <li class="story" data-start="hospitality">
     <div class="top"><h3>Morgan Eckroth <small>24</small></h3><span class="src">Source: <a class="lnk" href="https://www.cnbc.com/2023/05/11/barista-lucrative-tiktok-side-hustle-makes-more-than-day-job.html" rel="noopener">CNBC Make It, 11 May 2023</a></span></div>
@@ -259,6 +318,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s2"><span class="where">What she did</span><p>Posts coffee videos on TikTok, Instagram and YouTube, about eight hours a week. She also works in marketing for a coffee brand.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">Up to US$9,000 a month from the videos.</p><span class="kind">Revenue from ads, brand deals and merchandise. CNBC says it reviewed documents.</span></div>
     </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.cnbc.com/2023/05/11/barista-lucrative-tiktok-side-hustle-makes-more-than-day-job.html" rel="noopener">CNBC Make It, 11 May 2023</a></div>
+      <div class="w"><b>Watch or listen</b><a class="lnk" href="https://www.cnbc.com/video/2023/03/29/us-barista-champion-morgan-eckroth.html" rel="noopener">Watch on CNBC, 29 March 2023</a><a class="lnk" href="https://imbibemagazine.com/podcast/episode-117-coffee-talk-with-morgan-eckroth/" rel="noopener">Listen: Imbibe podcast, episode 117</a></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">AI for content marketing</a><span class="sm">Free course, on the Skills tab.</span></div>
+    </div>
   </li>
   <li class="story" data-start="teaching">
     <div class="top"><h3>Ashley Alicea <small>33, New York City</small></h3><span class="src">Source: <a class="lnk" href="https://www.cnbc.com/make-it/2026/03/19/nyc-teacher-side-hustle-pay-off-student-debt.html" rel="noopener">CNBC Make It, 19 March 2026</a></span></div>
@@ -266,6 +330,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
       <div class="stop s1"><span class="where">Started from</span><p>A preschool teaching job paying about US$50,000 a year.</p></div>
       <div class="stop s2"><span class="where">What she did</span><p>Moved to a charter school in 2024. Finished a master's in mental health counselling in 2025 and now counsels online, up to eight hours a week.</p></div>
       <div class="stop s3"><span class="where">Reported income</span><p class="big">About US$90,000 a year from teaching, plus US$55 an hour from counselling.</p><span class="kind">Pay before tax.</span></div>
+    </div>
+    <div class="in3">
+      <div class="w"><b>Read</b><a class="lnk" href="https://www.cnbc.com/make-it/2026/03/19/nyc-teacher-side-hustle-pay-off-student-debt.html" rel="noopener">CNBC Make It, 19 March 2026</a></div>
+      <div class="w"><b>Watch or listen</b><span class="sm">None found yet.</span></div>
+      <div class="w"><b>Learn</b><a class="lnk" href="../skills/#skills">Generative AI for business</a><span class="sm">Free course, on the Skills tab.</span></div>
     </div>
   </li>
 </ul>
@@ -360,7 +429,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     <span class="tag">Podcast recall</span>
     <h2>The story you heard and lost</h2>
     <span class="st plan">Planned</span>
-    <p class="muted">You heard a line in a podcast on a run or a drive, and it is gone. Describe what you remember. Podcast recall finds the episode and the moment.</p>
+    <p class="muted">There are about 4.7 million podcasts and 166 million episodes, by the Podcast Index count <a class="lnk" href="https://libsyn.com/blog/?p=17714" rel="noopener">reported by Libsyn in September 2026</a>. You remember one line.</p>
+    <p class="muted">Describe what you remember. Podcast recall finds the episode and the moment.</p>
     <p class="muted">The earlier version on this site showed one sample result. A real search is planned. The form is here so you can see how it will work.</p>
     <p class="muted">Planned next: the moment you find becomes a plan with six checkpoints, on the <a class="lnk" href="../income/#pinpoint">Income tab</a>.</p>
   </div>
@@ -373,6 +443,20 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     <div class="note" id="recall-note" aria-live="polite"></div>
   </form>
 </section>
+<div class="result" id="recall-result">
+  <div class="head">
+    <span class="tag">What a result will give you</span>
+    <h3>Others stop at the timestamp. We start there.</h3>
+    <span class="st plan">Planned</span>
+  </div>
+  <div class="cells">
+    <div class="c"><img src="../marks/podcast-recall.svg" alt="" width="30" height="30"><b>The moment</b><span>The show, the episode and the minute it was said. To read, hear or watch, in the time you have.</span></div>
+    <div class="c"><img src="../marks/income.svg" alt="" width="30" height="30"><b>The income angle</b><span>What that idea pays, from sourced stories.</span><a class="lnk" href="../income/">Income</a></div>
+    <div class="c"><img src="../marks/tools.svg" alt="" width="30" height="30"><b>The tools</b><span>What you would need to try it.</span><a class="lnk" href="../library/#tools">Tools shelf</a></div>
+    <div class="c"><img src="../marks/skills.svg" alt="" width="30" height="30"><b>The skill</b><span>A free course to learn it.</span><a class="lnk" href="../skills/">Skills</a></div>
+    <div class="c"><img src="../marks/stories.svg" alt="" width="30" height="30"><b>The story</b><span>Someone who did it.</span><a class="lnk" href="#people">Stories</a></div>
+  </div>
+</div>
 <section class="wl" id="waitlist" data-keen="podcast-recall">
   <div class="txt">
     <span class="tag">Founding list</span>
