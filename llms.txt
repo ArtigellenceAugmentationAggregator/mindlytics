@@ -9,7 +9,7 @@ Last updated: 28 December 2026.
 - [Start here](https://mindlytics.xyz/start-here/): Mindlytics in three minutes, and a plain list of what is live and what is planned.
 - [Stories](https://mindlytics.xyz/stories/): ten sourced stories of people, and six company stories. Every figure links to its source.
 - [Income](https://mindlytics.xyz/income/): the ten reported incomes side by side, eight kinds of work, and eleven sample plans.
-- [Skills](https://mindlytics.xyz/skills/): twelve skills, one course each, with the provider's stated length, level and cost.
+- [Skills](https://mindlytics.xyz/skills/): twelve skills on three paths (everyone with no code, office and business, makers and builders), thirteen checked courses with the provider's stated length, level and cost, and a time picker that shows which fit.
 - [The Library](https://mindlytics.xyz/library/): every app and its status.
 
 ## What is live and what is planned

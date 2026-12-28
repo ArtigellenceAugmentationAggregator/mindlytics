@@ -407,7 +407,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 <section class="sec next" id="next">
   <span class="tag">Next stop</span>
   <h2>Learn the next skill</h2>
-  <p class="muted" style="max-width:540px">The Skills tab lists twelve skills, each with one checked course and the time it takes.</p>
+  <p class="muted" style="max-width:540px">The Skills tab has three paths of checked courses. Pick the time you have and see what fits.</p>
   <div class="acts">
     <a class="btn fill" href="../skills/">Open the Skills tab</a>
     <a class="btn" href="../start-here/">Start here</a>
@@ -486,6 +486,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     chipsEl.appendChild(b);
   });
   showPlan(plans[plans.length - 1]);
+  var wanted = new URLSearchParams(window.location.search).get("plan");
+  if (wanted) { plans.forEach(function (p) { if (p.id === wanted) { showPlan(p); } }); }
   Array.prototype.forEach.call(document.querySelectorAll("[data-plan]"), function (a) {
     a.addEventListener("click", function () {
       var id = a.getAttribute("data-plan");
