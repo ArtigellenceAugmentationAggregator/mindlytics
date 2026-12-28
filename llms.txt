@@ -10,6 +10,7 @@ Last updated: 28 December 2026.
 - [Stories](https://mindlytics.xyz/stories/): ten sourced stories of people, and six company stories. Every figure links to its source.
 - [Income](https://mindlytics.xyz/income/): the ten reported incomes side by side, eight kinds of work, and eleven sample plans.
 - [Skills](https://mindlytics.xyz/skills/): twelve skills on three paths (everyone with no code, office and business, makers and builders), thirteen checked courses with the provider's stated length, level and cost, and a time picker that shows which fit.
+- [Tools](https://mindlytics.xyz/tools/): 47 tools named in the stories and sample plans, each with where you can start and the first paid step, as shown on the tool's own page on 28 December 2026.
 - [The Library](https://mindlytics.xyz/library/): every app and its status.
 
 ## What is live and what is planned

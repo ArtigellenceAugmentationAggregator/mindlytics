@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mindlytics.xyz/tools/">
+<title>Tools | Mindlytics</title>
+<meta name="description" content="Borrow a stack: 47 tools named in real stories and sample plans, each with where you can start free and what the first paid step costs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<style>
+/* Same signature as the home page: framed column, hairline rails, one accent. This page's own element is the time bar: each course drawn to its stated length. */
+:root{color-scheme:light;--paper:#F2F5F8;--panel:#E7ECF2;--white:#FFFFFF;--ink:#0E1B2E;--muted:#4A5A72;--line:rgba(14,27,46,.15);--night:#0C1524;--accent:#B4232C;--you:var(--accent);--story:#5F6E86;--income:#8A6200;--sun:#F2B10C;--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--label:"Michroma","Eurostile","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+p{margin:0}
+.frame{max-width:1180px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.sec{padding:76px 56px;border-bottom:1px solid var(--line)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--accent)}
+.tag::before{content:"";width:7px;height:7px;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn[hidden]{display:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.muted{color:var(--muted)}
+.lnk{color:var(--accent);text-underline-offset:4px}
+/* Status marks: what exists and what is planned */
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.st.pre{color:var(--accent)}.st.pre::before{background:currentColor}
+.st.old{color:var(--story)}.st.old::before{background:currentColor}
+.st.plan{color:var(--income)}
+@media (max-width:760px){.sec{padding:48px 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.hmark{display:block;width:56px;height:56px;flex:0 0 auto}
+.hm{display:flex;align-items:center;gap:12px}
+.hm img{width:34px;height:34px;flex:0 0 34px}
+.wl{position:relative;display:flex;flex-wrap:wrap;background:var(--white);border-bottom:1px solid var(--line)}
+.wl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.wl .txt{flex:1 1 320px;padding:60px 56px 52px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wl h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.wl form{flex:1.2 1 420px;min-width:0;padding:60px 56px 52px;display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--line)}
+.wl .row2{display:flex;flex-wrap:wrap;gap:12px}
+.wl .f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.wl label{font-size:14px;font-weight:600}
+.wl input,.wl select{height:48px;width:100%;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.wl .note{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}.wl .txt{padding:44px 20px 12px}.wl form{padding:16px 20px 44px;border-left:0}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
+<div class="frame">
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 56px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:76px;height:38px;display:block}
+.brand span{font-family:var(--display);font-size:29px;font-weight:560;letter-spacing:-.025em}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--accent)}
+.bar nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.doors{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.doors a{flex:1 1 120px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 12px;border-right:1px solid var(--line);font-weight:600;font-size:16px;text-decoration:none}
+.doors a:last-child{border-right:0}
+.doors a:hover{background:var(--white);color:var(--accent)}
+.doors a[aria-current="page"]{background:var(--ink);color:#fff}
+@media (max-width:760px){.bar{padding:14px 20px}}
+</style>
+<header class="bar">
+  <a class="brand" href="../" aria-label="Mindlytics home">
+    <svg viewBox="0 0 76 38" aria-hidden="true"><path d="M3.69 34.58 L4.85 33.25 L6.05 31.95 L7.29 30.68 L8.55 29.45 L9.84 28.25 L11.16 27.07 L12.50 25.93 L13.85 24.81 L15.23 23.71 L16.62 22.64 L18.02 21.58 L19.43 20.54 L20.85 19.51 L22.28 18.50 L23.71 17.50 L25.14 16.50 L26.57 15.51 L28.00 14.51 L29.43 13.52 L30.85 12.52 L32.27 11.51 L33.68 10.49 L34.66 9.43 L35.16 8.07 L35.10 6.63 L34.49 5.32 L33.43 4.34 L32.07 3.84 L30.63 3.90 L29.32 4.51 L27.87 5.60 L26.44 6.74 L25.05 7.90 L23.69 9.11 L22.36 10.34 L21.06 11.60 L19.78 12.88 L18.52 14.19 L17.29 15.51 L16.08 16.86 L14.89 18.21 L13.71 19.58 L12.55 20.95 L11.40 22.34 L10.26 23.72 L9.13 25.11 L8.00 26.51 L6.87 27.90 L5.74 29.29 L4.60 30.67 L3.46 32.05 L2.31 33.42 L2.14 33.73 L2.10 34.07 L2.20 34.41 L2.42 34.69 L2.73 34.86 L3.07 34.90 L3.41 34.80 Z" fill="#0B969C" fill-opacity="0.93"/><path d="M27.97 6.38 L27.70 7.26 L27.43 8.14 L27.17 9.02 L26.93 9.90 L26.68 10.79 L26.45 11.68 L26.22 12.57 L26.01 13.46 L25.80 14.35 L25.60 15.24 L25.40 16.14 L25.22 17.04 L25.04 17.93 L24.87 18.84 L24.71 19.74 L24.56 20.64 L24.42 21.55 L24.28 22.46 L24.16 23.36 L24.04 24.28 L23.92 25.19 L23.82 26.10 L23.95 27.54 L24.62 28.82 L25.72 29.75 L27.10 30.18 L28.54 30.05 L29.82 29.38 L30.75 28.28 L31.18 26.90 L31.27 26.05 L31.38 25.20 L31.49 24.36 L31.61 23.52 L31.73 22.68 L31.87 21.84 L32.01 21.00 L32.15 20.16 L32.31 19.33 L32.47 18.49 L32.65 17.66 L32.82 16.83 L33.01 16.00 L33.20 15.18 L33.41 14.35 L33.61 13.53 L33.83 12.71 L34.05 11.89 L34.29 11.07 L34.53 10.25 L34.77 9.43 L35.03 8.62 L35.19 7.18 L34.78 5.80 L33.88 4.67 L32.62 3.97 L31.18 3.81 L29.80 4.22 L28.67 5.12 Z" fill="#57B893" fill-opacity="0.93"/><path d="M29.52 29.24 L30.51 28.52 L31.50 27.81 L32.50 27.12 L33.50 26.43 L34.52 25.76 L35.53 25.10 L36.56 24.45 L37.59 23.82 L38.63 23.19 L39.67 22.57 L40.72 21.96 L41.77 21.37 L42.83 20.78 L43.89 20.20 L44.96 19.63 L46.04 19.07 L47.11 18.51 L48.20 17.97 L49.28 17.43 L50.37 16.89 L51.47 16.37 L52.57 15.85 L53.73 15.00 L54.48 13.76 L54.70 12.33 L54.35 10.93 L53.50 9.77 L52.26 9.02 L50.83 8.80 L49.43 9.15 L48.27 9.70 L47.12 10.26 L45.98 10.84 L44.84 11.43 L43.71 12.03 L42.59 12.64 L41.48 13.26 L40.37 13.90 L39.27 14.54 L38.17 15.20 L37.08 15.86 L36.00 16.54 L34.92 17.22 L33.85 17.91 L32.79 18.62 L31.73 19.33 L30.67 20.05 L29.63 20.78 L28.58 21.51 L27.54 22.25 L26.51 23.01 L25.48 23.76 L24.58 24.75 L24.13 26.00 L24.20 27.32 L24.76 28.52 L25.75 29.42 L27.00 29.87 L28.32 29.80 Z" fill="#2F86D2" fill-opacity="0.93"/><path d="M47.49 11.32 L47.22 12.13 L46.96 12.94 L46.71 13.76 L46.47 14.57 L46.23 15.39 L46.00 16.21 L45.77 17.03 L45.56 17.85 L45.35 18.67 L45.15 19.50 L44.96 20.33 L44.77 21.15 L44.59 21.99 L44.42 22.82 L44.26 23.65 L44.10 24.49 L43.96 25.33 L43.81 26.16 L43.68 27.01 L43.56 27.85 L43.44 28.69 L43.33 29.54 L43.43 30.98 L44.08 32.27 L45.17 33.22 L46.54 33.67 L47.98 33.57 L49.27 32.92 L50.22 31.83 L50.67 30.46 L50.77 29.68 L50.88 28.90 L51.00 28.13 L51.12 27.35 L51.25 26.58 L51.38 25.81 L51.53 25.04 L51.68 24.27 L51.83 23.50 L52.00 22.74 L52.17 21.97 L52.35 21.21 L52.53 20.45 L52.72 19.69 L52.92 18.94 L53.13 18.18 L53.34 17.43 L53.56 16.67 L53.79 15.92 L54.02 15.17 L54.26 14.43 L54.51 13.68 L54.69 12.25 L54.31 10.85 L53.43 9.71 L52.18 8.99 L50.75 8.81 L49.35 9.19 L48.21 10.07 Z" fill="#6A63C2" fill-opacity="0.93"/><path d="M49.23 32.58 L50.09 31.82 L50.94 31.04 L51.79 30.26 L52.62 29.47 L53.45 28.67 L54.29 27.87 L55.12 27.06 L55.95 26.25 L56.79 25.45 L57.64 24.64 L58.49 23.85 L59.35 23.06 L60.23 22.28 L61.12 21.52 L62.03 20.77 L62.95 20.04 L63.88 19.33 L64.84 18.65 L65.82 17.99 L66.81 17.36 L67.83 16.77 L68.87 16.21 L69.11 16.02 L69.26 15.75 L69.30 15.44 L69.21 15.13 L69.02 14.89 L68.75 14.74 L68.44 14.70 L68.13 14.79 L67.07 15.33 L65.99 15.85 L64.91 16.36 L63.82 16.86 L62.73 17.36 L61.64 17.85 L60.54 18.34 L59.44 18.84 L58.34 19.34 L57.24 19.84 L56.14 20.36 L55.05 20.89 L53.96 21.44 L52.88 22.01 L51.81 22.59 L50.75 23.20 L49.71 23.83 L48.68 24.49 L47.67 25.18 L46.68 25.89 L45.71 26.64 L44.77 27.42 L43.96 28.47 L43.60 29.75 L43.77 31.07 L44.42 32.23 L45.47 33.04 L46.75 33.40 L48.07 33.23 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="69.2" cy="7.2" r="4.5" fill="#DE302C"/></svg>
+    <span>Mindlytics</span></a>
+  <nav aria-label="Main">
+    <a href="../#about">About</a>
+    <a href="../library/">The Library</a>
+    <a href="../start-here/">Start here</a>
+    <a class="btn fill" href="../#ask" style="min-height:44px;padding:0 20px" aria-label="Ask Mindlytics">Ask</a>
+  </nav>
+</header>
+<nav class="doors" aria-label="Five doors">
+  <a class="t1" href="../stories/"><img src="../marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="../income/"><img src="../marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="../skills/"><img src="../marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="./" aria-current="page"><img src="../marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="../#doors"><img src="../marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
+</nav>
+
+<style>
+.kopen{display:flex;flex-wrap:wrap;gap:40px 64px;padding-top:64px;align-items:flex-end}
+.kopen .copy{flex:1 1 440px;max-width:600px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.kopen h1{font-size:clamp(44px,5.6vw,76px);line-height:1;letter-spacing:-.03em;font-weight:350}
+.kopen .lede{font-size:20px;color:var(--muted);max-width:30em}
+.kopen .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.kopen .art{flex:1 1 380px;min-width:0}
+.kopen .art svg{width:100%;height:auto;display:block}
+.bhead{padding:56px 56px 30px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.bhead h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.bhead p{max-width:44em}
+.jpick{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.jpick button{min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:2px;background:var(--white);color:var(--ink);font:inherit;font-size:15px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+.jpick button i{width:10px;height:10px;border-radius:50%;background:var(--jc,var(--ink));display:block}
+.jpick button:hover{border-color:var(--ink)}
+.jpick button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.jline{width:100%;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;font-size:15px}
+.jline #job-note{font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);align-items:center}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.key i{width:22px;height:9px;border-radius:2px;display:block;border:1px solid var(--muted)}
+.key .k1{background:var(--muted)}
+.key .k2{border-width:2px}
+.key .k3{border-style:dashed}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));border-bottom:1px solid var(--line)}
+.tool{padding:26px 30px 26px 36px;border-right:1px solid var(--line);border-top:1px solid var(--line);margin-top:-1px;box-shadow:inset 5px 0 0 var(--jc);display:flex;flex-direction:column;gap:9px;scroll-margin-top:20px}
+.tool[hidden]{display:none}
+.tool:target{background:var(--white)}
+.tool .th{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.tool h3{font-size:25px;line-height:1.15}
+.tool .jt{font-family:var(--label);font-size:10px;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.rail{display:flex;gap:4px;align-items:center;margin-top:2px}
+.rail i{flex:0 0 46px;height:11px;border-radius:2px;border:1px solid rgba(14,27,46,.22);display:block;box-sizing:border-box}
+.rail i.on{background:var(--jc);border-color:var(--jc)}
+.rail i.nx{border:2.5px solid var(--jc)}
+.rail b{width:11px;height:11px;border-radius:50%;border:2.5px solid var(--jc);display:block;box-sizing:border-box;margin-left:4px}
+.rail.q i{border-style:dashed}
+.rail.fee i{flex:0 0 146px;border:1px solid var(--jc);background:repeating-linear-gradient(135deg,var(--jc) 0 3px,transparent 3px 8px)}
+.tool .rl{font-weight:600;font-size:15px}
+.tool .s1{font-size:15px;color:var(--muted)}
+.tool .used,.tool .src{font-size:14px;color:var(--muted)}
+.tool .used b{font-weight:600;color:var(--ink)}
+.tool .src{margin-top:auto;padding-top:6px}
+.stacks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));border-bottom:1px solid var(--line)}
+.stack{padding:28px 30px 30px 36px;border-right:1px solid var(--line);border-top:1px solid var(--line);margin-top:-1px;display:flex;flex-direction:column;gap:9px;align-items:flex-start}
+.stack .k{font-size:13px;font-weight:600;color:var(--muted)}
+.stack h3{font-size:27px;line-height:1.12}
+.stack .muted{font-size:15px}
+.tcs{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 8px}
+.tc{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:2px;background:var(--white);font-size:14px;font-weight:500;color:var(--ink);text-decoration:none}
+.tc::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--jc)}
+.tc:hover{border-color:var(--ink)}
+.stnote{padding:18px 56px;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.idea{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.idea .txt{flex:1 1 380px;padding:56px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;border-right:1px solid var(--line)}
+.idea h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.idea .side{flex:1 1 320px;padding:56px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;background:var(--white)}
+.idea .side b{font-family:var(--display);font-weight:400;font-size:24px}
+@media (max-width:820px){.bhead{padding:44px 20px 24px}.tool,.stack{padding:22px 20px 24px 24px;border-right:0}.stnote{padding:16px 20px}.idea .txt,.idea .side{padding:40px 20px;border-right:0}}
+</style>
+<section class="sec kopen" id="top">
+  <div class="copy">
+    <img class="hmark" src="../marks/tools.svg" alt="" width="56" height="56">
+    <span class="tag">Tools</span>
+    <h1>Borrow a stack that already works</h1>
+    <p class="lede">The tools named in our stories and sample plans, with what each one costs to start. Nothing is listed unless a person or a plan uses it.</p>
+    <div class="acts">
+      <a class="btn fill" href="#jobs">Pick a job</a>
+      <a class="btn" href="#listen" id="listen-jump" hidden>Listen instead</a>
+      <span class="muted">47 tools · 38 checked at source · 28 December 2026</span>
+    </div>
+  </div>
+  <div class="art"><svg viewBox="0 0 560 280" role="img" aria-label="Three layers stacked on top of each other, each holding a few tools."><path d="M98.97 228.70 L104.08 227.67 L109.16 226.74 L114.35 225.88 L119.63 225.09 L125.00 224.36 L130.47 223.70 L136.03 223.11 L141.67 222.57 L147.39 222.09 L153.19 221.67 L159.06 221.30 L165.01 220.98 L171.02 220.71 L177.10 220.49 L183.23 220.31 L189.43 220.17 L195.68 220.07 L201.98 220.00 L208.32 219.97 L214.72 219.96 L221.15 219.99 L227.62 220.04 L234.13 220.11 L240.67 220.20 L247.24 220.31 L253.83 220.43 L260.45 220.56 L267.09 220.70 L273.74 220.85 L280.41 221.00 L287.09 221.15 L293.78 221.29 L300.48 221.43 L307.17 221.57 L313.87 221.69 L320.56 221.80 L327.25 221.89 L333.92 221.96 L340.59 222.01 L347.23 222.04 L353.87 222.03 L360.48 222.00 L367.07 221.93 L373.63 221.83 L380.16 221.68 L386.66 221.50 L393.13 221.26 L399.56 220.98 L405.96 220.65 L412.31 220.26 L418.61 219.82 L424.87 219.32 L431.08 218.75 L437.24 218.11 L443.34 217.41 L449.38 216.63 L455.37 215.77 L461.29 214.83 L467.15 213.82 L472.82 212.73 L478.24 210.53 L482.41 206.43 L484.69 201.04 L484.73 195.18 L482.53 189.76 L478.43 185.59 L473.04 183.31 L467.18 183.27 L461.77 184.30 L456.38 185.24 L450.91 186.10 L445.35 186.90 L439.70 187.63 L433.97 188.29 L428.17 188.89 L422.30 189.43 L416.35 189.91 L410.34 190.33 L404.27 190.70 L398.13 191.02 L391.94 191.29 L385.70 191.51 L379.40 191.69 L373.06 191.83 L366.67 191.93 L360.25 192.00 L353.78 192.03 L347.28 192.04 L340.75 192.01 L334.20 191.96 L327.61 191.89 L321.01 191.80 L314.38 191.69 L307.74 191.57 L301.09 191.44 L294.43 191.30 L287.76 191.15 L281.09 191.00 L274.41 190.85 L267.74 190.71 L261.07 190.57 L254.41 190.43 L247.76 190.31 L241.12 190.20 L234.50 190.11 L227.90 190.04 L221.32 189.99 L214.77 189.96 L208.24 189.97 L201.74 190.00 L195.27 190.07 L188.85 190.17 L182.45 190.32 L176.10 190.50 L169.80 190.74 L163.53 191.02 L157.32 191.35 L151.16 191.74 L145.05 192.18 L139.00 192.69 L133.01 193.26 L127.08 193.90 L121.21 194.60 L115.40 195.39 L109.67 196.25 L104.00 197.19 L98.41 198.21 L93.03 199.30 L87.63 201.55 L83.50 205.70 L81.28 211.11 L81.30 216.97 L83.55 222.37 L87.70 226.50 L93.11 228.72 Z" fill="#0B969C" fill-opacity="0.93"/><circle cx="144.2" cy="207.3" r="7.5" fill="#fff"/><circle cx="245.6" cy="205.3" r="7.5" fill="#fff"/><circle cx="331.0" cy="206.9" r="7.5" fill="#fff"/><path d="M98.97 172.70 L104.08 171.67 L109.16 170.74 L114.35 169.88 L119.63 169.09 L125.00 168.36 L130.47 167.70 L136.03 167.11 L141.67 166.57 L147.39 166.09 L153.19 165.67 L159.06 165.30 L165.01 164.98 L171.02 164.71 L177.10 164.49 L183.23 164.31 L189.43 164.17 L195.68 164.07 L201.98 164.00 L208.32 163.97 L214.72 163.96 L221.15 163.99 L227.62 164.04 L234.13 164.11 L240.67 164.20 L247.24 164.31 L253.83 164.43 L260.45 164.56 L267.09 164.70 L273.74 164.85 L280.41 165.00 L287.09 165.15 L293.78 165.29 L300.48 165.43 L307.17 165.57 L313.87 165.69 L320.56 165.80 L327.25 165.89 L333.92 165.96 L340.59 166.01 L347.23 166.04 L353.87 166.03 L360.48 166.00 L367.07 165.93 L373.63 165.83 L380.16 165.68 L386.66 165.50 L393.13 165.26 L399.56 164.98 L405.96 164.65 L412.31 164.26 L418.61 163.82 L424.87 163.32 L431.08 162.75 L437.24 162.11 L443.34 161.41 L449.38 160.63 L455.37 159.77 L461.29 158.83 L467.15 157.82 L472.82 156.73 L478.24 154.53 L482.41 150.43 L484.69 145.04 L484.73 139.18 L482.53 133.76 L478.43 129.59 L473.04 127.31 L467.18 127.27 L461.77 128.30 L456.38 129.24 L450.91 130.10 L445.35 130.90 L439.70 131.63 L433.97 132.29 L428.17 132.89 L422.30 133.43 L416.35 133.91 L410.34 134.33 L404.27 134.70 L398.13 135.02 L391.94 135.29 L385.70 135.51 L379.40 135.69 L373.06 135.83 L366.67 135.93 L360.25 136.00 L353.78 136.03 L347.28 136.04 L340.75 136.01 L334.20 135.96 L327.61 135.89 L321.01 135.80 L314.38 135.69 L307.74 135.57 L301.09 135.44 L294.43 135.30 L287.76 135.15 L281.09 135.00 L274.41 134.85 L267.74 134.71 L261.07 134.57 L254.41 134.43 L247.76 134.31 L241.12 134.20 L234.50 134.11 L227.90 134.04 L221.32 133.99 L214.77 133.96 L208.24 133.97 L201.74 134.00 L195.27 134.07 L188.85 134.17 L182.45 134.32 L176.10 134.50 L169.80 134.74 L163.53 135.02 L157.32 135.35 L151.16 135.74 L145.05 136.18 L139.00 136.69 L133.01 137.26 L127.08 137.90 L121.21 138.60 L115.40 139.39 L109.67 140.25 L104.00 141.19 L98.41 142.21 L93.03 143.30 L87.63 145.55 L83.50 149.70 L81.28 155.11 L81.30 160.97 L83.55 166.37 L87.70 170.50 L93.11 172.72 Z" fill="#2F86D2" fill-opacity="0.93"/><circle cx="183.3" cy="149.3" r="7.5" fill="#fff"/><circle cx="299.0" cy="150.4" r="7.5" fill="#fff"/><circle cx="403.7" cy="149.8" r="7.5" fill="#fff"/><path d="M98.97 116.70 L104.08 115.67 L109.16 114.74 L114.35 113.88 L119.63 113.09 L125.00 112.36 L130.47 111.70 L136.03 111.11 L141.67 110.57 L147.39 110.09 L153.19 109.67 L159.06 109.30 L165.01 108.98 L171.02 108.71 L177.10 108.49 L183.23 108.31 L189.43 108.17 L195.68 108.07 L201.98 108.00 L208.32 107.97 L214.72 107.96 L221.15 107.99 L227.62 108.04 L234.13 108.11 L240.67 108.20 L247.24 108.31 L253.83 108.43 L260.45 108.56 L267.09 108.70 L273.74 108.85 L280.41 109.00 L287.09 109.15 L293.78 109.29 L300.48 109.43 L307.17 109.57 L313.87 109.69 L320.56 109.80 L327.25 109.89 L333.92 109.96 L340.59 110.01 L347.23 110.04 L353.87 110.03 L360.48 110.00 L367.07 109.93 L373.63 109.83 L380.16 109.68 L386.66 109.50 L393.13 109.26 L399.56 108.98 L405.96 108.65 L412.31 108.26 L418.61 107.82 L424.87 107.32 L431.08 106.75 L437.24 106.11 L443.34 105.41 L449.38 104.63 L455.37 103.77 L461.29 102.83 L467.15 101.82 L472.82 100.73 L478.24 98.53 L482.41 94.43 L484.69 89.04 L484.73 83.18 L482.53 77.76 L478.43 73.59 L473.04 71.31 L467.18 71.27 L461.77 72.30 L456.38 73.24 L450.91 74.10 L445.35 74.90 L439.70 75.63 L433.97 76.29 L428.17 76.89 L422.30 77.43 L416.35 77.91 L410.34 78.33 L404.27 78.70 L398.13 79.02 L391.94 79.29 L385.70 79.51 L379.40 79.69 L373.06 79.83 L366.67 79.93 L360.25 80.00 L353.78 80.03 L347.28 80.04 L340.75 80.01 L334.20 79.96 L327.61 79.89 L321.01 79.80 L314.38 79.69 L307.74 79.57 L301.09 79.44 L294.43 79.30 L287.76 79.15 L281.09 79.00 L274.41 78.85 L267.74 78.71 L261.07 78.57 L254.41 78.43 L247.76 78.31 L241.12 78.20 L234.50 78.11 L227.90 78.04 L221.32 77.99 L214.77 77.96 L208.24 77.97 L201.74 78.00 L195.27 78.07 L188.85 78.17 L182.45 78.32 L176.10 78.50 L169.80 78.74 L163.53 79.02 L157.32 79.35 L151.16 79.74 L145.05 80.18 L139.00 80.69 L133.01 81.26 L127.08 81.90 L121.21 82.60 L115.40 83.39 L109.67 84.25 L104.00 85.19 L98.41 86.21 L93.03 87.30 L87.63 89.55 L83.50 93.70 L81.28 99.11 L81.30 104.97 L83.55 110.37 L87.70 114.50 L93.11 116.72 Z" fill="#6A63C2" fill-opacity="0.93"/><circle cx="224.5" cy="93.0" r="7.5" fill="#fff"/><circle cx="331.0" cy="94.9" r="7.5" fill="#fff"/><path d="M69.93 251.20 L79.75 251.83 L89.72 252.43 L99.82 253.00 L110.05 253.54 L120.40 254.05 L130.86 254.53 L141.42 254.98 L152.08 255.40 L162.82 255.79 L173.64 256.15 L184.54 256.48 L195.49 256.78 L206.51 257.05 L217.57 257.29 L228.67 257.50 L239.80 257.68 L250.96 257.83 L262.13 257.95 L273.32 258.04 L284.50 258.10 L295.68 258.13 L306.84 258.13 L317.97 258.10 L329.08 258.04 L340.15 257.95 L351.17 257.83 L362.14 257.68 L373.04 257.50 L383.88 257.29 L394.63 257.05 L405.30 256.78 L415.88 256.48 L426.36 256.15 L436.72 255.79 L446.97 255.40 L457.10 254.98 L467.09 254.53 L476.94 254.05 L486.64 253.53 L496.18 252.99 L497.32 252.70 L498.25 251.99 L498.84 250.98 L498.99 249.82 L498.70 248.68 L497.99 247.75 L496.98 247.16 L495.82 247.01 L486.29 247.64 L476.62 248.23 L466.80 248.80 L456.83 249.34 L446.73 249.85 L436.50 250.33 L426.16 250.78 L415.70 251.20 L405.14 251.59 L394.49 251.95 L383.75 252.28 L372.93 252.58 L362.04 252.85 L351.09 253.09 L340.09 253.30 L329.03 253.48 L317.94 253.63 L306.81 253.75 L295.66 253.84 L284.50 253.90 L273.33 253.93 L262.16 253.93 L250.99 253.90 L239.84 253.84 L228.72 253.75 L217.63 253.63 L206.58 253.48 L195.57 253.30 L184.62 253.09 L173.73 252.85 L162.92 252.58 L152.18 252.28 L141.53 251.95 L130.98 251.59 L120.52 251.20 L110.18 250.78 L99.96 250.33 L89.86 249.85 L79.90 249.34 L70.07 248.80 L69.61 248.87 L69.20 249.10 L68.92 249.48 L68.80 249.93 L68.87 250.39 L69.10 250.80 L69.48 251.08 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="404" cy="40" r="22" fill="none" stroke="#F2B10C" stroke-width="2.6"/><circle cx="404" cy="40" r="12" fill="#DE302C"/></svg></div>
+</section>
+
+<div class="bhead" id="jobs">
+  <span class="tag">Pick a job</span>
+  <h2>What do you need to do?</h2>
+  <p class="muted">Each tool shows where you can start and what the first paid step costs, in US dollars, as its own page showed on 28 December 2026. Prices change, and they differ by country. We are not paid for these links.</p>
+  <div class="jpick" id="job-chips" role="group" aria-label="Job"><button type="button" data-job="write" aria-pressed="false" style="--jc:#0B969C"><i></i>Write</button><button type="button" data-job="design" aria-pressed="false" style="--jc:#E2952A"><i></i>Design</button><button type="button" data-job="video" aria-pressed="false" style="--jc:#6A63C2"><i></i>Video</button><button type="button" data-job="voice" aria-pressed="false" style="--jc:#57B893"><i></i>Voice</button><button type="button" data-job="code" aria-pressed="false" style="--jc:#2F86D2"><i></i>Code</button><button type="button" data-job="sell" aria-pressed="false" style="--jc:#B4232C"><i></i>Sell</button><button type="button" data-job="run" aria-pressed="false" style="--jc:#5F6E86"><i></i>Run it</button><button type="button" data-job="all" aria-pressed="true">All 47</button></div>
+  <div class="jline">
+    <span id="job-note" aria-live="polite" aria-atomic="true">All 47 tools.</span>
+    <span class="key"><span>Three steps: free, under US$20 a month, US$20 or more.</span><span><i class="k1"></i>You can start here</span><span><i class="k2"></i>First paid step</span><span><i class="k3"></i>Not price-checked</span></span>
+  </div>
+</div>
+<div class="tgrid" id="shelf">
+  <article class="tool" id="t-chatgpt" data-job="write" style="--jc:#0B969C">
+    <div class="th"><h3>ChatGPT</h3><span class="jt">Write</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Go, US$8 a month.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Lana Wimmer</a>, <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=returning_parent#plan">Returning parent plan</a>, <a class="lnk" href="../income/?plan=tradie_grower#plan">Tradie plan</a> and 6 more</p>
+    <p class="src"><a class="lnk" href="https://chatgpt.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-claude" data-job="write" style="--jc:#0B969C">
+    <div class="th"><h3>Claude</h3><span class="jt">Write</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class="nx"></i></div>
+    <p class="rl">Free to start. First paid step is US$20 a month or more.</p>
+    <p class="s1">Free plan. First paid plan: Pro, US$20 a month billed monthly, or US$17 a month on a yearly plan.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Lauren Mahurin</a>, <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=general#plan">Not sure yet plan</a>, <a class="lnk" href="../income/#work">Writing for clients</a></p>
+    <p class="src"><a class="lnk" href="https://claude.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-notion" data-job="write" style="--jc:#0B969C">
+    <div class="th"><h3>Notion</h3><span class="jt">Write</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Plus, US$10 per seat a month, as shown.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Brandi Dunham</a>, <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=corporate_pivot#plan">Corporate job plan</a>, <a class="lnk" href="../income/?plan=sea_hustle#plan">Based in Southeast Asia plan</a> and 3 more</p>
+    <p class="src"><a class="lnk" href="https://www.notion.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-substack" data-job="write" style="--jc:#0B969C">
+    <div class="th"><h3>Substack</h3><span class="jt">Write</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><b></b></div>
+    <p class="rl">Free to start. Then it takes a fee.</p>
+    <p class="s1">Publishing is free, Substack says. With paid subscriptions on, Substack takes 10% of each payment, plus card fees.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=creative_pivot#plan">Creative plan</a></p>
+    <p class="src"><a class="lnk" href="https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-beehiiv" data-job="write" style="--jc:#0B969C">
+    <div class="th"><h3>Beehiiv</h3><span class="jt">Write</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class="nx"></i></div>
+    <p class="rl">Free to start. First paid step is US$20 a month or more.</p>
+    <p class="s1">Free plan, up to 2,500 subscribers. First paid plan: Lite, US$49 a month, shown with yearly billing.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=creative_pivot#plan">Creative plan</a>, <a class="lnk" href="../income/?plan=general#plan">Not sure yet plan</a></p>
+    <p class="src"><a class="lnk" href="https://www.beehiiv.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-linkedin" data-job="write" style="--jc:#0B969C">
+    <div class="th"><h3>LinkedIn</h3><span class="jt">Write</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Brandi Dunham</a>, <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=corporate_pivot#plan">Corporate job plan</a>, <a class="lnk" href="../income/?plan=africa_hustle#plan">Based in Africa plan</a> and 1 more</p>
+    <p class="src"><a class="lnk" href="https://www.linkedin.com/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-canva" data-job="design" style="--jc:#E2952A">
+    <div class="th"><h3>Canva</h3><span class="jt">Design</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Pro, US$18 a month for one person, as shown.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Brandi Dunham</a>, <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=returning_parent#plan">Returning parent plan</a>, <a class="lnk" href="../income/?plan=sea_hustle#plan">Based in Southeast Asia plan</a> and 2 more</p>
+    <p class="src"><a class="lnk" href="https://www.canva.com/pricing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-midjourney" data-job="design" style="--jc:#E2952A">
+    <div class="th"><h3>Midjourney</h3><span class="jt">Design</span></div>
+    <div class="rail" aria-hidden="true"><i class=""></i><i class="on"></i><i class=""></i></div>
+    <p class="rl">Paid from the start. Under US$20 a month.</p>
+    <p class="s1">No free plan on the plans page. Basic, US$10 a month, or US$96 a year.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=general#plan">Not sure yet plan</a>, <a class="lnk" href="../income/#work">Custom AI artwork</a></p>
+    <p class="src"><a class="lnk" href="https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-stable-diffusion" data-job="design" style="--jc:#E2952A">
+    <div class="th"><h3>Stable Diffusion</h3><span class="jt">Design</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div>
+    <p class="rl">Free under a revenue limit.</p>
+    <p class="s1">Free under Stability AI&#x27;s Community licence, for people and businesses earning under US$1 million a year. Above that, Stability AI asks for an Enterprise licence.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Yassin Elhag</a></p>
+    <p class="src"><a class="lnk" href="https://stability.ai/license" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-carrd" data-job="design" style="--jc:#E2952A">
+    <div class="th"><h3>Carrd</h3><span class="jt">Design</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is US$9 a year.</p>
+    <p class="s1">Free Basic plan. First paid plan: Pro Lite, US$9 a year.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=corporate_pivot#plan">Corporate job plan</a></p>
+    <p class="src"><a class="lnk" href="https://carrd.co/docs/pro/plans" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-capcut" data-job="video" style="--jc:#6A63C2">
+    <div class="th"><h3>CapCut</h3><span class="jt">Video</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Pro, US$19.99 a month. CapCut says the prices shown are for reference.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=africa_hustle#plan">Based in Africa plan</a>, <a class="lnk" href="../income/?plan=sea_hustle#plan">Based in Southeast Asia plan</a>, <a class="lnk" href="../income/#work">Editing short videos for brands</a>, <a class="lnk" href="../income/#work">Making your own short videos</a></p>
+    <p class="src"><a class="lnk" href="https://www.capcut.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-davinci-resolve" data-job="video" style="--jc:#6A63C2">
+    <div class="th"><h3>DaVinci Resolve</h3><span class="jt">Video</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class="nx"></i></div>
+    <p class="rl">Free to start. The paid version is a one-off US$295.</p>
+    <p class="s1">Free download. The paid version, Studio, is a one-off US$295.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Editing short videos for brands</a>, <a class="lnk" href="../income/#work">Dubbing and voice work</a></p>
+    <p class="src"><a class="lnk" href="https://www.blackmagicdesign.com/products/davinciresolve" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-loom" data-job="video" style="--jc:#6A63C2">
+    <div class="th"><h3>Loom</h3><span class="jt">Video</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Starter plan, US$0. First paid plan: Business, US$18 per user a month, as shown.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a></p>
+    <p class="src"><a class="lnk" href="https://www.loom.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-youtube" data-job="video" style="--jc:#6A63C2">
+    <div class="th"><h3>YouTube</h3><span class="jt">Video</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Morgan Eckroth</a>, <a class="lnk" href="../income/?plan=tradie_grower#plan">Tradie plan</a>, <a class="lnk" href="../income/?plan=creative_pivot#plan">Creative plan</a>, <a class="lnk" href="../income/#work">Making your own short videos</a> and 2 more</p>
+    <p class="src"><a class="lnk" href="https://www.youtube.com/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-tiktok" data-job="video" style="--jc:#6A63C2">
+    <div class="th"><h3>TikTok</h3><span class="jt">Video</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Morgan Eckroth</a></p>
+    <p class="src"><a class="lnk" href="https://www.tiktok.com/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-instagram" data-job="video" style="--jc:#6A63C2">
+    <div class="th"><h3>Instagram</h3><span class="jt">Video</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Morgan Eckroth</a></p>
+    <p class="src"><a class="lnk" href="https://www.instagram.com/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-elevenlabs" data-job="voice" style="--jc:#57B893">
+    <div class="th"><h3>ElevenLabs</h3><span class="jt">Voice</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Starter, US$6 a month billed monthly. An offer was running on the day.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Dubbing and voice work</a></p>
+    <p class="src"><a class="lnk" href="https://elevenlabs.io/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-vapi" data-job="voice" style="--jc:#57B893">
+    <div class="th"><h3>Vapi</h3><span class="jt">Voice</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><b></b></div>
+    <p class="rl">Free to start. Then you pay for what you use.</p>
+    <p class="s1">US$5 in free credits to start. After that you pay by the minute of calls.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=tradie_grower#plan">Tradie plan</a></p>
+    <p class="src"><a class="lnk" href="https://vapi.ai/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-cursor" data-job="code" style="--jc:#2F86D2">
+    <div class="th"><h3>Cursor</h3><span class="jt">Code</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Changed. Check before you pay.</p>
+    <p class="s1">Changed. On 28 December 2026 Cursor&#x27;s pricing address opened Grok&#x27;s plans page: a free plan, then Plus at US$8 a month. SpaceX bought Cursor in 2026. Check which plan covers Cursor before you pay.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=dev_escape#plan">Developer plan</a>, <a class="lnk" href="../income/?plan=india_growth#plan">Based in India plan</a>, <a class="lnk" href="../income/#work">Building first versions of apps</a></p>
+    <p class="src"><a class="lnk" href="https://cursor.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-github" data-job="code" style="--jc:#2F86D2">
+    <div class="th"><h3>GitHub</h3><span class="jt">Code</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Team, US$4 per user a month.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=dev_escape#plan">Developer plan</a>, <a class="lnk" href="../income/?plan=india_growth#plan">Based in India plan</a></p>
+    <p class="src"><a class="lnk" href="https://github.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-vercel" data-job="code" style="--jc:#2F86D2">
+    <div class="th"><h3>Vercel</h3><span class="jt">Code</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div>
+    <p class="rl">Free to start. Paid price not confirmed.</p>
+    <p class="s1">Hobby plan, US$0. Pro had a holiday offer on the day. See the page for the regular price.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=dev_escape#plan">Developer plan</a></p>
+    <p class="src"><a class="lnk" href="https://vercel.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-supabase" data-job="code" style="--jc:#2F86D2">
+    <div class="th"><h3>Supabase</h3><span class="jt">Code</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class="nx"></i></div>
+    <p class="rl">Free to start. First paid step is US$20 a month or more.</p>
+    <p class="s1">Free plan. Free projects pause after a week without use. First paid plan: Pro, from US$25 a month.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Building first versions of apps</a></p>
+    <p class="src"><a class="lnk" href="https://supabase.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-pinecone" data-job="code" style="--jc:#2F86D2">
+    <div class="th"><h3>Pinecone</h3><span class="jt">Code</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class="nx"></i></div>
+    <p class="rl">Free to start. First paid step is US$20 a month or more.</p>
+    <p class="s1">Starter plan, free. First paid plan: Builder, US$20 a month flat.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=india_growth#plan">Based in India plan</a></p>
+    <p class="src"><a class="lnk" href="https://www.pinecone.io/pricing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-langchain" data-job="code" style="--jc:#2F86D2">
+    <div class="th"><h3>LangChain</h3><span class="jt">Code</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class="nx"></i></div>
+    <p class="rl">Free to start. First paid step is US$20 a month or more.</p>
+    <p class="s1">LangSmith Developer plan, US$0, one seat. First paid plan: Plus, US$39 per seat a month.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=india_growth#plan">Based in India plan</a></p>
+    <p class="src"><a class="lnk" href="https://www.langchain.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-fiverr" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Fiverr</h3><span class="jt">Sell</span></div>
+    <div class="rail fee" aria-hidden="true"><i></i></div>
+    <p class="rl">No subscription. It takes a fee.</p>
+    <p class="s1">Sellers keep 80% of each order, a Fiverr news page says. We could not open its current fee page.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Jennifer Clinchy</a>, <a class="lnk" href="../stories/#people">Yassin Elhag</a>, <a class="lnk" href="../income/?plan=general#plan">Not sure yet plan</a>, <a class="lnk" href="../income/#work">Building first versions of apps</a></p>
+    <p class="src"><a class="lnk" href="https://www.fiverr.com/news/dealcrunch" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-upwork" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Upwork</h3><span class="jt">Sell</span></div>
+    <div class="rail fee" aria-hidden="true"><i></i></div>
+    <p class="rl">No subscription. It takes a fee.</p>
+    <p class="s1">Freelancers pay a fee of 0% to 15% per contract. You see the rate before you accept.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Editing short videos for brands</a>, <a class="lnk" href="../income/#work">Writing for clients</a></p>
+    <p class="src"><a class="lnk" href="https://support.upwork.com/hc/en-us/articles/211062538-Freelancer-Service-Fees" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-etsy" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Etsy</h3><span class="jt">Sell</span></div>
+    <div class="rail fee" aria-hidden="true"><i></i></div>
+    <p class="rl">No subscription. It takes a fee.</p>
+    <p class="s1">US$0.20 for each listing and 6.5% of each sale, plus payment fees. A one-time set-up fee may apply.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=returning_parent#plan">Returning parent plan</a>, <a class="lnk" href="../income/#work">Custom AI artwork</a></p>
+    <p class="src"><a class="lnk" href="https://www.etsy.com/legal/fees/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-gumroad" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Gumroad</h3><span class="jt">Sell</span></div>
+    <div class="rail fee" aria-hidden="true"><i></i></div>
+    <p class="rl">No subscription. It takes a fee.</p>
+    <p class="s1">No monthly charge. 10% plus 50 cents on each direct sale, or 30% on sales through Gumroad Discover.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=creative_pivot#plan">Creative plan</a></p>
+    <p class="src"><a class="lnk" href="https://gumroad.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-shopify" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Shopify</h3><span class="jt">Sell</span></div>
+    <div class="rail" aria-hidden="true"><i class=""></i><i class=""></i><i class="on"></i></div>
+    <p class="rl">Paid from the start. US$20 a month or more.</p>
+    <p class="s1">Store plans start with a 3-day free trial. Basic, US$39 a month paid monthly, or US$29 a month on a yearly plan. Card fees on top.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Importing and selling online</a></p>
+    <p class="src"><a class="lnk" href="https://www.shopify.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-lemon-squeezy" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Lemon Squeezy</h3><span class="jt">Sell</span></div>
+    <div class="rail fee" aria-hidden="true"><i></i></div>
+    <p class="rl">No subscription. It takes a fee.</p>
+    <p class="s1">Free to sign up. 5% plus 50 cents on each sale.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=dev_escape#plan">Developer plan</a></p>
+    <p class="src"><a class="lnk" href="https://www.lemonsqueezy.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-stripe" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Stripe</h3><span class="jt">Sell</span></div>
+    <div class="rail fee" aria-hidden="true"><i></i></div>
+    <p class="rl">No subscription. It takes a fee.</p>
+    <p class="s1">2.9% plus 30 cents for each successful US card payment.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a></p>
+    <p class="src"><a class="lnk" href="https://stripe.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-poplin" data-job="sell" style="--jc:#B4232C">
+    <div class="th"><h3>Poplin</h3><span class="jt">Sell</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Price not checked yet.</p>
+    <p class="s1">Price not checked yet. The page we tried was not found.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Monalisa Escobedo</a></p>
+    <p class="src"><a class="lnk" href="https://poplin.co/" rel="noopener">Source page</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-calendly" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Calendly</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Standard, US$10 per seat a month, shown with yearly billing.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=small_business#plan">Small business owner plan</a></p>
+    <p class="src"><a class="lnk" href="https://calendly.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-cal-com" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Cal.com</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free for individuals. First paid plan: Teams, US$12 per user a month, shown with yearly billing.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=corporate_pivot#plan">Corporate job plan</a></p>
+    <p class="src"><a class="lnk" href="https://cal.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-trello" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Trello</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Standard, US$6 a month billed monthly, or US$5 on a yearly plan.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=returning_parent#plan">Returning parent plan</a>, <a class="lnk" href="../income/?plan=africa_hustle#plan">Based in Africa plan</a></p>
+    <p class="src"><a class="lnk" href="https://trello.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-google-sheets" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Google Sheets</h3><span class="jt">Run it</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a></p>
+    <p class="src"><a class="lnk" href="https://workspace.google.com/products/sheets/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-quickbooks" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>QuickBooks</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class=""></i><i class=""></i><i class="on"></i></div>
+    <p class="rl">Paid from the start. US$20 a month or more.</p>
+    <p class="s1">No free plan shown. Simple Start, list price US$38 a month. An offer was running on the day.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../stories/#people">Kayli Robles</a></p>
+    <p class="src"><a class="lnk" href="https://quickbooks.intuit.com/pricing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-wise" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Wise</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><b></b></div>
+    <p class="rl">Free to start. Then it takes a fee.</p>
+    <p class="s1">Free to register. Sending money costs from 0.24%, depending on the currency. From Wise&#x27;s UK page.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=africa_hustle#plan">Based in Africa plan</a>, <a class="lnk" href="../income/?plan=sea_hustle#plan">Based in Southeast Asia plan</a>, <a class="lnk" href="../income/?plan=india_growth#plan">Based in India plan</a></p>
+    <p class="src"><a class="lnk" href="https://wise.com/pricing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-google-business-profile" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Google Business Profile</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div>
+    <p class="rl">Free.</p>
+    <p class="s1">Free, Google says.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=tradie_grower#plan">Tradie plan</a>, <a class="lnk" href="../income/?plan=small_business#plan">Small business owner plan</a></p>
+    <p class="src"><a class="lnk" href="https://www.google.com/business/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-sender" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Sender.net</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free Forever plan. First paid plan: Standard, US$9 a month on yearly billing, before offers.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=finance_grad#plan">Finance graduate plan</a>, <a class="lnk" href="../income/?plan=returning_parent#plan">Returning parent plan</a>, <a class="lnk" href="../income/?plan=tradie_grower#plan">Tradie plan</a>, <a class="lnk" href="../income/?plan=india_growth#plan">Based in India plan</a> and 1 more</p>
+    <p class="src"><a class="lnk" href="https://www.sender.net/pricing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-mailchimp" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Mailchimp</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i></div>
+    <p class="rl">Free to start. Paid price not confirmed.</p>
+    <p class="s1">Free under 250 contacts. Paid plans change with your number of contacts.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=creative_pivot#plan">Creative plan</a></p>
+    <p class="src"><a class="lnk" href="https://mailchimp.com/pricing/marketing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-buffer" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Buffer</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class="on"></i><i class="nx"></i><i class=""></i></div>
+    <p class="rl">Free to start. First paid step is under US$20 a month.</p>
+    <p class="s1">Free plan. First paid plan: Essentials, US$5 a month per channel on yearly billing.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=dev_escape#plan">Developer plan</a></p>
+    <p class="src"><a class="lnk" href="https://buffer.com/pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-later" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Later</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class=""></i><i class="on"></i><i class=""></i></div>
+    <p class="rl">Paid from the start. Under US$20 a month.</p>
+    <p class="s1">No free plan. A 14-day free trial. Starter, US$18.75 a month, billed yearly.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=returning_parent#plan">Returning parent plan</a></p>
+    <p class="src"><a class="lnk" href="https://later.com/pricing/" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-plausible" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Plausible</h3><span class="jt">Run it</span></div>
+    <div class="rail" aria-hidden="true"><i class=""></i><i class="on"></i><i class=""></i></div>
+    <p class="rl">Paid from the start. Under US$20 a month.</p>
+    <p class="s1">No free plan. A 30-day free trial. Starter, US$9 a month.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=dev_escape#plan">Developer plan</a></p>
+    <p class="src"><a class="lnk" href="https://plausible.io/#pricing" rel="noopener">Source page</a> · checked 28 December 2026</p>
+  </article>
+  <article class="tool" id="t-linkedin-premium" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>LinkedIn Premium</h3><span class="jt">Run it</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Price not checked yet.</p>
+    <p class="s1">Price not checked yet. LinkedIn&#x27;s page could not be read.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/?plan=corporate_pivot#plan">Corporate job plan</a></p>
+    <p class="src"><a class="lnk" href="https://premium.linkedin.com/" rel="noopener">Source page</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-whatsapp" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>WhatsApp</h3><span class="jt">Run it</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Learning a trade from video</a></p>
+    <p class="src"><a class="lnk" href="https://www.whatsapp.com/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+  <article class="tool" id="t-google-translate" data-job="run" style="--jc:#5F6E86">
+    <div class="th"><h3>Google Translate</h3><span class="jt">Run it</span></div>
+    <div class="rail q" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p class="rl">Free account. Price page not checked.</p>
+    <p class="s1">We did not open a price page for this one.</p>
+    <p class="used"><b>Used in</b> <a class="lnk" href="../income/#work">Learning a trade from video</a></p>
+    <p class="src"><a class="lnk" href="https://translate.google.com/" rel="noopener">Site</a> · not price-checked</p>
+  </article>
+</div>
+
+<img class="flow" src="../marks/flow-2.svg" alt="" width="1180" height="130">
+<div class="bhead" id="people">
+  <span class="tag">Stacks from stories</span>
+  <h2>What eight people say they use</h2>
+  <p class="muted">Only tools the published story names. Tap a tool to see what it costs to start.</p>
+</div>
+<div class="stacks">
+  <article class="stack"><span class="k">From a story</span><h3>Kayli Robles</h3><p class="muted">Runs a bookkeeping firm on the side.</p><div class="tcs"><a class="tc" href="#t-quickbooks" data-tool="quickbooks" style="--jc:#5F6E86">QuickBooks</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Lana Wimmer</h3><p class="muted">Launched a non-alcoholic sparkling drink.</p><div class="tcs"><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Lauren Mahurin</h3><p class="muted">Launched a soy sauce alternative.</p><div class="tcs"><a class="tc" href="#t-claude" data-tool="claude" style="--jc:#0B969C">Claude</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Brandi Dunham</h3><p class="muted">Writes LinkedIn posts for executives.</p><div class="tcs"><a class="tc" href="#t-linkedin" data-tool="linkedin" style="--jc:#0B969C">LinkedIn</a><a class="tc" href="#t-canva" data-tool="canva" style="--jc:#E2952A">Canva</a><a class="tc" href="#t-notion" data-tool="notion" style="--jc:#0B969C">Notion</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Jennifer Clinchy</h3><p class="muted">Writes résumés and LinkedIn profiles.</p><div class="tcs"><a class="tc" href="#t-fiverr" data-tool="fiverr" style="--jc:#B4232C">Fiverr</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Monalisa Escobedo</h3><p class="muted">Washes and folds laundry for customers.</p><div class="tcs"><a class="tc" href="#t-poplin" data-tool="poplin" style="--jc:#B4232C">Poplin</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Yassin Elhag</h3><p class="muted">Sells AI character art.</p><div class="tcs"><a class="tc" href="#t-fiverr" data-tool="fiverr" style="--jc:#B4232C">Fiverr</a><a class="tc" href="#t-stable-diffusion" data-tool="stable-diffusion" style="--jc:#E2952A">Stable Diffusion</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+  <article class="stack"><span class="k">From a story</span><h3>Morgan Eckroth</h3><p class="muted">Posts coffee videos.</p><div class="tcs"><a class="tc" href="#t-tiktok" data-tool="tiktok" style="--jc:#6A63C2">TikTok</a><a class="tc" href="#t-instagram" data-tool="instagram" style="--jc:#6A63C2">Instagram</a><a class="tc" href="#t-youtube" data-tool="youtube" style="--jc:#6A63C2">YouTube</a></div><a class="lnk" href="../stories/#people">Read the story</a></article>
+</div>
+<p class="stnote">Two of the ten stories name no tool: Ronneil Ramlal and Ashley Alicea.</p>
+
+<div class="bhead" id="plans">
+  <span class="tag">Stacks from sample plans</span>
+  <h2>What each sample plan uses</h2>
+  <p class="muted">The eleven sample plans on the Income tab, with the tools their steps name. The plans are sketches, not forecasts.</p>
+</div>
+<div class="stacks">
+  <article class="stack"><span class="k">From a sample plan</span><h3>Finance graduate</h3><p class="muted">A recent graduate with a finance background who needs income soon.</p><div class="tcs"><a class="tc" href="#t-claude" data-tool="claude" style="--jc:#0B969C">Claude</a><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a><a class="tc" href="#t-google-sheets" data-tool="google-sheets" style="--jc:#5F6E86">Google Sheets</a><a class="tc" href="#t-canva" data-tool="canva" style="--jc:#E2952A">Canva</a><a class="tc" href="#t-notion" data-tool="notion" style="--jc:#0B969C">Notion</a><a class="tc" href="#t-wise" data-tool="wise" style="--jc:#5F6E86">Wise</a><a class="tc" href="#t-linkedin" data-tool="linkedin" style="--jc:#0B969C">LinkedIn</a><a class="tc" href="#t-calendly" data-tool="calendly" style="--jc:#5F6E86">Calendly</a><a class="tc" href="#t-stripe" data-tool="stripe" style="--jc:#B4232C">Stripe</a><a class="tc" href="#t-loom" data-tool="loom" style="--jc:#6A63C2">Loom</a><a class="tc" href="#t-substack" data-tool="substack" style="--jc:#0B969C">Substack</a><a class="tc" href="#t-sender" data-tool="sender" style="--jc:#5F6E86">Sender.net</a></div><a class="lnk" href="../income/?plan=finance_grad#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Returning parent</h3><p class="muted">Returning to work, with school hours or evenings free.</p><div class="tcs"><a class="tc" href="#t-canva" data-tool="canva" style="--jc:#E2952A">Canva</a><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a><a class="tc" href="#t-etsy" data-tool="etsy" style="--jc:#B4232C">Etsy</a><a class="tc" href="#t-trello" data-tool="trello" style="--jc:#5F6E86">Trello</a><a class="tc" href="#t-sender" data-tool="sender" style="--jc:#5F6E86">Sender.net</a><a class="tc" href="#t-later" data-tool="later" style="--jc:#5F6E86">Later</a></div><a class="lnk" href="../income/?plan=returning_parent#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Tradie</h3><p class="muted">A skilled trade that wants AI to help with quoting, marketing and leads.</p><div class="tcs"><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a><a class="tc" href="#t-google-business-profile" data-tool="google-business-profile" style="--jc:#5F6E86">Google Business Profile</a><a class="tc" href="#t-vapi" data-tool="vapi" style="--jc:#57B893">Vapi</a><a class="tc" href="#t-youtube" data-tool="youtube" style="--jc:#6A63C2">YouTube</a><a class="tc" href="#t-sender" data-tool="sender" style="--jc:#5F6E86">Sender.net</a></div><a class="lnk" href="../income/?plan=tradie_grower#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Corporate job</h3><p class="muted">In a corporate role and worn out. Wants independence without losing the salary overnight.</p><div class="tcs"><a class="tc" href="#t-notion" data-tool="notion" style="--jc:#0B969C">Notion</a><a class="tc" href="#t-linkedin-premium" data-tool="linkedin-premium" style="--jc:#5F6E86">LinkedIn Premium</a><a class="tc" href="#t-carrd" data-tool="carrd" style="--jc:#E2952A">Carrd</a><a class="tc" href="#t-linkedin" data-tool="linkedin" style="--jc:#0B969C">LinkedIn</a><a class="tc" href="#t-cal-com" data-tool="cal-com" style="--jc:#5F6E86">Cal.com</a></div><a class="lnk" href="../income/?plan=corporate_pivot#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Developer</h3><p class="muted">A developer who wants to ship a product of their own.</p><div class="tcs"><a class="tc" href="#t-github" data-tool="github" style="--jc:#2F86D2">GitHub</a><a class="tc" href="#t-vercel" data-tool="vercel" style="--jc:#2F86D2">Vercel</a><a class="tc" href="#t-cursor" data-tool="cursor" style="--jc:#2F86D2">Cursor</a><a class="tc" href="#t-lemon-squeezy" data-tool="lemon-squeezy" style="--jc:#B4232C">Lemon Squeezy</a><a class="tc" href="#t-plausible" data-tool="plausible" style="--jc:#5F6E86">Plausible</a><a class="tc" href="#t-buffer" data-tool="buffer" style="--jc:#5F6E86">Buffer</a></div><a class="lnk" href="../income/?plan=dev_escape#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Creative</h3><p class="muted">Visual, writing or music skills, with AI as a multiplier.</p><div class="tcs"><a class="tc" href="#t-substack" data-tool="substack" style="--jc:#0B969C">Substack</a><a class="tc" href="#t-youtube" data-tool="youtube" style="--jc:#6A63C2">YouTube</a><a class="tc" href="#t-mailchimp" data-tool="mailchimp" style="--jc:#5F6E86">Mailchimp</a><a class="tc" href="#t-beehiiv" data-tool="beehiiv" style="--jc:#0B969C">Beehiiv</a><a class="tc" href="#t-gumroad" data-tool="gumroad" style="--jc:#B4232C">Gumroad</a></div><a class="lnk" href="../income/?plan=creative_pivot#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Based in Africa</h3><p class="muted">Selling services to clients worldwide and getting paid in US dollars.</p><div class="tcs"><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a><a class="tc" href="#t-capcut" data-tool="capcut" style="--jc:#6A63C2">CapCut</a><a class="tc" href="#t-wise" data-tool="wise" style="--jc:#5F6E86">Wise</a><a class="tc" href="#t-trello" data-tool="trello" style="--jc:#5F6E86">Trello</a><a class="tc" href="#t-linkedin" data-tool="linkedin" style="--jc:#0B969C">LinkedIn</a></div><a class="lnk" href="../income/?plan=africa_hustle#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Based in Southeast Asia</h3><p class="muted">Selling services to overseas clients.</p><div class="tcs"><a class="tc" href="#t-capcut" data-tool="capcut" style="--jc:#6A63C2">CapCut</a><a class="tc" href="#t-wise" data-tool="wise" style="--jc:#5F6E86">Wise</a><a class="tc" href="#t-canva" data-tool="canva" style="--jc:#E2952A">Canva</a><a class="tc" href="#t-notion" data-tool="notion" style="--jc:#0B969C">Notion</a></div><a class="lnk" href="../income/?plan=sea_hustle#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Based in India</h3><p class="muted">Selling technical or content work to clients worldwide.</p><div class="tcs"><a class="tc" href="#t-wise" data-tool="wise" style="--jc:#5F6E86">Wise</a><a class="tc" href="#t-github" data-tool="github" style="--jc:#2F86D2">GitHub</a><a class="tc" href="#t-cursor" data-tool="cursor" style="--jc:#2F86D2">Cursor</a><a class="tc" href="#t-linkedin" data-tool="linkedin" style="--jc:#0B969C">LinkedIn</a><a class="tc" href="#t-pinecone" data-tool="pinecone" style="--jc:#2F86D2">Pinecone</a><a class="tc" href="#t-langchain" data-tool="langchain" style="--jc:#2F86D2">LangChain</a><a class="tc" href="#t-sender" data-tool="sender" style="--jc:#5F6E86">Sender.net</a></div><a class="lnk" href="../income/?plan=india_growth#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Small business owner</h3><p class="muted">An existing small business that wants to add AI without disrupting its core work.</p><div class="tcs"><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a><a class="tc" href="#t-notion" data-tool="notion" style="--jc:#0B969C">Notion</a><a class="tc" href="#t-google-business-profile" data-tool="google-business-profile" style="--jc:#5F6E86">Google Business Profile</a><a class="tc" href="#t-calendly" data-tool="calendly" style="--jc:#5F6E86">Calendly</a><a class="tc" href="#t-sender" data-tool="sender" style="--jc:#5F6E86">Sender.net</a></div><a class="lnk" href="../income/?plan=small_business#plan">Open the plan</a></article>
+  <article class="stack"><span class="k">From a sample plan</span><h3>Not sure yet</h3><p class="muted">Not sure where you fit. This one starts with a discovery phase.</p><div class="tcs"><a class="tc" href="#t-chatgpt" data-tool="chatgpt" style="--jc:#0B969C">ChatGPT</a><a class="tc" href="#t-claude" data-tool="claude" style="--jc:#0B969C">Claude</a><a class="tc" href="#t-midjourney" data-tool="midjourney" style="--jc:#E2952A">Midjourney</a><a class="tc" href="#t-canva" data-tool="canva" style="--jc:#E2952A">Canva</a><a class="tc" href="#t-fiverr" data-tool="fiverr" style="--jc:#B4232C">Fiverr</a><a class="tc" href="#t-beehiiv" data-tool="beehiiv" style="--jc:#0B969C">Beehiiv</a></div><a class="lnk" href="../income/?plan=general#plan">Open the plan</a></article>
+</div>
+
+<section class="idea" id="idea">
+  <div class="txt">
+    <img class="hmark" src="../marks/tools.svg" alt="" width="56" height="56">
+    <span class="tag">Check my idea</span>
+    <h2>Has someone already built my idea?</h2>
+    <span class="st plan">Planned</span>
+    <p class="muted">Who built it, who proved it and what they missed. Not built yet. The planned price is US$29 a use.</p>
+    <a class="btn fill" href="#waitlist" data-keen-pick="check-my-idea">I'm keen</a>
+  </div>
+  <div class="side">
+    <b>Not on this shelf yet</b>
+    <p class="muted">A podcaster's stack (record, edit, host, transcribe, clip, grow), and tools for stories still to come. A tool joins when a story or a plan uses it and its price page has been opened.</p>
+  </div>
+</section>
+<section class="wl" id="waitlist" data-keen="check-my-idea">
+  <div class="txt">
+    <span class="tag">Founding list</span>
+    <h2>Be first when it opens</h2>
+    <p class="muted">Leave your email and say what you want most. That tells us what to build first. Founding members get 10% extra on everything they buy, for life.</p>
+  </div>
+  <form id="wl-form" novalidate>
+    <div class="row2">
+      <div class="f"><label for="wl-email">Your email</label><input id="wl-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="f"><label for="wl-keen">I want this most</label><select id="wl-keen"><option value="all">Everything Mindlytics</option><option value="pinpoint">Pinpoint: a plan tailored to me</option><option value="podcast-recall">Podcast recall</option><option value="bloomscroll">Bloomscroll</option><option value="tailored-guides">Tailored guides and downloads</option><option value="check-my-idea">Check my idea</option><option value="where-do-i-stand">Where do I stand today?</option><option value="plot-my-path">Plot my path</option><option value="ask">Ask Mindlytics</option><option value="membership">Library membership</option></select></div>
+    </div>
+    <div><button class="btn fill" type="submit">Join the founding list</button></div>
+    <p class="note" id="wl-note" aria-live="polite">Free. No card. The signup opens on Beehiiv, where you confirm your email.</p>
+  </form>
+</section>
+
+</div>
+
+<style>
+.night{background:var(--night);color:#fff}
+.night .in{max-width:1180px;margin:0 auto;padding:88px 56px;display:flex;flex-wrap:wrap;gap:40px 72px;border-left:1px solid rgba(255,255,255,.14);border-right:1px solid rgba(255,255,255,.14)}
+.night h2{flex:1 1 360px;font-size:clamp(34px,4vw,52px);line-height:1.05;font-weight:350}
+.night .pl{flex:1 1 360px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.night .pl b{display:block;font-weight:600}
+.night .pl span.t{color:#B8C4D4;font-size:16px}
+.night audio{width:100%;max-width:460px}
+.night audio[hidden]{display:none}
+.night .listen{display:flex;flex-direction:column;gap:10px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);width:100%}
+.night .listen p{color:#B8C4D4;font-size:16px}
+.night .st.plan{color:#F2B10C}.night .st.pre{color:#fff}
+@media (max-width:760px){.night .in{padding:56px 20px}}
+</style>
+<section class="night" id="rules">
+  <div class="in">
+    <h2>How a tool gets on this shelf</h2>
+    <div class="pl">
+      <div><b>A person or a plan uses it</b><span class="t">Every tool here is named in a published story, a sample plan or a kind of work on the Income tab. Each card links back to it.</span></div>
+      <div><b>Its own price page, opened</b><span class="t">Prices are what the tool's own page showed on 28 December 2026. Where we could not open or read a page, the card says so.</span></div>
+      <div><b>We are not paid for these links</b><span class="t">If that ever changes, the link will say so at the point of click.</span></div>
+      <div><b>No rankings, no "best of"</b><span class="t">A tool being here means someone used it. It is not advice to buy it.</span></div>
+      <div class="listen" id="listen">
+        <span class="st plan" id="listen-mark">Planned</span>
+        <p id="listen-line">A narration of this page is not recorded yet.</p>
+        <audio id="listen-audio" controls preload="none" hidden></audio>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="frame">
+
+<style>
+.next{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.next h2{font-size:clamp(32px,3.6vw,46px);line-height:1.08}
+.next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+</style>
+<section class="sec next" id="next">
+  <span class="tag">Next stop</span>
+  <h2>See what changed, checked and dated</h2>
+  <p class="muted" style="max-width:540px">The AI Today tab comes next. Until it is built, the Library lists every app and where it stands.</p>
+  <div class="acts">
+    <a class="btn fill" href="../library/">Open the Library</a>
+    <a class="btn" href="../skills/">Back to Skills</a>
+  </div>
+</section>
+
+<style>
+.foot{padding:56px 56px 0;overflow:hidden}
+.cols{display:flex;flex-wrap:wrap;gap:30px 36px;font-size:15px}
+.cols div{flex:1 1 130px;display:flex;flex-direction:column;gap:9px}
+.cols b{font-weight:600}
+.cols a{color:var(--muted);text-decoration:none}
+.cols a:hover{color:var(--accent)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.mark{font-family:var(--display);font-weight:300;font-size:clamp(84px,17vw,210px);line-height:.9;letter-spacing:-.04em;color:rgba(14,27,46,.06);text-align:center;margin:24px 0 -0.12em;user-select:none;white-space:nowrap}
+@media (max-width:760px){.foot{padding:44px 20px 0}}
+</style>
+<footer class="foot">
+  <div class="cols">
+    <div><b>Stories</b><a href="../stories/">All stories</a><a href="../stories/#people">By starting point</a></div>
+    <div><b>Income</b><a href="../income/">Income paths</a><a href="../income/#plot">Plot my path</a></div>
+    <div><b>Skills</b><a href="../skills/">Skill paths</a><a href="../skills/#skills">Free courses</a></div>
+    <div><b>Tools</b><a href="./">Borrow a stack</a><a href="../library/">The Library</a></div>
+    <div><b>AI Today</b><a href="../#today">This week</a><a href="../#today">What changed</a></div>
+    <div><b>Company</b><a href="../#about">About us</a><a href="../start-here/">Start here</a><a href="../start-here/#status">What exists today</a><a href="../classic/#legal">Terms and privacy</a></div>
+  </div>
+  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
+  <div class="mark" aria-hidden="true">Mindlytics</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  function byId(id) { return document.getElementById(id); }
+  var WORDS = {"write": "writing", "design": "design", "video": "video", "voice": "voice work", "code": "building with code", "sell": "selling", "run": "running the business"};
+  var tools = Array.prototype.slice.call(document.querySelectorAll(".tool"));
+  var chips = Array.prototype.slice.call(document.querySelectorAll("#job-chips button"));
+  var note = byId("job-note");
+  function apply(job) {
+    var n = 0;
+    tools.forEach(function (t) {
+      var show = job === "all" || t.getAttribute("data-job") === job;
+      t.hidden = !show;
+      if (show) { n += 1; }
+    });
+    chips.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-job") === job ? "true" : "false"); });
+    note.textContent = job === "all" ? "All 47 tools." : n + " tools for " + WORDS[job] + ".";
+  }
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () { apply(c.getAttribute("data-job")); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-tool]"), function (a) {
+    a.addEventListener("click", function (e) {
+      var card = byId("t-" + a.getAttribute("data-tool"));
+      if (!card) { return; }
+      e.preventDefault();
+      apply(card.getAttribute("data-job"));
+      card.scrollIntoView({ block: "center" });
+      if (window.history && window.history.replaceState) { window.history.replaceState(null, "", "#" + card.id); }
+      tools.forEach(function (t) { t.style.background = ""; });
+      card.style.background = "#fff";
+    });
+  });
+  var start = (window.location.hash || "").replace("#t-", "");
+  var first = start && byId("t-" + start);
+  apply(first ? first.getAttribute("data-job") : "write");
+  if (first) { first.style.background = "#fff"; first.scrollIntoView({ block: "center" }); }
+
+  var AUDIO = "media/tools.mp3";
+  if (window.fetch) {
+    fetch(AUDIO, { method: "HEAD" }).then(function (r) {
+      var type = r.headers.get("content-type") || "";
+      if (r.ok && type.indexOf("audio") === 0) {
+        var a = byId("listen-audio");
+        a.src = AUDIO;
+        a.hidden = false;
+        byId("listen-jump").hidden = false;
+        byId("listen-mark").className = "st pre";
+        byId("listen-mark").textContent = "Live";
+        byId("listen-line").textContent = "Listen to this page. The narration is an AI voice, not a recording of Raj.";
+      }
+    }).catch(function () { return null; });
+  }
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("wl-form");
+  if (!form) { return; }
+  var email = document.getElementById("wl-email");
+  var keen = document.getElementById("wl-keen");
+  var note = document.getElementById("wl-note");
+  var sec = document.getElementById("waitlist");
+  if (sec.getAttribute("data-keen")) { keen.value = sec.getAttribute("data-keen"); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-keen-pick]"), function (a) {
+    a.addEventListener("click", function () {
+      keen.value = a.getAttribute("data-keen-pick");
+      window.setTimeout(function () { email.focus(); }, 60);
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      note.textContent = "Please enter a valid email address.";
+      email.focus();
+      return;
+    }
+    var url = "https://mindlytics.beehiiv.com/subscribe?email=" + encodeURIComponent(v) + "&utm_source=mindlytics_site&utm_medium=founding_list&utm_campaign=" + encodeURIComponent(keen.value);
+    window.open(url, "_blank", "noopener");
+    note.textContent = "The signup opened in a new tab. Confirm there and you are on the list.";
+  });
+})();
+</script>
+</body>
+</html>
