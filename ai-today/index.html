@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mindlytics.xyz/ai-today/">
+<title>AI Today | Mindlytics</title>
+<meta name="description" content="One AI change a week that matters if you are learning to earn, with its source, its date and what to do about it. Plus what changed on our own pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<style>
+/* Same signature as the home page: framed column, hairline rails, one accent. This page's own element is the time bar: each course drawn to its stated length. */
+:root{color-scheme:light;--paper:#F2F5F8;--panel:#E7ECF2;--white:#FFFFFF;--ink:#0E1B2E;--muted:#4A5A72;--line:rgba(14,27,46,.15);--night:#0C1524;--accent:#B4232C;--you:var(--accent);--story:#5F6E86;--income:#8A6200;--sun:#F2B10C;--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--label:"Michroma","Eurostile","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+p{margin:0}
+.frame{max-width:1180px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.sec{padding:76px 56px;border-bottom:1px solid var(--line)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--accent)}
+.tag::before{content:"";width:7px;height:7px;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn[hidden]{display:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.muted{color:var(--muted)}
+.lnk{color:var(--accent);text-underline-offset:4px}
+/* Status marks: what exists and what is planned */
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.st.pre{color:var(--accent)}.st.pre::before{background:currentColor}
+.st.old{color:var(--story)}.st.old::before{background:currentColor}
+.st.plan{color:var(--income)}
+@media (max-width:760px){.sec{padding:48px 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.hmark{display:block;width:56px;height:56px;flex:0 0 auto}
+.hm{display:flex;align-items:center;gap:12px}
+.hm img{width:34px;height:34px;flex:0 0 34px}
+.wl{position:relative;display:flex;flex-wrap:wrap;background:var(--white);border-bottom:1px solid var(--line)}
+.wl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.wl .txt{flex:1 1 320px;padding:60px 56px 52px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wl h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.wl form{flex:1.2 1 420px;min-width:0;padding:60px 56px 52px;display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--line)}
+.wl .row2{display:flex;flex-wrap:wrap;gap:12px}
+.wl .f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.wl label{font-size:14px;font-weight:600}
+.wl input,.wl select{height:48px;width:100%;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.wl .note{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}.wl .txt{padding:44px 20px 12px}.wl form{padding:16px 20px 44px;border-left:0}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
+<div class="frame">
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 56px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:76px;height:38px;display:block}
+.brand span{font-family:var(--display);font-size:29px;font-weight:560;letter-spacing:-.025em}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--accent)}
+.bar nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.doors{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.doors a{flex:1 1 120px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 12px;border-right:1px solid var(--line);font-weight:600;font-size:16px;text-decoration:none}
+.doors a:last-child{border-right:0}
+.doors a:hover{background:var(--white);color:var(--accent)}
+.doors a[aria-current="page"]{background:var(--ink);color:#fff}
+@media (max-width:760px){.bar{padding:14px 20px}}
+</style>
+<header class="bar">
+  <a class="brand" href="../" aria-label="Mindlytics home">
+    <svg viewBox="0 0 76 38" aria-hidden="true"><path d="M3.69 34.58 L4.85 33.25 L6.05 31.95 L7.29 30.68 L8.55 29.45 L9.84 28.25 L11.16 27.07 L12.50 25.93 L13.85 24.81 L15.23 23.71 L16.62 22.64 L18.02 21.58 L19.43 20.54 L20.85 19.51 L22.28 18.50 L23.71 17.50 L25.14 16.50 L26.57 15.51 L28.00 14.51 L29.43 13.52 L30.85 12.52 L32.27 11.51 L33.68 10.49 L34.66 9.43 L35.16 8.07 L35.10 6.63 L34.49 5.32 L33.43 4.34 L32.07 3.84 L30.63 3.90 L29.32 4.51 L27.87 5.60 L26.44 6.74 L25.05 7.90 L23.69 9.11 L22.36 10.34 L21.06 11.60 L19.78 12.88 L18.52 14.19 L17.29 15.51 L16.08 16.86 L14.89 18.21 L13.71 19.58 L12.55 20.95 L11.40 22.34 L10.26 23.72 L9.13 25.11 L8.00 26.51 L6.87 27.90 L5.74 29.29 L4.60 30.67 L3.46 32.05 L2.31 33.42 L2.14 33.73 L2.10 34.07 L2.20 34.41 L2.42 34.69 L2.73 34.86 L3.07 34.90 L3.41 34.80 Z" fill="#0B969C" fill-opacity="0.93"/><path d="M27.97 6.38 L27.70 7.26 L27.43 8.14 L27.17 9.02 L26.93 9.90 L26.68 10.79 L26.45 11.68 L26.22 12.57 L26.01 13.46 L25.80 14.35 L25.60 15.24 L25.40 16.14 L25.22 17.04 L25.04 17.93 L24.87 18.84 L24.71 19.74 L24.56 20.64 L24.42 21.55 L24.28 22.46 L24.16 23.36 L24.04 24.28 L23.92 25.19 L23.82 26.10 L23.95 27.54 L24.62 28.82 L25.72 29.75 L27.10 30.18 L28.54 30.05 L29.82 29.38 L30.75 28.28 L31.18 26.90 L31.27 26.05 L31.38 25.20 L31.49 24.36 L31.61 23.52 L31.73 22.68 L31.87 21.84 L32.01 21.00 L32.15 20.16 L32.31 19.33 L32.47 18.49 L32.65 17.66 L32.82 16.83 L33.01 16.00 L33.20 15.18 L33.41 14.35 L33.61 13.53 L33.83 12.71 L34.05 11.89 L34.29 11.07 L34.53 10.25 L34.77 9.43 L35.03 8.62 L35.19 7.18 L34.78 5.80 L33.88 4.67 L32.62 3.97 L31.18 3.81 L29.80 4.22 L28.67 5.12 Z" fill="#57B893" fill-opacity="0.93"/><path d="M29.52 29.24 L30.51 28.52 L31.50 27.81 L32.50 27.12 L33.50 26.43 L34.52 25.76 L35.53 25.10 L36.56 24.45 L37.59 23.82 L38.63 23.19 L39.67 22.57 L40.72 21.96 L41.77 21.37 L42.83 20.78 L43.89 20.20 L44.96 19.63 L46.04 19.07 L47.11 18.51 L48.20 17.97 L49.28 17.43 L50.37 16.89 L51.47 16.37 L52.57 15.85 L53.73 15.00 L54.48 13.76 L54.70 12.33 L54.35 10.93 L53.50 9.77 L52.26 9.02 L50.83 8.80 L49.43 9.15 L48.27 9.70 L47.12 10.26 L45.98 10.84 L44.84 11.43 L43.71 12.03 L42.59 12.64 L41.48 13.26 L40.37 13.90 L39.27 14.54 L38.17 15.20 L37.08 15.86 L36.00 16.54 L34.92 17.22 L33.85 17.91 L32.79 18.62 L31.73 19.33 L30.67 20.05 L29.63 20.78 L28.58 21.51 L27.54 22.25 L26.51 23.01 L25.48 23.76 L24.58 24.75 L24.13 26.00 L24.20 27.32 L24.76 28.52 L25.75 29.42 L27.00 29.87 L28.32 29.80 Z" fill="#2F86D2" fill-opacity="0.93"/><path d="M47.49 11.32 L47.22 12.13 L46.96 12.94 L46.71 13.76 L46.47 14.57 L46.23 15.39 L46.00 16.21 L45.77 17.03 L45.56 17.85 L45.35 18.67 L45.15 19.50 L44.96 20.33 L44.77 21.15 L44.59 21.99 L44.42 22.82 L44.26 23.65 L44.10 24.49 L43.96 25.33 L43.81 26.16 L43.68 27.01 L43.56 27.85 L43.44 28.69 L43.33 29.54 L43.43 30.98 L44.08 32.27 L45.17 33.22 L46.54 33.67 L47.98 33.57 L49.27 32.92 L50.22 31.83 L50.67 30.46 L50.77 29.68 L50.88 28.90 L51.00 28.13 L51.12 27.35 L51.25 26.58 L51.38 25.81 L51.53 25.04 L51.68 24.27 L51.83 23.50 L52.00 22.74 L52.17 21.97 L52.35 21.21 L52.53 20.45 L52.72 19.69 L52.92 18.94 L53.13 18.18 L53.34 17.43 L53.56 16.67 L53.79 15.92 L54.02 15.17 L54.26 14.43 L54.51 13.68 L54.69 12.25 L54.31 10.85 L53.43 9.71 L52.18 8.99 L50.75 8.81 L49.35 9.19 L48.21 10.07 Z" fill="#6A63C2" fill-opacity="0.93"/><path d="M49.23 32.58 L50.09 31.82 L50.94 31.04 L51.79 30.26 L52.62 29.47 L53.45 28.67 L54.29 27.87 L55.12 27.06 L55.95 26.25 L56.79 25.45 L57.64 24.64 L58.49 23.85 L59.35 23.06 L60.23 22.28 L61.12 21.52 L62.03 20.77 L62.95 20.04 L63.88 19.33 L64.84 18.65 L65.82 17.99 L66.81 17.36 L67.83 16.77 L68.87 16.21 L69.11 16.02 L69.26 15.75 L69.30 15.44 L69.21 15.13 L69.02 14.89 L68.75 14.74 L68.44 14.70 L68.13 14.79 L67.07 15.33 L65.99 15.85 L64.91 16.36 L63.82 16.86 L62.73 17.36 L61.64 17.85 L60.54 18.34 L59.44 18.84 L58.34 19.34 L57.24 19.84 L56.14 20.36 L55.05 20.89 L53.96 21.44 L52.88 22.01 L51.81 22.59 L50.75 23.20 L49.71 23.83 L48.68 24.49 L47.67 25.18 L46.68 25.89 L45.71 26.64 L44.77 27.42 L43.96 28.47 L43.60 29.75 L43.77 31.07 L44.42 32.23 L45.47 33.04 L46.75 33.40 L48.07 33.23 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="69.2" cy="7.2" r="4.5" fill="#DE302C"/></svg>
+    <span>Mindlytics</span></a>
+  <nav aria-label="Main">
+    <a href="../#about">About</a>
+    <a href="../library/">The Library</a>
+    <a href="../start-here/">Start here</a>
+    <a class="btn fill" href="../#ask" style="min-height:44px;padding:0 20px" aria-label="Ask Mindlytics">Ask</a>
+  </nav>
+</header>
+<nav class="doors" aria-label="Five doors">
+  <a class="t1" href="../stories/"><img src="../marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="../income/"><img src="../marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="../skills/"><img src="../marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="../tools/"><img src="../marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="./" aria-current="page"><img src="../marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
+</nav>
+
+<style>
+.kopen{display:flex;flex-wrap:wrap;gap:40px 64px;padding-top:64px;align-items:flex-end}
+.kopen .copy{flex:1 1 440px;max-width:600px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.kopen h1{font-size:clamp(44px,5.6vw,76px);line-height:1;letter-spacing:-.03em;font-weight:350}
+.kopen .lede{font-size:20px;color:var(--muted);max-width:30em}
+.kopen .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.kopen .art{flex:1 1 380px;min-width:0}
+.kopen .art svg{width:100%;height:auto;display:block}
+.bhead{padding:56px 56px 30px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.bhead h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.bhead p{max-width:44em}
+.week{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);box-shadow:inset 6px 0 0 #6A63C2}
+.week .main{flex:1.5 1 480px;min-width:0;padding:56px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border-right:1px solid var(--line)}
+.week .when{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted)}
+.week .when b{font-weight:600;color:var(--ink)}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:30px;padding:0 11px;border:1px solid var(--line);border-radius:2px;background:var(--white);font-size:13px;font-weight:500;color:var(--ink);text-decoration:none}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c,var(--ink));display:block}
+a.chip:hover{border-color:var(--ink)}
+.week h2{font-size:clamp(34px,4.4vw,58px);line-height:1.03;letter-spacing:-.025em;font-weight:350}
+.week .what{font-size:19px;max-width:34em}
+.week .srcs{display:flex;flex-direction:column;gap:5px;font-size:14px;color:var(--muted)}
+.week .srcs b{font-weight:600;color:var(--ink)}
+.week .side{flex:1 1 320px;padding:56px 48px;background:var(--white);display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.week .side .k{font-size:13px;font-weight:600;color:#4f49a3}
+.week .side .means{font-family:var(--display);font-size:27px;line-height:1.2;letter-spacing:-.01em}
+.week .side .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.shelf{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.shelf li{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:flex-start;padding:24px 56px;border-top:1px solid var(--line)}
+.shelf li:first-child{border-top:0}
+.shelf .tb{flex:0 0 130px;display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.shelf .tb img{width:28px;height:28px}
+.shelf .tx{flex:1 1 380px;min-width:0;max-width:44em}
+.shelf .dt{flex:0 0 auto;font-size:14px;color:var(--muted)}
+.two{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.two > div{flex:1 1 380px;padding:44px 56px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;border-right:1px solid var(--line)}
+.two > div:last-child{border-right:0}
+.two b.h{font-family:var(--display);font-weight:400;font-size:26px;letter-spacing:-.01em}
+.two p{color:var(--muted);max-width:32em}
+@media (max-width:820px){.bhead{padding:44px 20px 24px}.week .main,.week .side{padding:40px 20px 40px 24px;border-right:0}.shelf li{padding:20px}.two > div{padding:32px 20px;border-right:0;border-top:1px solid var(--line)}.two > div:first-child{border-top:0}}
+</style>
+<section class="sec kopen" id="top">
+  <div class="copy">
+    <img class="hmark" src="../marks/ai-today.svg" alt="" width="56" height="56">
+    <span class="tag">AI Today</span>
+    <h1>One change a week, checked and dated</h1>
+    <p class="lede">This is not a news feed. It is the one change that matters if you are learning AI to earn, with its source, its date and what to do about it.</p>
+    <div class="acts">
+      <a class="btn fill" href="#week">This week's change</a>
+      <a class="btn" href="#listen" id="listen-jump" hidden>Listen instead</a>
+      <span class="muted">Updated weekly · if nothing is solid, we say so</span>
+    </div>
+  </div>
+  <div class="art"><svg viewBox="120 4 320 276" role="img" aria-label="A dial of five rings, one for each tab. This week's change sits on the Skills ring and the Tools ring."><circle cx="280" cy="142" r="44" fill="none" stroke="rgba(14,27,46,.10)" stroke-width="1"/><path d="M243.18 120.77 L244.06 119.40 L244.97 118.08 L245.94 116.79 L246.95 115.55 L248.00 114.35 L249.10 113.19 L250.24 112.07 L251.42 110.99 L252.64 109.97 L253.90 108.99 L255.19 108.06 L256.51 107.18 L257.87 106.35 L259.25 105.58 L260.66 104.86 L262.10 104.19 L263.56 103.58 L265.04 103.02 L266.54 102.52 L268.05 102.08 L269.58 101.70 L271.12 101.38 L272.67 101.11 L274.22 100.90 L275.79 100.76 L277.35 100.67 L278.92 100.64 L280.48 100.67 L282.04 100.76 L283.60 100.91 L285.14 101.11 L286.68 101.38 L288.20 101.70 L289.71 102.08 L291.20 102.52 L292.67 103.01 L294.12 103.55 L295.55 104.15 L296.95 104.81 L298.33 105.51 L299.67 106.27 L300.99 107.07 L302.27 107.92 L303.52 108.82 L304.73 109.77 L305.91 110.76 L307.04 111.79 L308.13 112.87 L309.18 113.98 L310.19 115.13 L311.15 116.32 L312.07 117.54 L312.94 118.79 L313.76 120.08 L314.53 121.39 L315.24 122.73 L315.91 124.10 L316.52 125.48 L317.08 126.89 L317.61 128.39 L318.45 129.71 L319.72 130.61 L321.25 130.95 L322.79 130.68 L324.10 129.85 L325.00 128.57 L325.35 127.05 L325.08 125.51 L324.41 123.91 L323.66 122.26 L322.84 120.64 L321.97 119.05 L321.04 117.50 L320.05 115.99 L319.00 114.52 L317.90 113.09 L316.75 111.71 L315.55 110.37 L314.29 109.07 L313.00 107.83 L311.65 106.64 L310.27 105.50 L308.84 104.41 L307.37 103.39 L305.87 102.41 L304.34 101.50 L302.77 100.64 L301.17 99.85 L299.54 99.12 L297.89 98.45 L296.22 97.84 L294.52 97.30 L292.81 96.82 L291.09 96.41 L289.35 96.07 L287.60 95.79 L285.84 95.57 L284.07 95.43 L282.31 95.35 L280.54 95.34 L278.78 95.39 L277.02 95.51 L275.27 95.70 L273.53 95.95 L271.80 96.27 L270.09 96.65 L268.39 97.10 L266.71 97.61 L265.06 98.19 L263.43 98.82 L261.82 99.52 L260.25 100.27 L258.70 101.09 L257.19 101.96 L255.72 102.88 L254.28 103.86 L252.88 104.90 L251.52 105.98 L250.21 107.12 L248.94 108.30 L247.71 109.53 L246.54 110.80 L245.42 112.11 L244.34 113.47 L243.32 114.86 L242.36 116.29 L241.45 117.75 L240.61 119.23 L240.41 119.78 L240.44 120.36 L240.69 120.89 L241.12 121.28 L241.67 121.48 L242.26 121.46 L242.79 121.21 Z" fill="#0B969C" fill-opacity="0.93"/><circle cx="280" cy="142" r="64" fill="none" stroke="rgba(14,27,46,.10)" stroke-width="1"/><path d="M258.65 200.74 L256.27 199.77 L253.95 198.72 L251.68 197.58 L249.46 196.34 L247.30 195.02 L245.19 193.61 L243.14 192.11 L241.16 190.54 L239.24 188.89 L237.40 187.16 L235.62 185.36 L233.93 183.49 L232.31 181.55 L230.77 179.55 L229.31 177.49 L227.95 175.37 L226.67 173.21 L225.48 170.99 L224.38 168.73 L223.38 166.42 L222.47 164.08 L221.66 161.71 L220.94 159.31 L220.33 156.88 L219.81 154.43 L219.40 151.96 L219.08 149.48 L218.87 146.99 L218.76 144.50 L218.75 142.00 L218.84 139.51 L219.04 137.02 L219.33 134.55 L219.73 132.09 L220.22 129.66 L220.81 127.24 L221.50 124.86 L222.29 122.50 L223.17 120.18 L224.14 117.91 L225.21 115.67 L226.36 113.48 L227.60 111.34 L228.93 109.26 L230.34 107.23 L231.83 105.26 L233.40 103.36 L235.04 101.52 L236.75 99.75 L238.54 98.05 L240.39 96.43 L242.30 94.89 L244.28 93.43 L246.31 92.05 L248.39 90.76 L250.52 89.55 L252.70 88.43 L254.92 87.40 L257.18 86.46 L259.56 85.59 L260.87 84.75 L261.77 83.48 L262.11 81.95 L261.84 80.42 L261.00 79.10 L259.73 78.20 L258.20 77.86 L256.67 78.13 L254.18 79.14 L251.66 80.28 L249.19 81.52 L246.77 82.86 L244.41 84.30 L242.11 85.83 L239.88 87.46 L237.72 89.17 L235.63 90.96 L233.62 92.84 L231.69 94.80 L229.84 96.83 L228.07 98.94 L226.40 101.12 L224.81 103.36 L223.32 105.66 L221.92 108.02 L220.62 110.43 L219.42 112.89 L218.33 115.40 L217.33 117.94 L216.45 120.53 L215.66 123.15 L214.99 125.79 L214.42 128.46 L213.97 131.15 L213.62 133.85 L213.39 136.56 L213.26 139.28 L213.25 142.00 L213.35 144.72 L213.55 147.42 L213.87 150.12 L214.30 152.80 L214.83 155.46 L215.48 158.09 L216.22 160.69 L217.08 163.26 L218.03 165.79 L219.09 168.27 L220.25 170.71 L221.50 173.10 L222.86 175.44 L224.30 177.71 L225.83 179.93 L227.46 182.08 L229.16 184.16 L230.95 186.16 L232.82 188.09 L234.77 189.95 L236.78 191.72 L238.87 193.40 L241.02 195.00 L243.23 196.51 L245.50 197.93 L247.83 199.25 L250.21 200.47 L252.63 201.60 L255.09 202.63 L257.57 203.54 L258.15 203.64 L258.72 203.51 L259.20 203.18 L259.51 202.68 L259.61 202.11 L259.48 201.53 L259.15 201.06 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="280" cy="142" r="84" fill="none" stroke="rgba(14,27,46,.10)" stroke-width="1"/><path d="M321.22 70.54 L324.10 72.33 L326.88 74.21 L329.57 76.21 L332.19 78.32 L334.71 80.53 L337.14 82.83 L339.47 85.24 L341.70 87.73 L343.82 90.32 L345.84 92.98 L347.75 95.73 L349.54 98.55 L351.22 101.43 L352.77 104.39 L354.20 107.40 L355.51 110.46 L356.69 113.58 L357.75 116.74 L358.67 119.94 L359.47 123.17 L360.13 126.43 L360.65 129.71 L361.04 133.00 L361.30 136.31 L361.42 139.63 L361.41 142.95 L361.26 146.26 L360.98 149.56 L360.56 152.85 L360.02 156.11 L359.33 159.35 L358.52 162.55 L357.58 165.72 L356.51 168.84 L355.32 171.92 L354.00 174.95 L352.56 177.91 L351.00 180.82 L349.32 183.65 L347.54 186.42 L345.64 189.11 L343.63 191.71 L341.52 194.24 L339.31 196.67 L337.01 199.01 L334.61 201.25 L332.13 203.40 L329.56 205.43 L326.91 207.37 L324.19 209.19 L321.40 210.89 L318.54 212.49 L315.62 213.96 L312.64 215.31 L309.61 216.54 L306.54 217.65 L303.43 218.62 L300.28 219.47 L297.10 220.19 L293.81 220.80 L292.37 221.39 L291.26 222.50 L290.66 223.94 L290.66 225.50 L291.26 226.94 L292.36 228.05 L293.80 228.65 L295.36 228.65 L298.79 227.93 L302.26 227.05 L305.69 226.04 L309.08 224.88 L312.41 223.59 L315.69 222.16 L318.91 220.61 L322.05 218.92 L325.13 217.11 L328.13 215.17 L331.04 213.12 L333.87 210.95 L336.61 208.67 L339.25 206.28 L341.78 203.78 L344.22 201.19 L346.54 198.50 L348.75 195.72 L350.85 192.85 L352.83 189.90 L354.68 186.87 L356.41 183.78 L358.01 180.61 L359.48 177.39 L360.81 174.11 L362.02 170.77 L363.08 167.40 L364.00 163.99 L364.79 160.54 L365.43 157.06 L365.93 153.57 L366.29 150.06 L366.51 146.53 L366.58 143.01 L366.51 139.48 L366.29 135.97 L365.93 132.46 L365.43 128.98 L364.79 125.52 L364.01 122.09 L363.09 118.70 L362.03 115.35 L360.84 112.04 L359.51 108.79 L358.06 105.60 L356.47 102.47 L354.76 99.41 L352.93 96.43 L350.98 93.52 L348.92 90.69 L346.74 87.96 L344.45 85.31 L342.06 82.76 L339.57 80.32 L336.98 77.97 L334.30 75.74 L331.53 73.62 L328.68 71.61 L325.75 69.72 L322.78 67.97 L322.23 67.77 L321.64 67.80 L321.11 68.05 L320.72 68.48 L320.52 69.03 L320.54 69.61 L320.79 70.14 Z" fill="#57B893" fill-opacity="0.93"/><circle cx="280" cy="142" r="104" fill="none" stroke="rgba(14,27,46,.10)" stroke-width="1"/><path d="M380.94 124.17 L381.54 128.33 L381.97 132.48 L382.23 136.64 L382.33 140.81 L382.25 144.98 L382.00 149.13 L381.58 153.27 L381.00 157.40 L380.25 161.49 L379.33 165.54 L378.25 169.56 L377.01 173.52 L375.60 177.43 L374.04 181.28 L372.33 185.05 L370.46 188.76 L368.45 192.38 L366.29 195.92 L363.99 199.36 L361.55 202.71 L358.98 205.95 L356.28 209.09 L353.45 212.11 L350.51 215.01 L347.45 217.79 L344.28 220.44 L341.01 222.96 L337.64 225.34 L334.18 227.59 L330.62 229.69 L326.99 231.64 L323.29 233.44 L319.51 235.09 L315.68 236.58 L311.78 237.91 L307.84 239.09 L303.85 240.10 L299.83 240.95 L295.78 241.63 L291.71 242.15 L287.62 242.50 L283.52 242.69 L279.41 242.71 L275.32 242.56 L271.23 242.24 L267.16 241.76 L263.12 241.11 L259.10 240.30 L255.13 239.33 L251.20 238.20 L247.32 236.91 L243.50 235.46 L239.74 233.86 L236.05 232.10 L232.44 230.20 L228.91 228.16 L225.47 225.97 L222.12 223.65 L218.87 221.19 L215.66 218.55 L214.27 217.83 L212.72 217.69 L211.23 218.16 L210.03 219.16 L209.31 220.54 L209.17 222.10 L209.64 223.59 L210.64 224.78 L214.03 227.46 L217.59 230.04 L221.25 232.47 L225.00 234.75 L228.84 236.88 L232.77 238.85 L236.76 240.65 L240.83 242.29 L244.96 243.76 L249.14 245.06 L253.38 246.19 L257.65 247.15 L261.96 247.93 L266.29 248.54 L270.64 248.97 L275.01 249.22 L279.38 249.29 L283.74 249.18 L288.10 248.90 L292.44 248.44 L296.76 247.81 L301.04 247.00 L305.29 246.01 L309.49 244.86 L313.64 243.53 L317.73 242.04 L321.76 240.38 L325.71 238.56 L329.59 236.58 L333.38 234.45 L337.07 232.16 L340.67 229.73 L344.17 227.15 L347.56 224.44 L350.83 221.59 L353.98 218.61 L357.01 215.51 L359.91 212.28 L362.67 208.94 L365.29 205.50 L367.77 201.95 L370.11 198.30 L372.29 194.57 L374.31 190.75 L376.18 186.85 L377.89 182.88 L379.43 178.85 L380.81 174.76 L382.02 170.61 L383.06 166.43 L383.93 162.20 L384.62 157.95 L385.15 153.67 L385.49 149.38 L385.66 145.07 L385.66 140.77 L385.48 136.47 L385.13 132.19 L384.60 127.92 L383.90 123.71 L383.70 123.16 L383.31 122.73 L382.77 122.48 L382.19 122.46 L381.64 122.66 L381.21 123.06 L380.96 123.59 Z" fill="#2F86D2" fill-opacity="0.93"/><circle cx="280" cy="142" r="124" fill="none" stroke="rgba(14,27,46,.10)" stroke-width="1"/><path d="M164.90 183.93 L163.32 179.16 L161.94 174.37 L160.76 169.53 L159.78 164.64 L159.00 159.72 L158.42 154.78 L158.04 149.82 L157.87 144.84 L157.89 139.87 L158.12 134.90 L158.55 129.95 L159.19 125.02 L160.02 120.12 L161.05 115.27 L162.28 110.46 L163.70 105.70 L165.31 101.01 L167.12 96.39 L169.10 91.85 L171.27 87.40 L173.62 83.04 L176.15 78.77 L178.84 74.62 L181.70 70.58 L184.73 66.67 L187.90 62.88 L191.23 59.22 L194.70 55.71 L198.32 52.34 L202.06 49.12 L205.93 46.05 L209.93 43.15 L214.03 40.42 L218.24 37.85 L222.55 35.46 L226.96 33.25 L231.45 31.21 L236.01 29.37 L240.65 27.71 L245.34 26.24 L250.10 24.97 L254.89 23.89 L259.73 23.01 L264.60 22.32 L269.49 21.83 L274.39 21.55 L279.30 21.46 L284.21 21.57 L289.10 21.89 L293.98 22.40 L298.83 23.11 L303.65 24.01 L308.42 25.11 L313.15 26.41 L317.81 27.89 L322.41 29.57 L326.94 31.42 L331.38 33.46 L335.74 35.68 L340.07 38.12 L341.56 38.59 L343.11 38.45 L344.50 37.74 L345.50 36.54 L345.98 35.05 L345.84 33.50 L345.12 32.11 L343.93 31.11 L339.41 28.67 L334.73 26.38 L329.96 24.29 L325.12 22.39 L320.20 20.69 L315.21 19.20 L310.17 17.91 L305.09 16.82 L299.96 15.95 L294.81 15.28 L289.64 14.82 L284.45 14.58 L279.26 14.54 L274.07 14.72 L268.90 15.11 L263.75 15.71 L258.63 16.52 L253.54 17.53 L248.51 18.75 L243.53 20.18 L238.61 21.80 L233.77 23.62 L229.00 25.64 L224.33 27.85 L219.75 30.25 L215.27 32.83 L210.90 35.59 L206.65 38.53 L202.52 41.63 L198.53 44.90 L194.67 48.33 L190.96 51.91 L187.39 55.64 L183.98 59.51 L180.74 63.51 L177.66 67.65 L174.75 71.90 L172.02 76.26 L169.47 80.73 L167.10 85.30 L164.93 89.96 L162.94 94.71 L161.15 99.52 L159.56 104.41 L158.17 109.36 L156.99 114.35 L156.00 119.39 L155.23 124.46 L154.66 129.56 L154.30 134.68 L154.14 139.80 L154.20 144.93 L154.47 150.04 L154.94 155.14 L155.62 160.22 L156.50 165.26 L157.59 170.26 L158.89 175.21 L160.38 180.10 L162.06 184.89 L162.35 185.40 L162.82 185.76 L163.38 185.91 L163.96 185.83 L164.47 185.54 L164.82 185.07 L164.98 184.51 Z" fill="#6A63C2" fill-opacity="0.93"/><circle cx="294.6" cy="224.7" r="9" fill="#fff" stroke="#57B893" stroke-width="3"/><circle cx="213.2" cy="221.7" r="9" fill="#fff" stroke="#2F86D2" stroke-width="3"/><circle cx="280" cy="142" r="22" fill="none" stroke="#F2B10C" stroke-width="2.6"/><circle cx="280" cy="142" r="12" fill="#DE302C"/></svg></div>
+</section>
+
+<section class="week" id="week">
+  <div class="main">
+    <div class="when"><b>Week of 28 December 2026</b><span class="chip"><i style="--c:#5F6E86"></i>Region: Global</span></div>
+    <h2>Cursor's pricing page now opens Grok's plans</h2>
+    <p class="what">On 28 December 2026 the address cursor.com/pricing opened the plans page at grok.com. That page lists a free plan, then Plus at US$8 a month. SpaceX, which owns Grok, bought Cursor's maker in 2026 for US$60 billion in shares.</p>
+    <div class="srcs">
+      <span><b>Opened by us</b> <a class="lnk" href="https://cursor.com/pricing" rel="noopener">cursor.com/pricing</a>, which opened <a class="lnk" href="https://grok.com/pricing" rel="noopener">grok.com/pricing</a>, 28 December 2026</span>
+      <span><b>The sale</b> <a class="lnk" href="https://techcrunch.com/2026/06/16/spacex-to-acquire-cursor-for-60b-in-stock-days-after-blockbuster-ipo/" rel="noopener">TechCrunch, 16 June 2026</a> · <a class="lnk" href="https://www.advisorperspectives.com/articles/2026/08/14/spacex-completes-60-billion-cursor-acquisition?firm=bloomberg-news" rel="noopener">Bloomberg, 14 August 2026</a></span>
+      <span><b>Not confirmed</b> Which Grok plan covers the Cursor editor. The plans page does not name Cursor.</span>
+    </div>
+  </div>
+  <div class="side">
+    <span class="k">What it means for you</span>
+    <p class="means">If Cursor is in your plan, check which plan covers it before you pay.</p>
+    <p class="muted">The free Cursor course on our Skills tab still opened on 28 December 2026.</p>
+    <div class="acts"><a class="chip" href="../skills/#path-makers"><i style="--c:#57B893"></i>Skills: the Makers path</a><a class="chip" href="../tools/#t-cursor"><i style="--c:#2F86D2"></i>Tools: the Cursor card</a><a class="chip" href="../stories/#companies"><i style="--c:#0B969C"></i>Stories: how Cursor started</a></div>
+  </div>
+</section>
+
+<div class="bhead" id="shelves">
+  <span class="tag">Changed on our shelves</span>
+  <h2>What we changed on our own pages, and why</h2>
+  <p class="muted">When a price, a course or a figure on this site turns out to be different at its source, it is listed here with the date.</p>
+</div>
+<ul class="shelf">
+  <li><span class="tb"><img src="../marks/tools.svg" alt="" width="28" height="28">Tools</span><span class="tx">Cursor's price page moved to Grok's plans. The Cursor card now says "Changed. Check before you pay." <a class="lnk" href="../tools/#t-cursor">See the card</a></span><span class="dt">28 December 2026</span></li>
+  <li><span class="tb"><img src="../marks/tools.svg" alt="" width="28" height="28">Tools</span><span class="tx">Four tools had an offer running on the day: ElevenLabs, Vercel, QuickBooks and Sender.net. Our cards give the list price, or say to check. <a class="lnk" href="../tools/">Open Tools</a></span><span class="dt">28 December 2026</span></li>
+  <li><span class="tb"><img src="../marks/skills.svg" alt="" width="28" height="28">Skills</span><span class="tx">Every course was re-opened at its provider, and its length, level and cost were written again from that page. Three courses state no length. <a class="lnk" href="../skills/#skills">See the paths</a></span><span class="dt">28 December 2026</span></li>
+  <li><span class="tb"><img src="../marks/stories.svg" alt="" width="28" height="28">Stories</span><span class="tx">The podcast count now comes from the Podcast Index: about 4.7 million podcasts and 166 million episodes, as Libsyn reported in September 2026. <a class="lnk" href="../stories/#recall">See it in place</a></span><span class="dt">28 December 2026</span></li>
+</ul>
+
+<img class="flow" src="../marks/flow-5.svg" alt="" width="1180" height="130">
+<div class="bhead" id="earlier">
+  <span class="tag">Earlier weeks</span>
+  <h2>This is the first week</h2>
+  <p class="muted">Each week's change will stay here, with its date. Nothing is taken down when the next one arrives.</p>
+</div>
+<div class="two">
+  <div><b class="h">The earlier weekly drop</b><p>The tools site ran a weekly list by region until June 2026. Those items are out of date, so they are not carried over.</p><a class="lnk" href="https://tools.mindlytics.xyz/#ai-today" rel="noopener">Open it on the earlier site</a></div>
+  <div><b class="h">Where we read</b><span class="st plan">Planned</span><p>A short list of the newsletters and podcasts we follow. Each link will be opened before it is listed.</p></div>
+</div>
+<section class="wl" id="waitlist" data-keen="ai-today">
+  <div class="txt">
+    <span class="tag">Founding list</span>
+    <h2>Be first when it opens</h2>
+    <p class="muted">Leave your email and say what you want most. That tells us what to build first. Founding members get 10% extra on everything they buy, for life.</p>
+  </div>
+  <form id="wl-form" novalidate>
+    <div class="row2">
+      <div class="f"><label for="wl-email">Your email</label><input id="wl-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="f"><label for="wl-keen">I want this most</label><select id="wl-keen"><option value="all">Everything Mindlytics</option><option value="ai-today">AI Today by email, weekly</option><option value="pinpoint">Pinpoint: a plan tailored to me</option><option value="podcast-recall">Podcast recall</option><option value="bloomscroll">Bloomscroll</option><option value="tailored-guides">Tailored guides and downloads</option><option value="check-my-idea">Check my idea</option><option value="where-do-i-stand">Where do I stand today?</option><option value="plot-my-path">Plot my path</option><option value="ask">Ask Mindlytics</option><option value="membership">Library membership</option></select></div>
+    </div>
+    <div><button class="btn fill" type="submit">Join the founding list</button></div>
+    <p class="note" id="wl-note" aria-live="polite">Free. No card. The signup opens on Beehiiv, where you confirm your email.</p>
+  </form>
+</section>
+
+</div>
+
+<style>
+.night{background:var(--night);color:#fff}
+.night .in{max-width:1180px;margin:0 auto;padding:88px 56px;display:flex;flex-wrap:wrap;gap:40px 72px;border-left:1px solid rgba(255,255,255,.14);border-right:1px solid rgba(255,255,255,.14)}
+.night h2{flex:1 1 360px;font-size:clamp(34px,4vw,52px);line-height:1.05;font-weight:350}
+.night .pl{flex:1 1 360px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.night .pl b{display:block;font-weight:600}
+.night .pl span.t{color:#B8C4D4;font-size:16px}
+.night audio{width:100%;max-width:460px}
+.night audio[hidden]{display:none}
+.night .listen{display:flex;flex-direction:column;gap:10px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);width:100%}
+.night .listen p{color:#B8C4D4;font-size:16px}
+.night .st.plan{color:#F2B10C}.night .st.pre{color:#fff}
+@media (max-width:760px){.night .in{padding:56px 20px}}
+</style>
+<section class="night" id="rules">
+  <div class="in">
+    <h2>How an item gets on this page</h2>
+    <div class="pl">
+      <div><b>One a week</b><span class="t">One change, not a list. If nothing that week is solid, the page says so.</span></div>
+      <div><b>Opened at the source</b><span class="t">Each item names its source and the date we opened it. What we could not confirm is listed as not confirmed.</span></div>
+      <div><b>A person approves it</b><span class="t">An AI drafts the item each Monday. Raj checks it and approves it before it appears here.</span></div>
+      <div><b>One line on what to do</b><span class="t">Each item points to the tab it touches. It is information, not financial advice.</span></div>
+      <div class="listen" id="listen">
+        <span class="st plan" id="listen-mark">Planned</span>
+        <p id="listen-line">A narration of this page is not recorded yet.</p>
+        <audio id="listen-audio" controls preload="none" hidden></audio>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="frame">
+
+<style>
+.next{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.next h2{font-size:clamp(32px,3.6vw,46px);line-height:1.08}
+.next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+</style>
+<section class="sec next" id="next">
+  <span class="tag">Back to the start</span>
+  <h2>Now pick the door that fits you</h2>
+  <p class="muted" style="max-width:540px">You have seen all five tabs. Start with a story close to yours, or see every app on the shelves.</p>
+  <div class="acts">
+    <a class="btn fill" href="../stories/">Open Stories</a>
+    <a class="btn" href="../library/">Open the Library</a>
+  </div>
+</section>
+
+<style>
+.foot{padding:56px 56px 0;overflow:hidden}
+.cols{display:flex;flex-wrap:wrap;gap:30px 36px;font-size:15px}
+.cols div{flex:1 1 130px;display:flex;flex-direction:column;gap:9px}
+.cols b{font-weight:600}
+.cols a{color:var(--muted);text-decoration:none}
+.cols a:hover{color:var(--accent)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.mark{font-family:var(--display);font-weight:300;font-size:clamp(84px,17vw,210px);line-height:.9;letter-spacing:-.04em;color:rgba(14,27,46,.06);text-align:center;margin:24px 0 -0.12em;user-select:none;white-space:nowrap}
+@media (max-width:760px){.foot{padding:44px 20px 0}}
+</style>
+<style>.fmotto{margin:44px 0 0;text-align:center;font-family:var(--display);font-size:clamp(24px,3vw,38px);line-height:1.15;letter-spacing:-.015em}.fmotto span{display:block;margin-top:8px;font-family:var(--body);font-size:17px;letter-spacing:0;color:var(--muted)}</style>
+<footer class="foot">
+  <div class="cols">
+    <div><b>Stories</b><a href="../stories/">All stories</a><a href="../stories/#people">By starting point</a></div>
+    <div><b>Income</b><a href="../income/">Income paths</a><a href="../income/#plot">Plot my path</a></div>
+    <div><b>Skills</b><a href="../skills/">Skill paths</a><a href="../skills/#skills">Free courses</a></div>
+    <div><b>Tools</b><a href="../tools/">Borrow a stack</a><a href="../library/">The Library</a></div>
+    <div><b>AI Today</b><a href="./">This week</a><a href="#shelves">Changed on our shelves</a></div>
+    <div><b>Company</b><a href="../#about">About us</a><a href="../start-here/">Start here</a><a href="../start-here/#status">What exists today</a><a href="../classic/#legal">Terms and privacy</a></div>
+  </div>
+  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
+  <p class="fmotto">Be a builder, not a consumer.<span>It's not rocket science. Learn and earn.</span></p>
+  <div class="mark" aria-hidden="true">Mindlytics</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  function byId(id) { return document.getElementById(id); }
+  var AUDIO = "media/ai-today.mp3";
+  if (window.fetch) {
+    fetch(AUDIO, { method: "HEAD" }).then(function (r) {
+      var type = r.headers.get("content-type") || "";
+      if (r.ok && type.indexOf("audio") === 0) {
+        var a = byId("listen-audio");
+        a.src = AUDIO;
+        a.hidden = false;
+        byId("listen-jump").hidden = false;
+        byId("listen-mark").className = "st pre";
+        byId("listen-mark").textContent = "Live";
+        byId("listen-line").textContent = "Listen to this page. The narration is an AI voice, not a recording of Raj.";
+      }
+    }).catch(function () { return null; });
+  }
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("wl-form");
+  if (!form) { return; }
+  var email = document.getElementById("wl-email");
+  var keen = document.getElementById("wl-keen");
+  var note = document.getElementById("wl-note");
+  var sec = document.getElementById("waitlist");
+  if (sec.getAttribute("data-keen")) { keen.value = sec.getAttribute("data-keen"); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-keen-pick]"), function (a) {
+    a.addEventListener("click", function () {
+      keen.value = a.getAttribute("data-keen-pick");
+      window.setTimeout(function () { email.focus(); }, 60);
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      note.textContent = "Please enter a valid email address.";
+      email.focus();
+      return;
+    }
+    var url = "https://mindlytics.beehiiv.com/subscribe?email=" + encodeURIComponent(v) + "&utm_source=mindlytics_site&utm_medium=founding_list&utm_campaign=" + encodeURIComponent(keen.value);
+    window.open(url, "_blank", "noopener");
+    note.textContent = "The signup opened in a new tab. Confirm there and you are on the list.";
+  });
+})();
+</script>
+</body>
+</html>

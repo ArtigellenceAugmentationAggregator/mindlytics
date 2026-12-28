@@ -1,5 +1,7 @@
 # Mindlytics
 
+> Be a builder, not a consumer. It's not rocket science. Learn and earn.
+
 > Mindlytics collects published, sourced stories of people who changed what they earn. It sets out what they reported earning, what they learned and the tools they used, so a visitor can plan their own path. Built in Sydney, Australia, by Raj Singh.
 
 Last updated: 28 December 2026.
@@ -11,6 +13,7 @@ Last updated: 28 December 2026.
 - [Income](https://mindlytics.xyz/income/): the ten reported incomes side by side, eight kinds of work, and eleven sample plans.
 - [Skills](https://mindlytics.xyz/skills/): twelve skills on three paths (everyone with no code, office and business, makers and builders), thirteen checked courses with the provider's stated length, level and cost, and a time picker that shows which fit.
 - [Tools](https://mindlytics.xyz/tools/): 47 tools named in the stories and sample plans, each with where you can start and the first paid step, as shown on the tool's own page on 28 December 2026.
+- [AI Today](https://mindlytics.xyz/ai-today/): one checked AI change a week with its source, date and what it means, plus what changed on the site's own pages. Each item is drafted by an AI and approved by a person before it appears.
 - [The Library](https://mindlytics.xyz/library/): every app and its status.
 
 ## What is live and what is planned
