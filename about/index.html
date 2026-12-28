@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mindlytics.xyz/about/">
+<title>About | Mindlytics</title>
+<meta name="description" content="Who runs Mindlytics, how the five tabs fit together, the rules it holds itself to, and its terms and privacy in plain words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<style>
+/* Same signature as the home page: framed column, hairline rails, one accent. This page's own element is the time bar: each course drawn to its stated length. */
+:root{color-scheme:light;--paper:#F2F5F8;--panel:#E7ECF2;--white:#FFFFFF;--ink:#0E1B2E;--muted:#4A5A72;--line:rgba(14,27,46,.15);--night:#0C1524;--accent:#B4232C;--you:var(--accent);--story:#5F6E86;--income:#8A6200;--sun:#F2B10C;--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--label:"Michroma","Eurostile","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+p{margin:0}
+.frame{max-width:1180px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.sec{padding:76px 56px;border-bottom:1px solid var(--line)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--accent)}
+.tag::before{content:"";width:7px;height:7px;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn[hidden]{display:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.muted{color:var(--muted)}
+.lnk{color:var(--accent);text-underline-offset:4px}
+/* Status marks: what exists and what is planned */
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.st.pre{color:var(--accent)}.st.pre::before{background:currentColor}
+.st.old{color:var(--story)}.st.old::before{background:currentColor}
+.st.plan{color:var(--income)}
+@media (max-width:760px){.sec{padding:48px 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.hmark{display:block;width:56px;height:56px;flex:0 0 auto}
+.hm{display:flex;align-items:center;gap:12px}
+.hm img{width:34px;height:34px;flex:0 0 34px}
+.wl{position:relative;display:flex;flex-wrap:wrap;background:var(--white);border-bottom:1px solid var(--line)}
+.wl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.wl .txt{flex:1 1 320px;padding:60px 56px 52px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wl h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.wl form{flex:1.2 1 420px;min-width:0;padding:60px 56px 52px;display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--line)}
+.wl .row2{display:flex;flex-wrap:wrap;gap:12px}
+.wl .f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.wl label{font-size:14px;font-weight:600}
+.wl input,.wl select{height:48px;width:100%;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.wl .note{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}.wl .txt{padding:44px 20px 12px}.wl form{padding:16px 20px 44px;border-left:0}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
+<div class="frame">
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 56px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:76px;height:38px;display:block}
+.brand span{font-family:var(--display);font-size:29px;font-weight:560;letter-spacing:-.025em}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--accent)}
+.bar nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.doors{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.doors a{flex:1 1 120px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 12px;border-right:1px solid var(--line);font-weight:600;font-size:16px;text-decoration:none}
+.doors a:last-child{border-right:0}
+.doors a:hover{background:var(--white);color:var(--accent)}
+.doors a[aria-current="page"]{background:var(--ink);color:#fff}
+@media (max-width:760px){.bar{padding:14px 20px}}
+</style>
+<header class="bar">
+  <a class="brand" href="../" aria-label="Mindlytics home">
+    <svg viewBox="0 0 76 38" aria-hidden="true"><path d="M3.69 34.58 L4.85 33.25 L6.05 31.95 L7.29 30.68 L8.55 29.45 L9.84 28.25 L11.16 27.07 L12.50 25.93 L13.85 24.81 L15.23 23.71 L16.62 22.64 L18.02 21.58 L19.43 20.54 L20.85 19.51 L22.28 18.50 L23.71 17.50 L25.14 16.50 L26.57 15.51 L28.00 14.51 L29.43 13.52 L30.85 12.52 L32.27 11.51 L33.68 10.49 L34.66 9.43 L35.16 8.07 L35.10 6.63 L34.49 5.32 L33.43 4.34 L32.07 3.84 L30.63 3.90 L29.32 4.51 L27.87 5.60 L26.44 6.74 L25.05 7.90 L23.69 9.11 L22.36 10.34 L21.06 11.60 L19.78 12.88 L18.52 14.19 L17.29 15.51 L16.08 16.86 L14.89 18.21 L13.71 19.58 L12.55 20.95 L11.40 22.34 L10.26 23.72 L9.13 25.11 L8.00 26.51 L6.87 27.90 L5.74 29.29 L4.60 30.67 L3.46 32.05 L2.31 33.42 L2.14 33.73 L2.10 34.07 L2.20 34.41 L2.42 34.69 L2.73 34.86 L3.07 34.90 L3.41 34.80 Z" fill="#0B969C" fill-opacity="0.93"/><path d="M27.97 6.38 L27.70 7.26 L27.43 8.14 L27.17 9.02 L26.93 9.90 L26.68 10.79 L26.45 11.68 L26.22 12.57 L26.01 13.46 L25.80 14.35 L25.60 15.24 L25.40 16.14 L25.22 17.04 L25.04 17.93 L24.87 18.84 L24.71 19.74 L24.56 20.64 L24.42 21.55 L24.28 22.46 L24.16 23.36 L24.04 24.28 L23.92 25.19 L23.82 26.10 L23.95 27.54 L24.62 28.82 L25.72 29.75 L27.10 30.18 L28.54 30.05 L29.82 29.38 L30.75 28.28 L31.18 26.90 L31.27 26.05 L31.38 25.20 L31.49 24.36 L31.61 23.52 L31.73 22.68 L31.87 21.84 L32.01 21.00 L32.15 20.16 L32.31 19.33 L32.47 18.49 L32.65 17.66 L32.82 16.83 L33.01 16.00 L33.20 15.18 L33.41 14.35 L33.61 13.53 L33.83 12.71 L34.05 11.89 L34.29 11.07 L34.53 10.25 L34.77 9.43 L35.03 8.62 L35.19 7.18 L34.78 5.80 L33.88 4.67 L32.62 3.97 L31.18 3.81 L29.80 4.22 L28.67 5.12 Z" fill="#57B893" fill-opacity="0.93"/><path d="M29.52 29.24 L30.51 28.52 L31.50 27.81 L32.50 27.12 L33.50 26.43 L34.52 25.76 L35.53 25.10 L36.56 24.45 L37.59 23.82 L38.63 23.19 L39.67 22.57 L40.72 21.96 L41.77 21.37 L42.83 20.78 L43.89 20.20 L44.96 19.63 L46.04 19.07 L47.11 18.51 L48.20 17.97 L49.28 17.43 L50.37 16.89 L51.47 16.37 L52.57 15.85 L53.73 15.00 L54.48 13.76 L54.70 12.33 L54.35 10.93 L53.50 9.77 L52.26 9.02 L50.83 8.80 L49.43 9.15 L48.27 9.70 L47.12 10.26 L45.98 10.84 L44.84 11.43 L43.71 12.03 L42.59 12.64 L41.48 13.26 L40.37 13.90 L39.27 14.54 L38.17 15.20 L37.08 15.86 L36.00 16.54 L34.92 17.22 L33.85 17.91 L32.79 18.62 L31.73 19.33 L30.67 20.05 L29.63 20.78 L28.58 21.51 L27.54 22.25 L26.51 23.01 L25.48 23.76 L24.58 24.75 L24.13 26.00 L24.20 27.32 L24.76 28.52 L25.75 29.42 L27.00 29.87 L28.32 29.80 Z" fill="#2F86D2" fill-opacity="0.93"/><path d="M47.49 11.32 L47.22 12.13 L46.96 12.94 L46.71 13.76 L46.47 14.57 L46.23 15.39 L46.00 16.21 L45.77 17.03 L45.56 17.85 L45.35 18.67 L45.15 19.50 L44.96 20.33 L44.77 21.15 L44.59 21.99 L44.42 22.82 L44.26 23.65 L44.10 24.49 L43.96 25.33 L43.81 26.16 L43.68 27.01 L43.56 27.85 L43.44 28.69 L43.33 29.54 L43.43 30.98 L44.08 32.27 L45.17 33.22 L46.54 33.67 L47.98 33.57 L49.27 32.92 L50.22 31.83 L50.67 30.46 L50.77 29.68 L50.88 28.90 L51.00 28.13 L51.12 27.35 L51.25 26.58 L51.38 25.81 L51.53 25.04 L51.68 24.27 L51.83 23.50 L52.00 22.74 L52.17 21.97 L52.35 21.21 L52.53 20.45 L52.72 19.69 L52.92 18.94 L53.13 18.18 L53.34 17.43 L53.56 16.67 L53.79 15.92 L54.02 15.17 L54.26 14.43 L54.51 13.68 L54.69 12.25 L54.31 10.85 L53.43 9.71 L52.18 8.99 L50.75 8.81 L49.35 9.19 L48.21 10.07 Z" fill="#6A63C2" fill-opacity="0.93"/><path d="M49.23 32.58 L50.09 31.82 L50.94 31.04 L51.79 30.26 L52.62 29.47 L53.45 28.67 L54.29 27.87 L55.12 27.06 L55.95 26.25 L56.79 25.45 L57.64 24.64 L58.49 23.85 L59.35 23.06 L60.23 22.28 L61.12 21.52 L62.03 20.77 L62.95 20.04 L63.88 19.33 L64.84 18.65 L65.82 17.99 L66.81 17.36 L67.83 16.77 L68.87 16.21 L69.11 16.02 L69.26 15.75 L69.30 15.44 L69.21 15.13 L69.02 14.89 L68.75 14.74 L68.44 14.70 L68.13 14.79 L67.07 15.33 L65.99 15.85 L64.91 16.36 L63.82 16.86 L62.73 17.36 L61.64 17.85 L60.54 18.34 L59.44 18.84 L58.34 19.34 L57.24 19.84 L56.14 20.36 L55.05 20.89 L53.96 21.44 L52.88 22.01 L51.81 22.59 L50.75 23.20 L49.71 23.83 L48.68 24.49 L47.67 25.18 L46.68 25.89 L45.71 26.64 L44.77 27.42 L43.96 28.47 L43.60 29.75 L43.77 31.07 L44.42 32.23 L45.47 33.04 L46.75 33.40 L48.07 33.23 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="69.2" cy="7.2" r="4.5" fill="#DE302C"/></svg>
+    <span>Mindlytics</span></a>
+  <nav aria-label="Main">
+    <a href="./">About</a>
+    <a href="../library/">The Library</a>
+    <a href="../start-here/">Start here</a>
+    <a class="btn fill" href="../#ask" style="min-height:44px;padding:0 20px" aria-label="Ask Mindlytics">Ask</a>
+  </nav>
+</header>
+<nav class="doors" aria-label="Five doors">
+  <a class="t1" href="../stories/"><img src="../marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="../income/"><img src="../marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="../skills/"><img src="../marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="../tools/"><img src="../marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="../ai-today/"><img src="../marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
+</nav>
+
+<style>
+.kopen{display:flex;flex-wrap:wrap;gap:40px 64px;padding-top:64px;align-items:flex-end}
+.kopen .copy{flex:1 1 440px;max-width:600px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.kopen h1{font-size:clamp(44px,5.6vw,76px);line-height:1;letter-spacing:-.03em;font-weight:350}
+.kopen .lede{font-size:20px;color:var(--muted);max-width:30em}
+.kopen .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.kopen .art{flex:1 1 380px;min-width:0}
+.kopen .art svg{width:100%;height:auto;display:block}
+.bhead{padding:56px 56px 30px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.bhead h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.bhead p{max-width:44em}
+.who{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.who .txt{flex:1.2 1 420px;padding:56px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;border-right:1px solid var(--line)}
+.who h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.who .txt p{font-size:19px;max-width:32em}
+.who dl{flex:1 1 320px;margin:0;padding:44px 56px;background:var(--white);display:flex;flex-direction:column}
+.who dl div{display:flex;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:15px}
+.who dl div:first-child{border-top:0}
+.who dt{flex:0 0 100px;color:var(--muted)}
+.who dd{margin:0;font-weight:600;min-width:0;overflow-wrap:anywhere}
+.tabs5{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));border-bottom:1px solid var(--line)}
+.tb{padding:26px 28px 28px;border-right:1px solid var(--line);border-top:1px solid var(--line);margin-top:-1px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;text-decoration:none;color:var(--ink);box-shadow:inset 0 4px 0 var(--c,transparent)}
+.tb:hover{background:var(--white)}
+.tb img{width:40px;height:40px}
+.tb b{font-family:var(--display);font-weight:400;font-size:25px;letter-spacing:-.01em}
+.tb span{font-size:15px;color:var(--muted)}
+.subh{padding:22px 56px;border-bottom:1px solid var(--line);font-size:15px;font-weight:600}
+.fit{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.fs{flex:1 1 190px;padding:26px 28px 30px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:7px;align-items:flex-start}
+.fs:first-child{padding-left:56px}.fs:last-child{border-right:0}
+.fs .n{font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.fs b{font-family:var(--display);font-weight:400;font-size:23px;line-height:1.15;letter-spacing:-.01em}
+.why{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));border-bottom:1px solid var(--line)}
+.wy{padding:28px 32px 30px 56px;border-right:1px solid var(--line);border-top:1px solid var(--line);margin-top:-1px;display:flex;flex-direction:column;gap:7px}
+.wy b{font-family:var(--display);font-weight:400;font-size:25px;letter-spacing:-.01em}
+.wy span{color:var(--muted);max-width:30em}
+.fine{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));border-bottom:1px solid var(--line)}
+.fp{padding:24px 32px 26px 56px;border-right:1px solid var(--line);border-top:1px solid var(--line);margin-top:-1px;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.fp b{font-weight:600;font-size:16px}
+.fp span{color:var(--muted)}
+.ver{padding:16px 56px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.raj{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.raj .txt{flex:1.3 1 440px;padding:56px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;border-right:1px solid var(--line)}
+.raj h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.raj .txt p{font-size:18px;max-width:34em}
+.raj .side{flex:1 1 300px;padding:56px;background:var(--white);display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.raj .side .q{font-family:var(--display);font-size:30px;line-height:1.15;letter-spacing:-.015em}
+.qas{padding:10px 56px 40px;border-bottom:1px solid var(--line)}
+.qa{border-bottom:1px solid var(--line);padding:18px 0}
+.qa:last-child{border-bottom:0}
+.qa summary{cursor:pointer;font-family:var(--display);font-size:23px;letter-spacing:-.01em}
+.qa p{margin-top:10px;color:var(--muted);max-width:44em}
+@media (max-width:820px){.bhead{padding:44px 20px 24px}.who .txt,.who dl,.raj .txt,.raj .side{padding:40px 20px;border-right:0}.tb,.wy,.fp{padding:22px 20px 24px;border-right:0}.fs,.fs:first-child{padding:20px;border-right:0;border-top:1px solid var(--line)}.subh,.ver{padding:16px 20px}.qas{padding:6px 20px 30px}}
+</style>
+<section class="sec kopen" id="top">
+  <div class="copy">
+    <span class="tag">About us</span>
+    <h1>Who is behind Mindlytics</h1>
+    <p class="lede">Be a builder, not a consumer. It's not rocket science. Learn and earn. This page says who runs the site, how it works and what it does with your details.</p>
+    <div class="acts">
+      <a class="btn fill" href="#talk">Talk to Raj</a>
+      <a class="btn" href="#terms">Terms and privacy</a>
+    </div>
+  </div>
+  <div class="art"><svg viewBox="0 0 560 280" role="img" aria-label="Five lines in the five tab colours, meeting at one point."><path d="M29.79 45.71 L35.67 46.59 L41.56 47.38 L47.45 48.09 L53.35 48.72 L59.24 49.27 L65.14 49.73 L71.03 50.11 L76.93 50.42 L82.83 50.64 L88.72 50.79 L94.62 50.88 L100.52 50.89 L106.41 50.85 L112.30 50.75 L118.20 50.60 L124.09 50.42 L129.97 50.20 L135.86 49.95 L141.74 49.68 L147.62 49.40 L153.50 49.12 L159.37 48.85 L165.24 48.59 L171.11 48.35 L176.97 48.14 L182.83 47.97 L188.68 47.85 L194.53 47.78 L200.38 47.76 L206.23 47.82 L212.07 47.94 L217.91 48.14 L223.74 48.43 L229.57 48.80 L235.40 49.26 L241.23 49.81 L247.05 50.46 L252.87 51.21 L258.69 52.05 L264.51 53.00 L270.33 54.05 L276.15 55.20 L281.97 56.44 L287.79 57.79 L293.61 59.23 L299.42 60.76 L305.25 62.39 L311.07 64.10 L316.89 65.89 L322.72 67.77 L328.54 69.72 L334.37 71.75 L340.20 73.84 L346.03 76.00 L351.87 78.21 L357.70 80.48 L363.54 82.80 L369.38 85.17 L375.22 87.57 L381.06 90.02 L386.91 92.50 L392.75 95.00 L398.60 97.54 L404.45 100.10 L410.30 102.69 L416.15 105.30 L422.00 107.92 L427.85 110.57 L433.70 113.23 L439.55 115.91 L445.40 118.61 L451.25 121.33 L457.09 124.07 L462.94 126.83 L468.78 129.62 L474.63 132.43 L480.47 135.28 L486.31 138.15 L492.14 141.07 L497.99 144.03 L499.68 144.49 L501.43 144.27 L502.95 143.40 L504.03 142.01 L504.49 140.32 L504.27 138.57 L503.40 137.05 L502.01 135.97 L496.11 133.07 L490.19 130.20 L484.28 127.37 L478.37 124.58 L472.47 121.82 L466.56 119.09 L460.66 116.38 L454.75 113.70 L448.85 111.04 L442.95 108.40 L437.05 105.77 L431.15 103.17 L425.25 100.59 L419.35 98.02 L413.45 95.47 L407.55 92.95 L401.65 90.44 L395.75 87.96 L389.84 85.51 L383.94 83.09 L378.03 80.70 L372.12 78.34 L366.21 76.03 L360.30 73.76 L354.38 71.55 L348.47 69.38 L342.55 67.27 L336.63 65.23 L330.71 63.25 L324.78 61.34 L318.86 59.52 L312.93 57.77 L307.00 56.10 L301.08 54.53 L295.14 53.04 L289.21 51.65 L283.28 50.36 L277.35 49.16 L271.42 48.07 L265.49 47.08 L259.56 46.19 L253.63 45.41 L247.70 44.72 L241.77 44.14 L235.85 43.65 L229.93 43.26 L224.01 42.96 L218.09 42.75 L212.18 42.62 L206.27 42.57 L200.37 42.59 L194.47 42.68 L188.57 42.83 L182.67 43.03 L176.78 43.27 L170.89 43.56 L165.01 43.87 L159.13 44.21 L153.25 44.56 L147.38 44.91 L141.51 45.26 L135.64 45.60 L129.78 45.93 L123.91 46.22 L118.05 46.48 L112.20 46.70 L106.34 46.87 L100.48 46.99 L94.63 47.05 L88.78 47.04 L82.92 46.97 L77.07 46.82 L71.22 46.59 L65.36 46.29 L59.51 45.90 L53.65 45.44 L47.80 44.89 L41.94 44.25 L36.08 43.54 L30.21 42.74 L29.63 42.78 L29.10 43.03 L28.71 43.47 L28.51 44.02 L28.55 44.60 L28.80 45.13 L29.24 45.52 Z" fill="#0B969C" fill-opacity="0.93"/><path d="M30.30 93.80 L36.18 92.63 L42.06 91.47 L47.94 90.34 L53.81 89.24 L59.68 88.18 L65.54 87.18 L71.41 86.23 L77.27 85.35 L83.13 84.54 L88.98 83.81 L94.83 83.17 L100.68 82.62 L106.53 82.16 L112.37 81.80 L118.21 81.54 L124.05 81.38 L129.89 81.32 L135.73 81.36 L141.57 81.50 L147.40 81.74 L153.24 82.08 L159.07 82.52 L164.91 83.04 L170.75 83.65 L176.59 84.35 L182.43 85.12 L188.27 85.96 L194.11 86.87 L199.95 87.85 L205.80 88.87 L211.65 89.95 L217.50 91.07 L223.36 92.22 L229.21 93.40 L235.07 94.61 L240.93 95.84 L246.80 97.07 L252.66 98.31 L258.53 99.55 L264.40 100.79 L270.28 102.02 L276.15 103.24 L282.03 104.43 L287.91 105.61 L293.79 106.77 L299.67 107.90 L305.55 109.00 L311.43 110.08 L317.32 111.13 L323.20 112.15 L329.08 113.15 L334.97 114.12 L340.85 115.06 L346.73 115.99 L352.61 116.89 L358.49 117.78 L364.36 118.66 L370.24 119.52 L376.11 120.38 L381.98 121.24 L387.85 122.10 L393.71 122.97 L399.57 123.85 L405.43 124.75 L411.28 125.67 L417.13 126.61 L422.98 127.58 L428.83 128.59 L434.67 129.63 L440.51 130.71 L446.35 131.84 L452.18 133.02 L458.01 134.24 L463.84 135.52 L469.67 136.85 L475.50 138.23 L481.33 139.67 L487.16 141.17 L492.98 142.73 L498.83 144.34 L500.58 144.46 L502.24 143.90 L503.57 142.75 L504.34 141.17 L504.46 139.42 L503.90 137.76 L502.75 136.43 L501.17 135.66 L495.27 134.10 L489.34 132.60 L483.42 131.15 L477.50 129.77 L471.58 128.44 L465.66 127.16 L459.74 125.94 L453.82 124.78 L447.90 123.66 L441.99 122.60 L436.08 121.58 L430.17 120.60 L424.27 119.66 L418.37 118.76 L412.47 117.88 L406.57 117.03 L400.68 116.21 L394.79 115.40 L388.90 114.60 L383.02 113.81 L377.14 113.03 L371.26 112.24 L365.39 111.45 L359.51 110.65 L353.64 109.84 L347.77 109.02 L341.90 108.17 L336.03 107.30 L330.17 106.41 L324.30 105.49 L318.43 104.55 L312.57 103.58 L306.70 102.58 L300.83 101.55 L294.96 100.50 L289.09 99.42 L283.22 98.32 L277.35 97.20 L271.47 96.06 L265.60 94.91 L259.72 93.75 L253.84 92.58 L247.95 91.41 L242.07 90.25 L236.18 89.10 L230.29 87.96 L224.39 86.84 L218.50 85.76 L212.60 84.71 L206.70 83.70 L200.80 82.74 L194.89 81.83 L188.98 80.99 L183.07 80.21 L177.16 79.50 L171.25 78.88 L165.34 78.33 L159.43 77.88 L153.51 77.52 L147.60 77.25 L141.68 77.08 L135.77 77.01 L129.86 77.04 L123.95 77.18 L118.04 77.42 L112.13 77.76 L106.22 78.20 L100.32 78.74 L94.42 79.37 L88.52 80.09 L82.62 80.90 L76.73 81.79 L70.84 82.75 L64.96 83.78 L59.07 84.86 L53.19 86.00 L47.31 87.18 L41.44 88.39 L35.57 89.62 L29.70 90.86 L29.16 91.08 L28.75 91.50 L28.53 92.04 L28.53 92.63 L28.76 93.17 L29.17 93.58 L29.72 93.80 Z" fill="#E2952A" fill-opacity="0.93"/><path d="M29.85 128.18 L35.71 128.80 L41.56 129.50 L47.41 130.28 L53.27 131.12 L59.12 132.03 L64.98 132.99 L70.83 133.99 L76.69 135.02 L82.56 136.08 L88.42 137.16 L94.29 138.24 L100.16 139.32 L106.03 140.40 L111.91 141.45 L117.79 142.48 L123.67 143.48 L129.55 144.43 L135.44 145.34 L141.33 146.20 L147.22 147.00 L153.12 147.74 L159.02 148.41 L164.91 149.01 L170.82 149.54 L176.72 149.99 L182.62 150.37 L188.53 150.67 L194.43 150.90 L200.34 151.05 L206.25 151.13 L212.15 151.14 L218.06 151.08 L223.96 150.96 L229.87 150.77 L235.77 150.53 L241.67 150.24 L247.57 149.90 L253.47 149.52 L259.36 149.10 L265.25 148.65 L271.14 148.18 L277.03 147.69 L282.91 147.19 L288.79 146.68 L294.67 146.17 L300.54 145.66 L306.42 145.16 L312.29 144.68 L318.15 144.22 L324.02 143.78 L329.88 143.36 L335.74 142.98 L341.59 142.63 L347.45 142.32 L353.30 142.04 L359.16 141.81 L365.01 141.61 L370.86 141.46 L376.71 141.35 L382.56 141.27 L388.41 141.24 L394.26 141.25 L400.11 141.29 L405.96 141.37 L411.82 141.47 L417.67 141.61 L423.53 141.77 L429.39 141.96 L435.25 142.16 L441.12 142.38 L446.99 142.61 L452.86 142.84 L458.73 143.08 L464.61 143.32 L470.49 143.55 L476.37 143.77 L482.25 143.98 L488.14 144.17 L494.03 144.35 L499.91 144.50 L501.64 144.19 L503.12 143.24 L504.12 141.80 L504.50 140.09 L504.19 138.36 L503.24 136.88 L501.80 135.88 L500.09 135.50 L494.22 135.42 L488.36 135.33 L482.50 135.21 L476.63 135.07 L470.76 134.93 L464.89 134.77 L459.02 134.61 L453.14 134.45 L447.26 134.29 L441.38 134.13 L435.50 133.99 L429.61 133.86 L423.72 133.75 L417.83 133.66 L411.93 133.60 L406.04 133.57 L400.14 133.57 L394.24 133.60 L388.34 133.67 L382.44 133.78 L376.54 133.92 L370.64 134.11 L364.74 134.34 L358.84 134.62 L352.95 134.93 L347.05 135.28 L341.16 135.67 L335.26 136.10 L329.37 136.56 L323.48 137.05 L317.60 137.56 L311.71 138.11 L305.83 138.66 L299.96 139.24 L294.08 139.82 L288.21 140.40 L282.34 140.99 L276.47 141.57 L270.61 142.13 L264.75 142.67 L258.89 143.19 L253.03 143.68 L247.18 144.14 L241.33 144.55 L235.48 144.91 L229.63 145.23 L223.79 145.49 L217.94 145.68 L212.10 145.82 L206.25 145.88 L200.41 145.88 L194.57 145.80 L188.72 145.65 L182.88 145.43 L177.03 145.13 L171.18 144.75 L165.34 144.30 L159.48 143.78 L153.63 143.19 L147.78 142.53 L141.92 141.81 L136.06 141.04 L130.20 140.21 L124.33 139.33 L118.46 138.41 L112.59 137.46 L106.72 136.48 L100.84 135.48 L94.96 134.48 L89.08 133.47 L83.19 132.46 L77.31 131.47 L71.42 130.51 L65.52 129.58 L59.63 128.69 L53.73 127.86 L47.84 127.08 L41.94 126.37 L36.04 125.74 L30.15 125.19 L29.57 125.25 L29.05 125.52 L28.68 125.98 L28.51 126.54 L28.56 127.12 L28.84 127.64 L29.29 128.01 Z" fill="#57B893" fill-opacity="0.93"/><path d="M30.06 207.50 L35.95 207.31 L41.85 207.01 L47.76 206.61 L53.66 206.12 L59.56 205.53 L65.47 204.86 L71.37 204.10 L77.27 203.28 L83.17 202.39 L89.07 201.45 L94.96 200.46 L100.85 199.43 L106.74 198.36 L112.63 197.28 L118.52 196.18 L124.40 195.07 L130.28 193.96 L136.16 192.86 L142.04 191.77 L147.91 190.70 L153.78 189.66 L159.65 188.66 L165.52 187.69 L171.38 186.76 L177.24 185.87 L183.10 185.04 L188.96 184.25 L194.82 183.52 L200.68 182.84 L206.53 182.21 L212.39 181.63 L218.25 181.11 L224.10 180.64 L229.96 180.21 L235.81 179.83 L241.67 179.50 L247.53 179.20 L253.39 178.93 L259.26 178.70 L265.12 178.49 L270.99 178.30 L276.86 178.12 L282.73 177.95 L288.61 177.79 L294.49 177.62 L300.37 177.44 L306.26 177.25 L312.15 177.04 L318.04 176.80 L323.94 176.53 L329.83 176.23 L335.74 175.88 L341.64 175.49 L347.55 175.05 L353.46 174.56 L359.37 174.02 L365.29 173.41 L371.20 172.75 L377.12 172.02 L383.04 171.23 L388.96 170.38 L394.88 169.46 L400.80 168.48 L406.72 167.44 L412.64 166.33 L418.56 165.17 L424.48 163.95 L430.39 162.67 L436.31 161.34 L442.22 159.97 L448.14 158.55 L454.05 157.08 L459.96 155.58 L465.86 154.05 L471.77 152.48 L477.67 150.89 L483.57 149.27 L489.46 147.64 L495.36 145.98 L501.25 144.32 L502.81 143.52 L503.94 142.17 L504.47 140.50 L504.32 138.75 L503.52 137.19 L502.17 136.06 L500.50 135.53 L498.75 135.68 L492.89 137.41 L487.04 139.12 L481.18 140.82 L475.33 142.50 L469.48 144.16 L463.64 145.79 L457.79 147.39 L451.95 148.95 L446.11 150.47 L440.28 151.95 L434.44 153.39 L428.61 154.77 L422.77 156.11 L416.94 157.38 L411.11 158.61 L405.28 159.77 L399.45 160.87 L393.62 161.91 L387.79 162.89 L381.96 163.81 L376.13 164.66 L370.30 165.45 L364.46 166.18 L358.63 166.85 L352.79 167.47 L346.95 168.03 L341.11 168.54 L335.26 169.00 L329.42 169.41 L323.56 169.79 L317.71 170.13 L311.85 170.44 L305.99 170.73 L300.13 170.99 L294.26 171.25 L288.39 171.49 L282.52 171.73 L276.64 171.97 L270.76 172.23 L264.88 172.49 L258.99 172.78 L253.11 173.09 L247.22 173.43 L241.33 173.81 L235.44 174.22 L229.54 174.68 L223.65 175.18 L217.75 175.73 L211.86 176.34 L205.97 176.99 L200.07 177.70 L194.18 178.46 L188.29 179.27 L182.40 180.14 L176.51 181.05 L170.62 182.02 L164.73 183.03 L158.85 184.08 L152.97 185.16 L147.09 186.28 L141.21 187.42 L135.34 188.59 L129.47 189.76 L123.60 190.94 L117.73 192.13 L111.87 193.30 L106.01 194.46 L100.15 195.59 L94.29 196.69 L88.43 197.75 L82.58 198.77 L76.73 199.72 L70.88 200.61 L65.03 201.43 L59.19 202.18 L53.34 202.83 L47.49 203.40 L41.65 203.87 L35.80 204.24 L29.94 204.50 L29.37 204.64 L28.90 204.98 L28.59 205.48 L28.50 206.06 L28.64 206.63 L28.98 207.10 L29.48 207.41 Z" fill="#2F86D2" fill-opacity="0.93"/><path d="M30.21 237.26 L36.08 236.46 L41.94 235.75 L47.80 235.11 L53.65 234.56 L59.51 234.10 L65.36 233.71 L71.22 233.41 L77.07 233.18 L82.92 233.03 L88.78 232.96 L94.63 232.95 L100.48 233.01 L106.34 233.13 L112.20 233.30 L118.05 233.52 L123.91 233.78 L129.78 234.07 L135.64 234.40 L141.51 234.74 L147.38 235.09 L153.25 235.44 L159.13 235.79 L165.01 236.13 L170.89 236.44 L176.78 236.73 L182.67 236.97 L188.57 237.17 L194.47 237.32 L200.37 237.41 L206.27 237.43 L212.18 237.38 L218.09 237.25 L224.01 237.04 L229.93 236.74 L235.85 236.35 L241.77 235.86 L247.70 235.28 L253.63 234.59 L259.56 233.81 L265.49 232.92 L271.42 231.93 L277.35 230.84 L283.28 229.64 L289.21 228.35 L295.14 226.96 L301.08 225.47 L307.00 223.90 L312.93 222.23 L318.86 220.48 L324.78 218.66 L330.71 216.75 L336.63 214.77 L342.55 212.73 L348.47 210.62 L354.38 208.45 L360.30 206.24 L366.21 203.97 L372.12 201.66 L378.03 199.30 L383.94 196.91 L389.84 194.49 L395.75 192.04 L401.65 189.56 L407.55 187.05 L413.45 184.53 L419.35 181.98 L425.25 179.41 L431.15 176.83 L437.05 174.23 L442.95 171.60 L448.85 168.96 L454.75 166.30 L460.66 163.62 L466.56 160.91 L472.47 158.18 L478.37 155.42 L484.28 152.63 L490.19 149.80 L496.11 146.93 L502.01 144.03 L503.40 142.95 L504.27 141.43 L504.49 139.68 L504.03 137.99 L502.95 136.60 L501.43 135.73 L499.68 135.51 L497.99 135.97 L492.14 138.93 L486.31 141.85 L480.47 144.72 L474.63 147.57 L468.78 150.38 L462.94 153.17 L457.09 155.93 L451.25 158.67 L445.40 161.39 L439.55 164.09 L433.70 166.77 L427.85 169.43 L422.00 172.08 L416.15 174.70 L410.30 177.31 L404.45 179.90 L398.60 182.46 L392.75 185.00 L386.91 187.50 L381.06 189.98 L375.22 192.43 L369.38 194.83 L363.54 197.20 L357.70 199.52 L351.87 201.79 L346.03 204.00 L340.20 206.16 L334.37 208.25 L328.54 210.28 L322.72 212.23 L316.89 214.11 L311.07 215.90 L305.25 217.61 L299.42 219.24 L293.61 220.77 L287.79 222.21 L281.97 223.56 L276.15 224.80 L270.33 225.95 L264.51 227.00 L258.69 227.95 L252.87 228.79 L247.05 229.54 L241.23 230.19 L235.40 230.74 L229.57 231.20 L223.74 231.57 L217.91 231.86 L212.07 232.06 L206.23 232.18 L200.38 232.24 L194.53 232.22 L188.68 232.15 L182.83 232.03 L176.97 231.86 L171.11 231.65 L165.24 231.41 L159.37 231.15 L153.50 230.88 L147.62 230.60 L141.74 230.32 L135.86 230.05 L129.97 229.80 L124.09 229.58 L118.20 229.40 L112.30 229.25 L106.41 229.15 L100.52 229.11 L94.62 229.12 L88.72 229.21 L82.83 229.36 L76.93 229.58 L71.03 229.89 L65.14 230.27 L59.24 230.73 L53.35 231.28 L47.45 231.91 L41.56 232.62 L35.67 233.41 L29.79 234.29 L29.24 234.48 L28.80 234.87 L28.55 235.40 L28.51 235.98 L28.71 236.53 L29.10 236.97 L29.63 237.22 Z" fill="#6A63C2" fill-opacity="0.93"/><circle cx="500" cy="140" r="24" fill="none" stroke="#F2B10C" stroke-width="2.6"/><circle cx="500" cy="140" r="13" fill="#DE302C"/></svg></div>
+</section>
+
+<section class="who" id="who">
+  <div class="txt">
+    <span class="tag">Who we are</span>
+    <h2>Built in Sydney by Raj Singh</h2>
+    <p>Mindlytics collects published, sourced stories of people who changed what they earn. It sets out what they reported earning, what they learned and the tools they used, so you can plan your own path.</p>
+    <a class="lnk" href="../start-here/">See Mindlytics in three minutes</a>
+  </div>
+  <dl>
+    <div><dt>Run by</dt><dd>Raj Singh</dd></div>
+    <div><dt>Based</dt><dd>Sydney, Australia</dd></div>
+    <div><dt>Trading as</dt><dd>Artigellence Augmentation Aggregator</dd></div>
+    <div><dt>ABN</dt><dd>83 988 690 362</dd></div>
+    <div><dt>Email</dt><dd><a class="lnk" href="mailto:raj@artigellence.com">raj@artigellence.com</a></dd></div>
+  </dl>
+</section>
+
+<div class="bhead" id="what">
+  <span class="tag">What we do</span>
+  <h2>Five tabs and three engines</h2>
+  <p class="muted">Each part is marked with what exists today. The full list is on <a class="lnk" href="../start-here/#status">Start here</a>.</p>
+</div>
+<div class="tabs5"><a class="tb" href="../stories/" style="--c:#0B969C"><img src="../marks/stories.svg" alt="" width="40" height="40"><b>Stories</b><span>Ten sourced stories of people who changed what they earn, and how six companies started.</span><span class="st pre">Live</span></a><a class="tb" href="../income/" style="--c:#E2952A"><img src="../marks/income.svg" alt="" width="40" height="40"><b>Income</b><span>Ten reported incomes, eight kinds of work and eleven sample plans.</span><span class="st pre">Live</span></a><a class="tb" href="../skills/" style="--c:#57B893"><img src="../marks/skills.svg" alt="" width="40" height="40"><b>Skills</b><span>Twelve skills on three paths, by the time you have.</span><span class="st pre">Live</span></a><a class="tb" href="../tools/" style="--c:#2F86D2"><img src="../marks/tools.svg" alt="" width="40" height="40"><b>Tools</b><span>47 tools tied to a story or a plan, with what each costs to start.</span><span class="st pre">Live</span></a><a class="tb" href="../ai-today/" style="--c:#6A63C2"><img src="../marks/ai-today.svg" alt="" width="40" height="40"><b>AI Today</b><span>One checked change a week, and what changed on our own pages.</span><span class="st pre">Live</span></a></div>
+<p class="subh">The three engines, which become apps later</p>
+<div class="tabs5"><a class="tb" href="../income/#pinpoint"><img src="../marks/pinpoint.svg" alt="" width="40" height="40"><b>Pinpoint</b><span>Your situation in, your plan out.</span><span class="st pre">Sample plans live</span></a><a class="tb" href="../stories/#recall"><img src="../marks/podcast-recall.svg" alt="" width="40" height="40"><b>Podcast recall</b><span>Find the moment you heard and lost.</span><span class="st plan">Planned</span></a><a class="tb" href="../skills/#bloomscroll"><img src="../marks/bloomscroll.svg" alt="" width="40" height="40"><b>Bloomscroll</b><span>Spend your minutes on purpose. The planner works today.</span><span class="st plan">Planned</span></a></div>
+
+<img class="flow" src="../marks/flow.svg" alt="" width="1180" height="130">
+<div class="bhead" id="fit">
+  <span class="tag">How it fits together</span>
+  <h2>One path, five stops</h2>
+  <p class="muted">Each tab leads to the next, so you never land in a dead end.</p>
+</div>
+<div class="fit"><div class="fs"><img src="../marks/stories.svg" alt="" width="34" height="34"><span class="n">Stop 1</span><b>Start with someone like you</b></div><div class="fs"><img src="../marks/income.svg" alt="" width="34" height="34"><span class="n">Stop 2</span><b>See what the work pays</b></div><div class="fs"><img src="../marks/skills.svg" alt="" width="34" height="34"><span class="n">Stop 3</span><b>Learn the next skill</b></div><div class="fs"><img src="../marks/tools.svg" alt="" width="34" height="34"><span class="n">Stop 4</span><b>Borrow the stack</b></div><div class="fs"><img src="../marks/ai-today.svg" alt="" width="34" height="34"><span class="n">Stop 5</span><b>Keep up, one change a week</b></div></div>
+
+<div class="bhead" id="why">
+  <span class="tag">Why us</span>
+  <h2>Six rules we hold ourselves to</h2>
+</div>
+<div class="why"><div class="wy"><b>Sourced and dated</b><span>Every story, income, price and course links to where it was published or opened, with the date.</span></div><div class="wy"><b>No invented numbers</b><span>If we cannot find a source, we do not print a figure. Where we could not check, the page says so.</span></div><div class="wy"><b>Not paid for the links</b><span>Today we earn nothing from any link. If that changes, the link will say so where you click.</span></div><div class="wy"><b>A person approves it</b><span>An AI helps draft and build. Raj checks and approves before anything appears.</span></div><div class="wy"><b>Planned means planned</b><span>Nothing is described as finished unless you can open it. Each part is marked live or planned.</span></div><div class="wy"><b>No discounts. 10% extra.</b><span>We do not sell cheap. Founding members get 10% extra on everything they buy.</span></div></div>
+
+<div class="bhead" id="terms">
+  <span class="tag">Trust</span>
+  <h2>The terms, in plain words</h2>
+  <p class="muted">Short enough to read. If something here is unclear, ask Raj.</p>
+</div>
+<div class="fine"><div class="fp"><b>Educational only</b><span>Mindlytics is general information. It is not financial, legal, tax or career advice. Talk to a qualified professional before a money decision.</span></div><div class="fp"><b>Income figures are not promises</b><span>Each figure comes from the source named beside it and is one person's result. Sample plans are sketches, not forecasts.</span></div><div class="fp"><b>Prices and courses change</b><span>Each price and course carries the date we opened its page. Check the provider's own page before you pay or enrol.</span></div><div class="fp"><b>Links</b><span>We are not paid for any link on this site today. If that changes, the link will say so at the point of click.</span></div><div class="fp"><b>AI is used here, and it can be wrong</b><span>The narration is an AI voice. AI Today items are drafted by an AI and approved by a person. Check the source before you rely on anything.</span></div><div class="fp"><b>Nothing is on sale yet</b><span>Prices shown are planned prices, not offers. Founding members get 10% extra on everything they buy. We do not discount.</span></div><div class="fp"><b>Refunds</b><span>Nothing is on sale, so there is nothing to refund. When a product opens, its own page will state its refund terms before you pay. Nothing we write limits your rights under the Australian Consumer Law.</span></div><div class="fp"><b>Fair use and names</b><span>Read, share and link freely. Do not copy the site or resell it as your own. Company and product names belong to their owners. We are not affiliated with them or endorsed by them.</span></div><div class="fp"><b>Law and operator</b><span>These terms are governed by the laws of New South Wales, Australia. The operator is Raj Singh, trading as Artigellence Augmentation Aggregator, ABN 83 988 690 362, Sydney.</span></div></div>
+<div class="bhead" id="privacy">
+  <span class="tag">Privacy</span>
+  <h2>What this site does with your details</h2>
+  <p class="muted">Checked against the pages themselves on 28 December 2026.</p>
+</div>
+<div class="fine"><div class="fp"><b>No cookies, no tracking</b><span>These pages set no cookies, keep nothing in your browser's storage and load no analytics or advertising trackers.</span></div><div class="fp"><b>Planned forms send nothing</b><span>Plot my path, Podcast recall, Bloomscroll and Ask are designs for now. What you type into them stays on your screen and is not sent anywhere.</span></div><div class="fp"><b>The founding list</b><span>The sign-up happens on Beehiiv, a newsletter service, where you type your email. We receive your email and the app you picked. We use them to tell you when it opens, and for the weekly AI Today email if you picked that. To be removed, write to raj@artigellence.com.</span></div><div class="fp"><b>Three outside services</b><span>Your browser loads the typefaces from Google Fonts, the site is hosted on GitHub Pages, and the sign-up runs on Beehiiv. Each of them receives your IP address when your browser contacts it, as any web service does.</span></div><div class="fp"><b>When you write to us</b><span>If you email or message Raj on WhatsApp, we see what you send and use it only to answer you.</span></div><div class="fp"><b>Links to other sites</b><span>Stories, courses and tools open on their own sites, which have their own privacy policies. The earlier home page, kept at /classic, remembers a theme and language choice in your browser.</span></div></div>
+<p class="ver">Version 1, 28 December 2026. Changes to these terms will be dated here.</p>
+
+<section class="raj" id="raj">
+  <div class="txt">
+    <span class="tag">Who runs it</span>
+    <h2>Raj Singh</h2>
+    <p>Raj comes from a farming family. He holds an engineering degree and an IT diploma, both from RMIT. He spent 25 years running his own businesses, in visas, sales, farming and hospitality.</p>
+    <p>He builds Mindlytics himself, with AI tools, from Sydney. His own page is at <a class="lnk" href="https://rajsingh.online/me.html" rel="noopener">rajsingh.online</a>.</p>
+  </div>
+  <div class="side">
+    <span class="tag">Why he built it</span>
+    <p class="q">Be a builder, not a consumer.</p>
+    <p class="muted">It's not rocket science. Learn and earn.</p>
+  </div>
+</section>
+
+<div class="bhead" id="questions">
+  <span class="tag">Questions</span>
+  <h2>Twelve straight answers</h2>
+</div>
+<div class="qas"><details class="qa"><summary>Is this financial or career advice?</summary><p>No. It is general information to help you plan. Talk to a qualified professional before a money decision.</p></details><details class="qa"><summary>Is anything on sale?</summary><p>No. Every price on the site is a planned price. The tabs you can open today cost nothing to read.</p></details><details class="qa"><summary>How does the founding list work?</summary><p>Join before the first paid app opens and you are a founding member. Founding members get 10% extra on everything they buy. We do not discount.</p></details><details class="qa"><summary>What about refunds?</summary><p>Nothing is on sale, so there is nothing to refund. Each product will state its refund terms on its own page before you pay. Your rights under the Australian Consumer Law apply whatever we write.</p></details><details class="qa"><summary>Are the tool and course links affiliate links?</summary><p>No. Today we are not paid for any link. If that changes, the link will say so where you click.</p></details><details class="qa"><summary>Where do the income figures come from?</summary><p>From published stories. Each one links to its source, with the date. A figure is one person's result, not a promise.</p></details><details class="qa"><summary>How much of this is made by AI?</summary><p>Raj builds the pages with AI tools. The narration is an AI voice. AI Today items are drafted by an AI and approved by Raj before they appear. AI can be wrong, so every figure links to its source.</p></details><details class="qa"><summary>Which languages does it support?</summary><p>English only for now.</p></details><details class="qa"><summary>Does it work on a phone?</summary><p>Yes. Every page is built for a phone as well as a computer.</p></details><details class="qa"><summary>How often is it updated?</summary><p>AI Today is updated weekly. Prices and courses carry the date they were last opened at their source.</p></details><details class="qa"><summary>What happened to the earlier site?</summary><p>The earlier home page is kept at <a class="lnk" href="../classic/">mindlytics.xyz/classic</a>. The earlier tools site is still open at tools.mindlytics.xyz.</p></details><details class="qa"><summary>Who do I talk to?</summary><p>Raj. Email raj@artigellence.com or message him on WhatsApp. Three lines is enough.</p></details></div>
+<section class="wl" id="waitlist" data-keen="all">
+  <div class="txt">
+    <span class="tag">Founding list</span>
+    <h2>Be first when it opens</h2>
+    <p class="muted">Say what you want most. That tells us what to build first. Founding members get 10% extra on everything they buy, for life.</p>
+  </div>
+  <form id="wl-form" novalidate>
+    <div class="row2">
+      <div class="f"><label for="wl-keen">I want this most</label><select id="wl-keen"><option value="all">Everything Mindlytics</option><option value="ai-today">AI Today by email, weekly</option><option value="pinpoint">Pinpoint: a plan tailored to me</option><option value="podcast-recall">Podcast recall</option><option value="bloomscroll">Bloomscroll</option><option value="tailored-guides">Tailored guides and downloads</option><option value="check-my-idea">Check my idea</option><option value="where-do-i-stand">Where do I stand today?</option><option value="plot-my-path">Plot my path</option><option value="ask">Ask Mindlytics</option><option value="membership">Library membership</option></select></div>
+    </div>
+    <div><button class="btn fill" type="submit">Join the founding list</button></div>
+    <p class="note" id="wl-note" aria-live="polite">No payment. The sign-up opens on Beehiiv, where you enter your email.</p>
+  </form>
+</section>
+
+</div>
+
+<style>
+.night{background:var(--night);color:#fff}
+.night .in{max-width:1180px;margin:0 auto;padding:88px 56px;display:flex;flex-wrap:wrap;gap:40px 72px;border-left:1px solid rgba(255,255,255,.14);border-right:1px solid rgba(255,255,255,.14)}
+.night h2{flex:1 1 360px;font-size:clamp(34px,4vw,52px);line-height:1.05;font-weight:350}
+.night .pl{flex:1 1 360px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.night .pl b{display:block;font-weight:600}
+.night .pl span.t{color:#B8C4D4;font-size:16px}
+.night audio{width:100%;max-width:460px}
+.night audio[hidden]{display:none}
+.night .listen{display:flex;flex-direction:column;gap:10px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);width:100%}
+.night .listen p{color:#B8C4D4;font-size:16px}
+.night .st.plan{color:#F2B10C}.night .st.pre{color:#fff}
+@media (max-width:760px){.night .in{padding:56px 20px}}
+</style>
+<section class="night" id="talk">
+  <div class="in">
+    <h2>Talk to Raj</h2>
+    <div class="pl">
+      <div><b>Three lines is enough</b><span class="t">Send your question or your obstacle. No form, no queue.</span></div>
+      <div><b>A real answer in 24 to 48 hours</b><span class="t">Written by Raj, not a bot.</span></div>
+      <div><b>Email</b><span class="t"><a href="mailto:raj@artigellence.com" style="color:#fff">raj@artigellence.com</a></span></div>
+      <div><b>WhatsApp</b><span class="t"><a href="https://wa.me/61469313323" rel="noopener" style="color:#fff">+61 469 313 323</a></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="frame">
+
+<style>
+.next{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.next h2{font-size:clamp(32px,3.6vw,46px);line-height:1.08}
+.next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+</style>
+<section class="sec next" id="next">
+  <span class="tag">Where to go next</span>
+  <h2>See it in three minutes</h2>
+  <p class="muted" style="max-width:540px">Start here walks through the five stops and shows what exists today.</p>
+  <div class="acts">
+    <a class="btn fill" href="../start-here/">Open Start here</a>
+    <a class="btn" href="../stories/">Read the stories</a>
+  </div>
+</section>
+
+<style>
+.foot{padding:56px 56px 0;overflow:hidden}
+.cols{display:flex;flex-wrap:wrap;gap:30px 36px;font-size:15px}
+.cols div{flex:1 1 130px;display:flex;flex-direction:column;gap:9px}
+.cols b{font-weight:600}
+.cols a{color:var(--muted);text-decoration:none}
+.cols a:hover{color:var(--accent)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.mark{font-family:var(--display);font-weight:300;font-size:clamp(84px,17vw,210px);line-height:.9;letter-spacing:-.04em;color:rgba(14,27,46,.06);text-align:center;margin:24px 0 -0.12em;user-select:none;white-space:nowrap}
+@media (max-width:760px){.foot{padding:44px 20px 0}}
+</style>
+<style>.fmotto{margin:44px 0 0;text-align:center;font-family:var(--display);font-size:clamp(24px,3vw,38px);line-height:1.15;letter-spacing:-.015em}.fmotto span{display:block;margin-top:8px;font-family:var(--body);font-size:17px;letter-spacing:0;color:var(--muted)}</style>
+<footer class="foot">
+  <div class="cols">
+    <div><b>Stories</b><a href="../stories/">All stories</a><a href="../stories/#people">By starting point</a></div>
+    <div><b>Income</b><a href="../income/">Income paths</a><a href="../income/#plot">Plot my path</a></div>
+    <div><b>Skills</b><a href="../skills/">Skill paths</a><a href="../skills/#skills">Free courses</a></div>
+    <div><b>Tools</b><a href="../tools/">Borrow a stack</a><a href="../library/">The Library</a></div>
+    <div><b>AI Today</b><a href="../ai-today/">This week</a><a href="../ai-today/#shelves">Changed on our shelves</a></div>
+    <div><b>Company</b><a href="../about/">About us</a><a href="../start-here/">Start here</a><a href="../start-here/#status">What exists today</a><a href="../about/#terms">Terms and privacy</a></div>
+  </div>
+  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
+  <p class="fmotto">Be a builder, not a consumer.<span>It's not rocket science. Learn and earn.</span></p>
+  <div class="mark" aria-hidden="true">Mindlytics</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("wl-form");
+  if (!form) { return; }
+  var keen = document.getElementById("wl-keen");
+  var note = document.getElementById("wl-note");
+  var sec = document.getElementById("waitlist");
+  if (sec.getAttribute("data-keen")) { keen.value = sec.getAttribute("data-keen"); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-keen-pick]"), function (a) {
+    a.addEventListener("click", function () {
+      keen.value = a.getAttribute("data-keen-pick");
+      window.setTimeout(function () { keen.focus(); }, 60);
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var url = "https://mindlytics.beehiiv.com/subscribe?utm_source=mindlytics_site&utm_medium=founding_list&utm_campaign=" + encodeURIComponent(keen.value);
+    window.open(url, "_blank", "noopener");
+    note.textContent = "The sign-up opened in a new tab. Enter your email there and you are on the list.";
+  });
+})();
+</script>
+</body>
+</html>

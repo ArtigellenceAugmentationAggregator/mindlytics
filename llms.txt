@@ -14,6 +14,7 @@ Last updated: 28 December 2026.
 - [Skills](https://mindlytics.xyz/skills/): twelve skills on three paths (everyone with no code, office and business, makers and builders), thirteen checked courses with the provider's stated length, level and cost, and a time picker that shows which fit.
 - [Tools](https://mindlytics.xyz/tools/): 47 tools named in the stories and sample plans, each with where you can start and the first paid step, as shown on the tool's own page on 28 December 2026.
 - [AI Today](https://mindlytics.xyz/ai-today/): one checked AI change a week with its source, date and what it means, plus what changed on the site's own pages. Each item is drafted by an AI and approved by a person before it appears.
+- [About](https://mindlytics.xyz/about/): who runs Mindlytics (Raj Singh, Sydney, trading as Artigellence Augmentation Aggregator), the six rules, and the terms and privacy in plain words.
 - [The Library](https://mindlytics.xyz/library/): every app and its status.
 
 ## What is live and what is planned
