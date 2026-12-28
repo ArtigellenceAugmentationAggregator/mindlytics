@@ -51,6 +51,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 </head>
 <body>
 
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
 <div class="frame">
 
 <style>
@@ -80,11 +93,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
   </nav>
 </header>
 <nav class="doors" aria-label="Five doors">
-  <a href="../stories/">Stories</a>
-  <a href="../income/">Income</a>
-  <a href="../skills/">Skills</a>
-  <a href="../#doors">Tools</a>
-  <a href="../#doors">AI Today</a>
+  <a class="t1" href="../stories/"><img src="../marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="../income/"><img src="../marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="../skills/"><img src="../marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="../#doors"><img src="../marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="../#doors"><img src="../marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
 </nav>
 
 <style>
@@ -138,7 +151,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .path .goal .where{color:var(--income)}
 .path h3{font-size:30px;line-height:1.12}
 .path p{max-width:34em;color:var(--muted)}
-.path .row{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.path .row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
 .eg{width:100%;max-width:620px;margin-top:8px;background:var(--white);border:1px solid var(--line);padding:18px 20px;font-size:15px;line-height:1.5}
 .eg .k{font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--story);margin-bottom:10px}
 .eg dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px 22px}
@@ -162,7 +175,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
         <p>A job, a course or a small business. A few hours a week. An income you would like to reach.</p>
       </li>
       <li>
-        <div class="row"><span class="where">Stop 1 · Story</span><span class="st pre">In preview</span></div>
+        <div class="row"><img src="../marks/stories.svg" alt="" width="30" height="30"><span class="where">Stop 1 · Story</span><span class="st pre">In preview</span></div>
         <h3>Start with someone like you</h3>
         <p>Stories are filed by the work people began in, so you find the ones closest to yours. Each links to where it was published, with the date.</p>
         <div class="eg">
@@ -177,22 +190,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
         </div>
       </li>
       <li>
-        <div class="row"><span class="where">Stop 2 · Income</span><span class="st pre">In preview</span></div>
+        <div class="row"><img src="../marks/income.svg" alt="" width="30" height="30"><span class="where">Stop 2 · Income</span><span class="st pre">In preview</span></div>
         <h3>See what the work pays</h3>
         <p>Income appears the way the source gives it, marked as revenue or take-home. It is one person's result and never a promise.</p>
       </li>
       <li>
-        <div class="row"><span class="where">Stop 3 · Your gap</span><span class="st plan">Planned</span></div>
+        <div class="row"><img src="../marks/pinpoint.svg" alt="" width="30" height="30"><span class="where">Stop 3 · Your gap</span><span class="st plan">Planned</span></div>
         <h3>Measure your gap</h3>
         <p>You give three facts: your work today, the hours you have and the income you want. The gap is what sits between them.</p>
       </li>
       <li>
-        <div class="row"><span class="where">Stop 4 · Skills</span><span class="st pre">In preview</span></div>
+        <div class="row"><img src="../marks/skills.svg" alt="" width="30" height="30"><span class="where">Stop 4 · Skills</span><span class="st pre">In preview</span></div>
         <h3>Learn the next skill, not every skill</h3>
         <p>The first skill to learn, then the one after it, sized to your hours. Free courses come first.</p>
       </li>
       <li>
-        <div class="row"><span class="where">Stop 5 · Tools</span><span class="st plan">Planned</span></div>
+        <div class="row"><img src="../marks/tools.svg" alt="" width="30" height="30"><span class="where">Stop 5 · Tools</span><span class="st plan">Planned</span></div>
         <h3>Pick a few tools</h3>
         <p>Chosen for the job in front of you, free tier first. Affiliate links are disclosed and never decide a pick.</p>
       </li>
@@ -219,9 +232,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
   <h2>Three ways onto the path</h2>
 </div>
 <div class="ways">
-  <div><b>Podcast recall</b><span class="muted">Describe what you half remember from an episode. Find the moment.</span><span class="st old">Earlier build</span><a class="lnk" href="https://mindlytics.xyz/">See it on the current site</a></div>
-  <div><b>Bloomscroll</b><span class="muted">Tell us your minutes. Spend them on purpose.</span><span class="st old">Earlier build</span><a class="lnk" href="https://mindlytics.xyz/">See it on the current site</a></div>
-  <div><b>Pinpoint</b><span class="muted">Your situation in, your plan out.</span><span class="st old">Earlier build</span><a class="lnk" href="https://tools.mindlytics.xyz/">See it on the tools site</a></div>
+  <div><img src="../marks/podcast-recall.svg" alt="" width="56" height="56"><b>Podcast recall</b><span class="muted">Describe what you half remember from an episode. Find the moment.</span><span class="st plan">Planned</span><a class="lnk" href="../stories/#recall">See the design on the Stories tab</a></div>
+  <div><img src="../marks/bloomscroll.svg" alt="" width="56" height="56"><b>Bloomscroll</b><span class="muted">Tell us your minutes. Spend them on purpose.</span><span class="st plan">Planned</span><a class="lnk" href="../skills/#bloomscroll">Try the planner on the Skills tab</a></div>
+  <div><img src="../marks/pinpoint.svg" alt="" width="56" height="56"><b>Pinpoint</b><span class="muted">Your situation in, your plan out.</span><span class="st pre">In preview</span><a class="lnk" href="../income/#pinpoint">Open a sample plan on the Income tab</a></div>
 </div>
 
 <style>
@@ -237,6 +250,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .key span{display:flex;gap:10px;align-items:baseline}
 @media (max-width:760px){.plain .txt{padding:48px 20px 20px;border-right:0}.plain .tbl{padding:20px 20px 44px}.plain table{font-size:15px}.plain td,.plain th{padding-right:10px}}
 </style>
+<img class="flow" src="../marks/flow.svg" alt="" width="1180" height="130">
 <section class="sec plain" id="status">
   <div class="txt">
     <span class="tag">Plain status</span>
@@ -252,19 +266,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     <table>
       <thead><tr><th scope="col">Part</th><th scope="col">Status</th><th scope="col">Where</th></tr></thead>
       <tbody>
-        <tr><td>New home page</td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../">mindlytics.xyz/preview</a></td></tr>
-        <tr><td>Start here</td><td><span class="st pre">In preview</span></td><td>This page</td></tr>
-        <tr><td>Stories</td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../stories/">mindlytics.xyz/preview/stories</a>. Ten people, six companies.</td></tr>
-        <tr><td>Podcast recall</td><td><span class="st old">Earlier build</span></td><td><a class="lnk" href="https://mindlytics.xyz/">mindlytics.xyz</a></td></tr>
-        <tr><td>Skills</td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../skills/">mindlytics.xyz/preview/skills</a>. Twelve skills, one checked course each.</td></tr>
-        <tr><td>Bloomscroll</td><td><span class="st plan">Planned</span></td><td>The planner is on the Skills tab. The feed is not connected yet.</td></tr>
-        <tr><td>Income</td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../income/">mindlytics.xyz/preview/income</a>. Ten reports, eight kinds of work.</td></tr>
-        <tr><td>Pinpoint</td><td><span class="st pre">In preview</span></td><td>Eleven sample plans on the Income tab. It does not read your situation yet.</td></tr>
-        <tr><td>Plot my path</td><td><span class="st plan">Planned</span></td><td>The form is on the home page. The engine is not connected.</td></tr>
-        <tr><td>Ask Mindlytics</td><td><span class="st plan">Planned</span></td><td>Answers are not connected.</td></tr>
-        <tr><td>The Library</td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../library/">mindlytics.xyz/preview/library</a>. Each app is marked on its own row.</td></tr>
-        <tr><td>AI Today</td><td><span class="st plan">Planned</span></td><td>Checked and dated updates.</td></tr>
-        <tr><td>Narration of this page</td><td><span class="st plan" id="listen-status">Planned</span></td><td id="listen-where">To be recorded.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/home.svg" alt="" width="28" height="28">New home page</span></td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../">mindlytics.xyz/preview</a></td></tr>
+        <tr><td><span class="pm"><img src="../marks/start-here.svg" alt="" width="28" height="28">Start here</span></td><td><span class="st pre">In preview</span></td><td>This page</td></tr>
+        <tr><td><span class="pm"><img src="../marks/stories.svg" alt="" width="28" height="28">Stories</span></td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../stories/">mindlytics.xyz/preview/stories</a>. Ten people, six companies.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/podcast-recall.svg" alt="" width="28" height="28">Podcast recall</span></td><td><span class="st plan">Planned</span></td><td>The design is on the <a class="lnk" href="../stories/#recall">Stories tab</a>. The search is not connected yet.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/skills.svg" alt="" width="28" height="28">Skills</span></td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../skills/">mindlytics.xyz/preview/skills</a>. Twelve skills, one checked course each.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/bloomscroll.svg" alt="" width="28" height="28">Bloomscroll</span></td><td><span class="st plan">Planned</span></td><td>The planner is on the Skills tab. The feed is not connected yet.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/income.svg" alt="" width="28" height="28">Income</span></td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../income/">mindlytics.xyz/preview/income</a>. Ten reports, eight kinds of work.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/pinpoint.svg" alt="" width="28" height="28">Pinpoint</span></td><td><span class="st pre">In preview</span></td><td>Eleven sample plans on the Income tab. It does not read your situation yet.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/plot-my-path.svg" alt="" width="28" height="28">Plot my path</span></td><td><span class="st plan">Planned</span></td><td>The form is on the <a class="lnk" href="../income/#plot">Income tab</a>. The engine is not connected.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/ask.svg" alt="" width="28" height="28">Ask Mindlytics</span></td><td><span class="st plan">Planned</span></td><td>Answers are not connected.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/library.svg" alt="" width="28" height="28">The Library</span></td><td><span class="st pre">In preview</span></td><td><a class="lnk" href="../library/">mindlytics.xyz/preview/library</a>. Each app is marked on its own row.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/ai-today.svg" alt="" width="28" height="28">AI Today</span></td><td><span class="st plan">Planned</span></td><td>Checked and dated updates.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/listen.svg" alt="" width="28" height="28">Narration of this page</span></td><td><span class="st plan" id="listen-status">Planned</span></td><td id="listen-where">To be recorded.</td></tr>
       </tbody>
     </table>
   </div>
