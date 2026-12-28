@@ -33,6 +33,32 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </head>
 <body>
 
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.hmark{display:block;width:56px;height:56px;flex:0 0 auto}
+.hm{display:flex;align-items:center;gap:12px}
+.hm img{width:34px;height:34px;flex:0 0 34px}
+.wl{position:relative;display:flex;flex-wrap:wrap;background:var(--white);border-bottom:1px solid var(--line)}
+.wl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.wl .txt{flex:1 1 320px;padding:60px 56px 52px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wl h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.wl form{flex:1.2 1 420px;min-width:0;padding:60px 56px 52px;display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--line)}
+.wl .row2{display:flex;flex-wrap:wrap;gap:12px}
+.wl .f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.wl label{font-size:14px;font-weight:600}
+.wl input,.wl select{height:48px;width:100%;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.wl .note{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}.wl .txt{padding:44px 20px 12px}.wl form{padding:16px 20px 44px;border-left:0}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
 <div class="frame">
 
 <style>
@@ -63,11 +89,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
   </nav>
 </header>
 <nav class="doors" aria-label="Five doors">
-  <a href="stories/">Stories</a>
-  <a href="income/">Income</a>
-  <a href="skills/">Skills</a>
-  <a href="#doors" data-door="tools">Tools</a>
-  <a href="#doors" data-door="today">AI Today</a>
+  <a class="t1" href="stories/"><img src="marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="income/"><img src="marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="skills/"><img src="marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="#doors" data-door="tools"><img src="marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="#doors" data-door="today"><img src="marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
 </nav>
 
 <style>
@@ -155,9 +181,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media (max-width:760px){.ways a{padding:20px}}
 </style>
 <div class="ways">
-  <a href="#how"><b>Podcast recall</b><span class="muted">Find the moment you heard and forgot.</span></a>
-  <a href="#how"><b>Bloomscroll</b><span class="muted">Tell us your minutes. Spend them on purpose.</span></a>
-  <a href="#how"><b>Pinpoint</b><span class="muted">Your situation in, your plan out.</span></a>
+  <a href="#how"><img class="hmark" src="marks/podcast-recall.svg" alt="" width="56" height="56"><b>Podcast recall</b><span class="muted">Find the moment you heard and forgot.</span></a>
+  <a href="#how"><img class="hmark" src="marks/bloomscroll.svg" alt="" width="56" height="56"><b>Bloomscroll</b><span class="muted">Tell us your minutes. Spend them on purpose.</span></a>
+  <a href="#how"><img class="hmark" src="marks/pinpoint.svg" alt="" width="56" height="56"><b>Pinpoint</b><span class="muted">Your situation in, your plan out.</span></a>
 </div>
 
 <style>
@@ -167,6 +193,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .tabs{display:flex;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .tabs button{flex:1 1 120px;min-height:56px;border:0;border-right:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:16px;cursor:pointer}
 .tabs button:last-child{border-right:0}
+.tabs button{display:flex;align-items:center;justify-content:center;gap:10px}
 .tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
 .panel{display:flex;flex-wrap:wrap}
 .panel[hidden]{display:none}
@@ -187,11 +214,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     <p class="muted" style="max-width:560px">Each door leads to the next, so you never land in a dead end.</p>
   </div>
   <div class="tabs" role="tablist" aria-label="Five doors">
-    <button type="button" role="tab" id="tab-stories" aria-controls="p-stories" aria-selected="true">Stories</button>
-    <button type="button" role="tab" id="tab-income" aria-controls="p-income" aria-selected="false">Income</button>
-    <button type="button" role="tab" id="tab-skills" aria-controls="p-skills" aria-selected="false">Skills</button>
-    <button type="button" role="tab" id="tab-tools" aria-controls="p-tools" aria-selected="false">Tools</button>
-    <button type="button" role="tab" id="tab-today" aria-controls="p-today" aria-selected="false">AI Today</button>
+    <button type="button" role="tab" id="tab-stories" aria-controls="p-stories" aria-selected="true"><img src="marks/stories.svg" alt="" width="24" height="24">Stories</button>
+    <button type="button" role="tab" id="tab-income" aria-controls="p-income" aria-selected="false"><img src="marks/income.svg" alt="" width="24" height="24">Income</button>
+    <button type="button" role="tab" id="tab-skills" aria-controls="p-skills" aria-selected="false"><img src="marks/skills.svg" alt="" width="24" height="24">Skills</button>
+    <button type="button" role="tab" id="tab-tools" aria-controls="p-tools" aria-selected="false"><img src="marks/tools.svg" alt="" width="24" height="24">Tools</button>
+    <button type="button" role="tab" id="tab-today" aria-controls="p-today" aria-selected="false"><img src="marks/ai-today.svg" alt="" width="24" height="24">AI Today</button>
   </div>
 
   <div class="panel" role="tabpanel" id="p-stories" aria-labelledby="tab-stories">
@@ -203,7 +230,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <circle cx="60" cy="180" r="13" fill="none" style="stroke:var(--accent)" stroke-width="1.2"/>
     </svg></div>
     <div class="pts">
-      <div class="lead"><span class="tag">Stories</span><h3>People who started where you are</h3><a class="btn" href="stories/">Open Stories</a></div>
+      <div class="lead"><img class="hmark" src="marks/stories.svg" alt="" width="56" height="56"><span class="tag">Stories</span><h3>People who started where you are</h3><a class="btn" href="stories/">Open Stories</a></div>
       <div class="pt"><b>Matched to your starting point.</b><span>Stories are filed by the job people began in, so you find the ones closest to yours.</span></div>
       <div class="pt"><b>Sourced and dated.</b><span>Each story links to where it was published and when.</span></div>
       <div class="pt"><b>The order matters.</b><span>You see what they learned first, second and third.</span></div>
@@ -218,7 +245,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <g stroke="rgba(14,27,46,.3)" stroke-width="1" stroke-dasharray="2 5"><line x1="80" y1="160" x2="80" y2="200"/><line x1="130" y1="136" x2="130" y2="200"/><line x1="180" y1="108" x2="180" y2="200"/><line x1="230" y1="80" x2="230" y2="200"/><line x1="280" y1="50" x2="280" y2="200"/></g>
     </svg></div>
     <div class="pts">
-      <div class="lead"><span class="tag">Income</span><h3>Know what the work pays before you start</h3><a class="btn" href="income/">Open Income</a></div>
+      <div class="lead"><img class="hmark" src="marks/income.svg" alt="" width="56" height="56"><span class="tag">Income</span><h3>Know what the work pays before you start</h3><a class="btn" href="income/">Open Income</a></div>
       <div class="pt"><b>As the source states it.</b><span>Income appears as a range, the way the source gives it, never as a promise.</span></div>
       <div class="pt"><b>Your gap, in plain terms.</b><span>What stands between your position today and that income.</span></div>
       <div class="pt"><b>Six checkpoints.</b><span>Week 1, month 1, month 3, month 6, year 1 and year 3.</span></div>
@@ -233,7 +260,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <circle cx="285" cy="120" r="46" fill="#E7ECF2" style="stroke:var(--accent)" stroke-width="1.6" stroke-dasharray="3 6"/>
     </svg></div>
     <div class="pts">
-      <div class="lead"><span class="tag">Skills</span><h3>Learn the next thing, not everything</h3><a class="btn" href="skills/">Open Skills</a></div>
+      <div class="lead"><img class="hmark" src="marks/skills.svg" alt="" width="56" height="56"><span class="tag">Skills</span><h3>Learn the next thing, not everything</h3><a class="btn" href="skills/">Open Skills</a></div>
       <div class="pt"><b>In order.</b><span>The one skill to start with, then the next.</span></div>
       <div class="pt"><b>Free courses first.</b><span>Linked to real providers and checked for dead links.</span></div>
       <div class="pt"><b>Sized to your hours.</b><span>Five hours a week gets a different plan from twenty.</span></div>
@@ -247,7 +274,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <g style="fill:var(--accent)"><circle cx="156" cy="108" r="6"/><circle cx="180" cy="108" r="6"/><circle cx="180" cy="132" r="6"/><circle cx="204" cy="132" r="6"/><circle cx="156" cy="132" r="6"/></g>
     </svg></div>
     <div class="pts">
-      <div class="lead"><span class="tag">Tools</span><h3>The few tools worth your time</h3><a class="btn" href="#doors">Open Tools</a></div>
+      <div class="lead"><img class="hmark" src="marks/tools.svg" alt="" width="56" height="56"><span class="tag">Tools</span><h3>The few tools worth your time</h3><a class="btn" href="#doors">Open Tools</a></div>
       <div class="pt"><b>Chosen for the job.</b><span>Picked for the task in front of you, not from a list of thousands.</span></div>
       <div class="pt"><b>Free tier first.</b><span>Paid options appear at each budget once you outgrow free.</span></div>
       <div class="pt"><b>Affiliate links disclosed.</b><span>A link never decides a recommendation.</span></div>
@@ -263,7 +290,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
       <circle cx="310" cy="130" r="13" fill="none" style="stroke:var(--accent)" stroke-width="1.2"/>
     </svg></div>
     <div class="pts">
-      <div class="lead"><span class="tag">AI Today</span><h3>What changed, checked and dated</h3><a class="btn" href="#doors">Open AI Today</a></div>
+      <div class="lead"><img class="hmark" src="marks/ai-today.svg" alt="" width="56" height="56"><span class="tag">AI Today</span><h3>What changed, checked and dated</h3><a class="btn" href="#doors">Open AI Today</a></div>
       <div class="pt"><b>Verified before it appears.</b><span>Each update links to its source.</span></div>
       <div class="pt"><b>Dated.</b><span>You can see how fresh every item is.</span></div>
       <div class="pt"><b>What it means for you.</b><span>One line on why it matters for your stories, income, skills or tools.</span></div>
@@ -281,7 +308,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .egs button:hover{color:var(--ink);border-color:var(--ink)}
 </style>
 <section class="sec center" id="ask">
-  <span class="tag">Ask Mindlytics</span>
+  <img class="hmark" src="marks/ask.svg" alt="" width="56" height="56">
+    <span class="tag">Ask Mindlytics</span>
   <h2>One question, one answer, with its sources</h2>
   <p class="muted" style="max-width:540px">AI can be wrong, so check before you act.</p>
   <form class="askbox" id="ask-form">
@@ -307,6 +335,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .step h3{font-size:25px}
 @media (max-width:760px){.how .head{padding:48px 20px 28px}.step{padding:26px 20px}}
 </style>
+<img class="flow" src="marks/flow-6.svg" alt="" width="1180" height="130">
 <section class="sec how" id="how">
   <div class="head"><span class="tag">How it works</span><h2>From where you are to where you want to be</h2></div>
   <div class="steps">
@@ -354,6 +383,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </style>
 <section class="sec lib" id="library">
   <div class="txt">
+    <img class="hmark" src="marks/library.svg" alt="" width="56" height="56">
     <span class="tag">The Library</span>
     <h2>Free and paid apps, added as AI changes</h2>
     <p class="muted">Each one does a single job well.</p>
@@ -392,6 +422,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .about h2{font-size:clamp(30px,3.2vw,40px);line-height:1.1}
 .contact{display:flex;flex-wrap:wrap;gap:12px}
 </style>
+<section class="wl" id="waitlist" data-keen="all">
+  <div class="txt">
+    <span class="tag">Founding list</span>
+    <h2>Be first when it opens</h2>
+    <p class="muted">Leave your email and say what you want most. That tells us what to build first. Founding members get 10% extra on everything they buy, for life.</p>
+  </div>
+  <form id="wl-form" novalidate>
+    <div class="row2">
+      <div class="f"><label for="wl-email">Your email</label><input id="wl-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="f"><label for="wl-keen">I want this most</label><select id="wl-keen"><option value="all">Everything Mindlytics</option><option value="pinpoint">Pinpoint: a plan tailored to me</option><option value="podcast-recall">Podcast recall</option><option value="bloomscroll">Bloomscroll</option><option value="tailored-guides">Tailored guides and downloads</option><option value="check-my-idea">Check my idea</option><option value="where-do-i-stand">Where do I stand today?</option><option value="plot-my-path">Plot my path</option><option value="ask">Ask Mindlytics</option><option value="membership">Library membership</option></select></div>
+    </div>
+    <div><button class="btn fill" type="submit">Join the founding list</button></div>
+    <p class="note" id="wl-note" aria-live="polite">Free. No card. The signup opens on Beehiiv, where you confirm your email.</p>
+  </form>
+</section>
 <section class="sec about" id="about">
   <div>
     <span class="tag">About us</span>
@@ -486,5 +531,35 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("wl-form");
+  if (!form) { return; }
+  var email = document.getElementById("wl-email");
+  var keen = document.getElementById("wl-keen");
+  var note = document.getElementById("wl-note");
+  var sec = document.getElementById("waitlist");
+  if (sec.getAttribute("data-keen")) { keen.value = sec.getAttribute("data-keen"); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-keen-pick]"), function (a) {
+    a.addEventListener("click", function () {
+      keen.value = a.getAttribute("data-keen-pick");
+      window.setTimeout(function () { email.focus(); }, 60);
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      note.textContent = "Please enter a valid email address.";
+      email.focus();
+      return;
+    }
+    var url = "https://mindlytics.beehiiv.com/subscribe?email=" + encodeURIComponent(v) + "&utm_source=mindlytics_site&utm_medium=founding_list&utm_campaign=" + encodeURIComponent(keen.value);
+    window.open(url, "_blank", "noopener");
+    note.textContent = "The signup opened in a new tab. Confirm there and you are on the list.";
+  });
+})();
+</script>
 </body>
 </html>
