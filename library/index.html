@@ -265,6 +265,67 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .prices .foot b{color:var(--ink);font-weight:600}
 @media (max-width:760px){.prices .head{padding:44px 20px 22px}.prices .cell{padding:22px 20px;border-right:0;border-top:1px solid var(--line)}.prices .cell:first-child{border-top:0}.prices .foot{padding:20px}}
 </style>
+<style>
+.ghead{padding:60px 56px 30px;display:flex;flex-wrap:wrap;gap:16px 48px;align-items:flex-end;justify-content:space-between;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ghead .l{flex:1 1 460px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.ghead h2{font-size:clamp(32px,3.8vw,50px);line-height:1.05}
+.ghead p{max-width:40em}
+.ghead .r{display:flex;flex-direction:column;gap:6px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.grow{display:grid;grid-template-columns:repeat(6,1fr);border-bottom:1px solid var(--line)}
+.gd{padding:26px 22px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:9px;align-items:flex-start;box-shadow:inset 0 5px 0 var(--c);background:var(--white);min-width:0}
+.gd:last-child{border-right:0}
+.gd img{width:46px;height:46px}
+.gd h3{font-size:23px;line-height:1.12}
+.gd p{font-size:14px;color:var(--muted);flex:1 1 auto}
+.m3{display:flex;flex-wrap:nowrap;gap:5px;margin-top:6px}
+.m3 a{min-height:34px;padding:0 9px;border:1px solid var(--line);border-radius:2px;display:inline-flex;align-items:center;font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;background:var(--paper)}
+.m3 a:hover{border-color:var(--ink)}
+.gfoot{padding:18px 56px;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+@media (max-width:1100px){.grow{grid-template-columns:repeat(3,1fr)}.gd{border-bottom:1px solid var(--line)}.gd:nth-child(3n){border-right:0}}
+@media (max-width:620px){.ghead{padding:44px 20px 24px}.grow{grid-template-columns:repeat(2,1fr)}.gd{padding:22px 16px}.gd:nth-child(3n){border-right:1px solid var(--line)}.gd:nth-child(2n){border-right:0}.gfoot{padding:16px 20px}}
+</style>
+<div class="ghead" id="samples">
+  <div class="l">
+    <span class="tag">Tailored guides</span>
+    <h2>Six sample guides. Read, listen or see.</h2>
+    <p class="muted">Each sample was written for an example person, so you can judge the quality before anything is for sale. A tailored guide is made for you, after you ask for it.</p>
+  </div>
+  <div class="r"><span class="st pre">Six samples live</span><span class="st plan">Tailored guides planned</span><span>Price to come</span></div>
+</div>
+<div class="grow">
+  <article class="gd" style="--c:#6A63C2">
+    <img src="../marks/g-content-creator.svg" alt="" width="46" height="46">
+    <h3>Content creator</h3>
+    <p>A café worker who films short videos after her shift.</p>
+    <div class="m3"><a href="samples/content-creator/">Read</a><a href="samples/content-creator/#listen">Listen</a><a href="samples/content-creator/#see">See</a></div>
+  </article><article class="gd" style="--c:#0B969C">
+    <img src="../marks/g-affiliate-marketing.svg" alt="" width="46" height="46">
+    <h3>Affiliate marketing</h3>
+    <p>A keen home cook with a small recipe newsletter.</p>
+    <div class="m3"><a href="samples/affiliate-marketing/">Read</a><a href="samples/affiliate-marketing/#listen">Listen</a><a href="samples/affiliate-marketing/#see">See</a></div>
+  </article><article class="gd" style="--c:#E2952A">
+    <img src="../marks/g-print-on-demand.svg" alt="" width="46" height="46">
+    <h3>Print on demand</h3>
+    <p>A hobby illustrator who wants to sell designs without holding stock.</p>
+    <div class="m3"><a href="samples/print-on-demand/">Read</a><a href="samples/print-on-demand/#listen">Listen</a><a href="samples/print-on-demand/#see">See</a></div>
+  </article><article class="gd" style="--c:#57B893">
+    <img src="../marks/g-local-services.svg" alt="" width="46" height="46">
+    <h3>Services in your area</h3>
+    <p>A parent with a car, a free weekend and neighbours who need help.</p>
+    <div class="m3"><a href="samples/local-services/">Read</a><a href="samples/local-services/#listen">Listen</a><a href="samples/local-services/#see">See</a></div>
+  </article><article class="gd" style="--c:#2F86D2">
+    <img src="../marks/g-arbitrage.svg" alt="" width="46" height="46">
+    <h3>Arbitrage</h3>
+    <p>A weekend market regular with an eye for underpriced things.</p>
+    <div class="m3"><a href="samples/arbitrage/">Read</a><a href="samples/arbitrage/#listen">Listen</a><a href="samples/arbitrage/#see">See</a></div>
+  </article><article class="gd" style="--c:#B4232C">
+    <img src="../marks/g-drop-shipping.svg" alt="" width="46" height="46">
+    <h3>Drop shipping</h3>
+    <p>An office worker who wants an online shop without a spare room full of stock.</p>
+    <div class="m3"><a href="samples/drop-shipping/">Read</a><a href="samples/drop-shipping/#listen">Listen</a><a href="samples/drop-shipping/#see">See</a></div>
+  </article>
+</div>
+<p class="gfoot"><span>The list does not end at six. Tell us the one you want.</span><a class="lnk" href="#waitlist" data-keen-pick="tailored-guides">Join the founding list</a></p>
 <img class="flow" src="../marks/flow-2.svg" alt="" width="1180" height="130">
 <section class="prices" id="prices">
   <div class="head">

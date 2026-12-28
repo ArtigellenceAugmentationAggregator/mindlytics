@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mindlytics.xyz/library/samples/affiliate-marketing/">
+<title>Affiliate marketing: a sample guide | Mindlytics</title>
+<meta name="description" content="A sample Mindlytics guide to affiliate marketing: the first week, the first month, the tools and what they cost to start, and what can go wrong. To read, hear or see as slides.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<style>
+/* Same signature as the home page: framed column, hairline rails, one accent. This page's own element is the time bar: each course drawn to its stated length. */
+:root{color-scheme:light;--paper:#F2F5F8;--panel:#E7ECF2;--white:#FFFFFF;--ink:#0E1B2E;--muted:#4A5A72;--line:rgba(14,27,46,.15);--night:#0C1524;--accent:#B4232C;--you:var(--accent);--story:#5F6E86;--income:#8A6200;--sun:#F2B10C;--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--label:"Michroma","Eurostile","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+p{margin:0}
+.frame{max-width:1180px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.sec{padding:76px 56px;border-bottom:1px solid var(--line)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--accent)}
+.tag::before{content:"";width:7px;height:7px;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn[hidden]{display:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.muted{color:var(--muted)}
+.lnk{color:var(--accent);text-underline-offset:4px}
+/* Status marks: what exists and what is planned */
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.st.pre{color:var(--accent)}.st.pre::before{background:currentColor}
+.st.old{color:var(--story)}.st.old::before{background:currentColor}
+.st.plan{color:var(--income)}
+@media (max-width:760px){.sec{padding:48px 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.hmark{display:block;width:56px;height:56px;flex:0 0 auto}
+.hm{display:flex;align-items:center;gap:12px}
+.hm img{width:34px;height:34px;flex:0 0 34px}
+.wl{position:relative;display:flex;flex-wrap:wrap;background:var(--white);border-bottom:1px solid var(--line)}
+.wl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.wl .txt{flex:1 1 320px;padding:60px 56px 52px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wl h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.wl form{flex:1.2 1 420px;min-width:0;padding:60px 56px 52px;display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--line)}
+.wl .row2{display:flex;flex-wrap:wrap;gap:12px}
+.wl .f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.wl label{font-size:14px;font-weight:600}
+.wl input,.wl select{height:48px;width:100%;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.wl .note{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}.wl .txt{padding:44px 20px 12px}.wl form{padding:16px 20px 44px;border-left:0}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
+<div class="frame">
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 56px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:76px;height:38px;display:block}
+.brand span{font-family:var(--display);font-size:29px;font-weight:560;letter-spacing:-.025em}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--accent)}
+.bar nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.doors{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.doors a{flex:1 1 120px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 12px;border-right:1px solid var(--line);font-weight:600;font-size:16px;text-decoration:none}
+.doors a:last-child{border-right:0}
+.doors a:hover{background:var(--white);color:var(--accent)}
+.doors a[aria-current="page"]{background:var(--ink);color:#fff}
+@media (max-width:760px){.bar{padding:14px 20px}}
+</style>
+<header class="bar">
+  <a class="brand" href="../../../" aria-label="Mindlytics home">
+    <svg viewBox="0 0 76 38" aria-hidden="true"><path d="M3.69 34.58 L4.85 33.25 L6.05 31.95 L7.29 30.68 L8.55 29.45 L9.84 28.25 L11.16 27.07 L12.50 25.93 L13.85 24.81 L15.23 23.71 L16.62 22.64 L18.02 21.58 L19.43 20.54 L20.85 19.51 L22.28 18.50 L23.71 17.50 L25.14 16.50 L26.57 15.51 L28.00 14.51 L29.43 13.52 L30.85 12.52 L32.27 11.51 L33.68 10.49 L34.66 9.43 L35.16 8.07 L35.10 6.63 L34.49 5.32 L33.43 4.34 L32.07 3.84 L30.63 3.90 L29.32 4.51 L27.87 5.60 L26.44 6.74 L25.05 7.90 L23.69 9.11 L22.36 10.34 L21.06 11.60 L19.78 12.88 L18.52 14.19 L17.29 15.51 L16.08 16.86 L14.89 18.21 L13.71 19.58 L12.55 20.95 L11.40 22.34 L10.26 23.72 L9.13 25.11 L8.00 26.51 L6.87 27.90 L5.74 29.29 L4.60 30.67 L3.46 32.05 L2.31 33.42 L2.14 33.73 L2.10 34.07 L2.20 34.41 L2.42 34.69 L2.73 34.86 L3.07 34.90 L3.41 34.80 Z" fill="#0B969C" fill-opacity="0.93"/><path d="M27.97 6.38 L27.70 7.26 L27.43 8.14 L27.17 9.02 L26.93 9.90 L26.68 10.79 L26.45 11.68 L26.22 12.57 L26.01 13.46 L25.80 14.35 L25.60 15.24 L25.40 16.14 L25.22 17.04 L25.04 17.93 L24.87 18.84 L24.71 19.74 L24.56 20.64 L24.42 21.55 L24.28 22.46 L24.16 23.36 L24.04 24.28 L23.92 25.19 L23.82 26.10 L23.95 27.54 L24.62 28.82 L25.72 29.75 L27.10 30.18 L28.54 30.05 L29.82 29.38 L30.75 28.28 L31.18 26.90 L31.27 26.05 L31.38 25.20 L31.49 24.36 L31.61 23.52 L31.73 22.68 L31.87 21.84 L32.01 21.00 L32.15 20.16 L32.31 19.33 L32.47 18.49 L32.65 17.66 L32.82 16.83 L33.01 16.00 L33.20 15.18 L33.41 14.35 L33.61 13.53 L33.83 12.71 L34.05 11.89 L34.29 11.07 L34.53 10.25 L34.77 9.43 L35.03 8.62 L35.19 7.18 L34.78 5.80 L33.88 4.67 L32.62 3.97 L31.18 3.81 L29.80 4.22 L28.67 5.12 Z" fill="#57B893" fill-opacity="0.93"/><path d="M29.52 29.24 L30.51 28.52 L31.50 27.81 L32.50 27.12 L33.50 26.43 L34.52 25.76 L35.53 25.10 L36.56 24.45 L37.59 23.82 L38.63 23.19 L39.67 22.57 L40.72 21.96 L41.77 21.37 L42.83 20.78 L43.89 20.20 L44.96 19.63 L46.04 19.07 L47.11 18.51 L48.20 17.97 L49.28 17.43 L50.37 16.89 L51.47 16.37 L52.57 15.85 L53.73 15.00 L54.48 13.76 L54.70 12.33 L54.35 10.93 L53.50 9.77 L52.26 9.02 L50.83 8.80 L49.43 9.15 L48.27 9.70 L47.12 10.26 L45.98 10.84 L44.84 11.43 L43.71 12.03 L42.59 12.64 L41.48 13.26 L40.37 13.90 L39.27 14.54 L38.17 15.20 L37.08 15.86 L36.00 16.54 L34.92 17.22 L33.85 17.91 L32.79 18.62 L31.73 19.33 L30.67 20.05 L29.63 20.78 L28.58 21.51 L27.54 22.25 L26.51 23.01 L25.48 23.76 L24.58 24.75 L24.13 26.00 L24.20 27.32 L24.76 28.52 L25.75 29.42 L27.00 29.87 L28.32 29.80 Z" fill="#2F86D2" fill-opacity="0.93"/><path d="M47.49 11.32 L47.22 12.13 L46.96 12.94 L46.71 13.76 L46.47 14.57 L46.23 15.39 L46.00 16.21 L45.77 17.03 L45.56 17.85 L45.35 18.67 L45.15 19.50 L44.96 20.33 L44.77 21.15 L44.59 21.99 L44.42 22.82 L44.26 23.65 L44.10 24.49 L43.96 25.33 L43.81 26.16 L43.68 27.01 L43.56 27.85 L43.44 28.69 L43.33 29.54 L43.43 30.98 L44.08 32.27 L45.17 33.22 L46.54 33.67 L47.98 33.57 L49.27 32.92 L50.22 31.83 L50.67 30.46 L50.77 29.68 L50.88 28.90 L51.00 28.13 L51.12 27.35 L51.25 26.58 L51.38 25.81 L51.53 25.04 L51.68 24.27 L51.83 23.50 L52.00 22.74 L52.17 21.97 L52.35 21.21 L52.53 20.45 L52.72 19.69 L52.92 18.94 L53.13 18.18 L53.34 17.43 L53.56 16.67 L53.79 15.92 L54.02 15.17 L54.26 14.43 L54.51 13.68 L54.69 12.25 L54.31 10.85 L53.43 9.71 L52.18 8.99 L50.75 8.81 L49.35 9.19 L48.21 10.07 Z" fill="#6A63C2" fill-opacity="0.93"/><path d="M49.23 32.58 L50.09 31.82 L50.94 31.04 L51.79 30.26 L52.62 29.47 L53.45 28.67 L54.29 27.87 L55.12 27.06 L55.95 26.25 L56.79 25.45 L57.64 24.64 L58.49 23.85 L59.35 23.06 L60.23 22.28 L61.12 21.52 L62.03 20.77 L62.95 20.04 L63.88 19.33 L64.84 18.65 L65.82 17.99 L66.81 17.36 L67.83 16.77 L68.87 16.21 L69.11 16.02 L69.26 15.75 L69.30 15.44 L69.21 15.13 L69.02 14.89 L68.75 14.74 L68.44 14.70 L68.13 14.79 L67.07 15.33 L65.99 15.85 L64.91 16.36 L63.82 16.86 L62.73 17.36 L61.64 17.85 L60.54 18.34 L59.44 18.84 L58.34 19.34 L57.24 19.84 L56.14 20.36 L55.05 20.89 L53.96 21.44 L52.88 22.01 L51.81 22.59 L50.75 23.20 L49.71 23.83 L48.68 24.49 L47.67 25.18 L46.68 25.89 L45.71 26.64 L44.77 27.42 L43.96 28.47 L43.60 29.75 L43.77 31.07 L44.42 32.23 L45.47 33.04 L46.75 33.40 L48.07 33.23 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="69.2" cy="7.2" r="4.5" fill="#DE302C"/></svg>
+    <span>Mindlytics</span></a>
+  <nav aria-label="Main">
+    <a href="../../../about/">About</a>
+    <a href="../../../library/">The Library</a>
+    <a href="../../../start-here/">Start here</a>
+    <a class="btn fill" href="../../../#ask" style="min-height:44px;padding:0 20px" aria-label="Ask Mindlytics">Ask</a>
+  </nav>
+</header>
+<nav class="doors" aria-label="Five doors">
+  <a class="t1" href="../../../stories/"><img src="../../../marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="../../../income/"><img src="../../../marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="../../../skills/"><img src="../../../marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="../../../tools/"><img src="../../../marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="../../../ai-today/"><img src="../../../marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
+</nav>
+
+<style>
+.gopen{padding:60px 56px 34px;display:flex;flex-direction:column;gap:18px;align-items:flex-start;border-bottom:1px solid var(--line);box-shadow:inset 6px 0 0 #0B969C}
+.gopen h1{font-size:clamp(42px,5.4vw,72px);line-height:1;letter-spacing:-.03em;font-weight:350}
+.gopen .lede{font-size:21px;max-width:32em}
+.gopen .who{font-size:16px;color:var(--muted);max-width:40em}
+.gopen .gm{width:64px;height:64px}
+.modes{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:18px 56px;border-bottom:1px solid var(--line);background:var(--white)}
+.modes button,.modes .pr{min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);font:inherit;font-size:15px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+.modes button i{width:10px;height:10px;border-radius:50%;background:#0B969C;display:block}
+.modes button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.modes .sp{flex:1 1 20px}
+.modes .lang{font-size:14px;color:var(--muted)}
+.read[hidden],.deckw[hidden],.hear[hidden]{display:none !important}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));border-bottom:1px solid var(--line)}
+.blk{padding:36px 40px 38px 56px;border-right:1px solid var(--line);border-top:1px solid var(--line);margin-top:-1px;display:flex;flex-direction:column;gap:12px}
+.blk h2{font-size:28px;line-height:1.12}
+.blk ol,.blk ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:9px;max-width:34em}
+.blk ul.tl,.slide ul.tl,.blk ul.src{list-style:none;padding-left:0}
+.tl li{display:flex;flex-direction:column;gap:2px;padding:10px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0;padding-top:0}
+.tl li a{font-weight:600;align-self:flex-start}
+.tl li span{color:var(--muted);font-size:15px}
+.ck{font-size:13px}
+.blk .muted{max-width:34em}
+.blk.cost{background:var(--white);box-shadow:inset 0 4px 0 #0B969C}
+.blk.cost p{font-family:var(--display);font-size:24px;line-height:1.25;letter-spacing:-.01em;max-width:26em}
+.src li{font-size:15px;color:var(--muted)}
+.deckw{padding:40px 56px 44px;border-bottom:1px solid var(--line);background:var(--panel)}
+.deck{max-width:980px;margin:0 auto;aspect-ratio:16/9;background:var(--white);border:1px solid var(--line);position:relative;overflow:hidden}
+.deck::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.slide{position:absolute;inset:0;padding:6.5% 7.5% 9%;display:flex;flex-direction:column;justify-content:center;gap:16px;font-size:clamp(15px,1.9vw,21px)}
+.slide[hidden]{display:none}
+.slide .sm{position:absolute;right:5%;top:8%;width:46px;height:46px}
+.slide .k{font-family:var(--label);font-size:11px;letter-spacing:.08em;color:#0B969C;filter:brightness(.8)}
+.slide h3{font-size:clamp(24px,3.6vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:350;max-width:18em}
+.slide h3.big{font-size:clamp(34px,6vw,76px)}
+.slide p{max-width:30em;color:var(--muted)}
+.slide ol,.slide ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:12px;max-width:32em}
+.slide .ft{position:absolute;left:7.5%;bottom:5%;font-size:12px;color:var(--muted)}
+.dnav{max-width:980px;margin:14px auto 0;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.dnav span{font-size:14px;color:var(--muted)}
+.hear{padding:26px 56px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.hear audio{flex:1 1 320px;max-width:560px}
+.built{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.built .txt{flex:1.2 1 400px;padding:52px 56px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;border-right:1px solid var(--line)}
+.built h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.built ul{flex:1 1 320px;margin:0;padding:52px 56px 52px 76px;display:flex;flex-direction:column;gap:10px;background:var(--white)}
+.more{padding:22px 56px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;font-size:15px}
+@media (max-width:820px){.gopen{padding:44px 20px 28px 26px}.modes,.hear,.more{padding:14px 20px}.blk{padding:28px 20px 30px;border-right:0}.deckw{padding:20px 12px 24px}.deck{aspect-ratio:auto;min-height:420px}.slide{position:relative;inset:auto;padding:54px 22px 54px;min-height:420px}.built .txt{padding:40px 20px;border-right:0}.built ul{padding:30px 20px 36px 40px}}
+@media print{.spectrum,.bar,.doors,.modes,.deckw,.hear,.wl,.foot,.next,.more,.built{display:none !important}.frame{border:0 !important;max-width:none !important}.read{display:block !important}.blk{break-inside:avoid;border-right:0}body{background:#fff}}
+</style>
+<section class="gopen" id="top">
+  <img class="gm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="64" height="64">
+  <span class="tag">Sample guide</span>
+  <h1>Affiliate marketing</h1>
+  <p class="lede">Recommend products you really use, and earn a commission when a reader buys through your link.</p>
+  <p class="who"><b>Written for an example person:</b> A keen home cook with a small recipe newsletter. This is a sample, not advice and not a forecast. A tailored guide is built around you.</p>
+</section>
+<div class="modes" id="modes" role="group" aria-label="How to take this guide">
+  <button type="button" data-mode="read" aria-pressed="true"><i></i>Read</button>
+  <button type="button" data-mode="listen" aria-pressed="false"><i></i>Listen</button>
+  <button type="button" data-mode="see" aria-pressed="false"><i></i>See</button>
+  <span class="sp"></span>
+  <span class="lang">Other languages: planned</span>
+  <button type="button" class="pr" id="print-btn">Save as PDF</button>
+</div>
+<div class="hear" id="hear" hidden>
+  <span class="st plan" id="hear-mark">Planned</span>
+  <span id="hear-line">The voice version of this sample is not recorded yet.</span>
+  <audio id="hear-audio" controls preload="none" hidden></audio>
+</div>
+<div class="deckw" id="see" hidden>
+  <div class="deck" id="deck" tabindex="0" aria-label="Slides"><section class="slide" data-i="0"><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">Sample guide</span><h3 class="big">Affiliate marketing</h3><p>Recommend products you really use, and earn a commission when a reader buys through your link.</p><span class="ft">Mindlytics · sample guide · 1 of 7</span></section><section class="slide" data-i="1" hidden><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">Written for an example person</span><h3>A keen home cook with a small recipe newsletter.</h3><p>The tailored version is built around you instead.</p><span class="ft">Mindlytics · sample guide · 2 of 7</span></section><section class="slide" data-i="2" hidden><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">The first week</span><ol><li>List ten products you already own and would recommend to a friend.</li><li>Read the commission table of one programme before you join it.</li><li>Write one honest review, including what you do not like.</li></ol><span class="ft">Mindlytics · sample guide · 3 of 7</span></section><section class="slide" data-i="3" hidden><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">The first month</span><ol><li>Start a newsletter on a free plan and send it every week.</li><li>Put a clear line at the top of any post that has a paid link.</li><li>Track which links get clicks. Drop the ones nobody uses.</li></ol><span class="ft">Mindlytics · sample guide · 4 of 7</span></section><section class="slide" data-i="4" hidden><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">The tools and what they cost to start</span><ul class="tl"><li><a class="lnk" href="../../../tools/#t-beehiiv">Beehiiv</a><span>Free plan, up to 2,500 subscribers.</span></li><li><a class="lnk" href="../../../tools/#t-substack">Substack</a><span>Publishing is free. It takes 10% of paid subscriptions.</span></li><li><a class="lnk" href="../../../tools/#t-carrd">Carrd</a><span>Free Basic plan. Pro Lite is US$9 a year.</span></li></ul><span class="ft">Mindlytics · sample guide · 5 of 7</span></section><section class="slide" data-i="5" hidden><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">What can go wrong</span><ul><li>The rates are small. A few per cent needs many sales to matter.</li><li>Programmes change their rates and their rules.</li><li>You must disclose. The US regulator says to put the disclosure with the recommendation, where it is hard to miss.</li></ul><span class="ft">Mindlytics · sample guide · 6 of 7</span></section><section class="slide" data-i="6" hidden><img class="sm" src="../../../marks/g-affiliate-marketing.svg" alt="" width="46" height="46"><span class="k">Where to go next</span><h3>Learn: AI for content marketing</h3><p>HubSpot Academy, 2 hours 49 minutes, free.</p><p><a class="lnk" href="../../../stories/#people">Brandi Dunham</a> writes LinkedIn posts for executives.</p><span class="ft">Mindlytics · sample guide · 7 of 7</span></section></div>
+  <div class="dnav"><button type="button" class="btn" id="prev">Back</button><span id="dcount" aria-live="polite">1 of 7</span><button type="button" class="btn fill" id="nxt">Next</button></div>
+</div>
+<div class="read" id="read">
+  <div class="blk"><h2>The first week</h2><ol><li>List ten products you already own and would recommend to a friend.</li><li>Read the commission table of one programme before you join it.</li><li>Write one honest review, including what you do not like.</li></ol></div>
+  <div class="blk"><h2>The first month</h2><ol><li>Start a newsletter on a free plan and send it every week.</li><li>Put a clear line at the top of any post that has a paid link.</li><li>Track which links get clicks. Drop the ones nobody uses.</li></ol></div>
+  <div class="blk"><h2>The tools</h2><ul class="tl"><li><a class="lnk" href="../../../tools/#t-beehiiv">Beehiiv</a><span>Free plan, up to 2,500 subscribers.</span></li><li><a class="lnk" href="../../../tools/#t-substack">Substack</a><span>Publishing is free. It takes 10% of paid subscriptions.</span></li><li><a class="lnk" href="../../../tools/#t-carrd">Carrd</a><span>Free Basic plan. Pro Lite is US$9 a year.</span></li></ul></div>
+  <div class="blk cost"><h2>What it costs to start</h2><p>Amazon&#x27;s programme pays a fixed rate by product category. Its table shows, for example, 4.5% on physical books and 10% on luxury beauty.</p></div>
+  <div class="blk"><h2>What can go wrong</h2><ul><li>The rates are small. A few per cent needs many sales to matter.</li><li>Programmes change their rates and their rules.</li><li>You must disclose. The US regulator says to put the disclosure with the recommendation, where it is hard to miss.</li></ul></div>
+  <div class="blk"><h2>Learn it, and see who did it</h2><p><a class="lnk" href="../../../skills/#path-office">AI for content marketing</a><br><span class="muted">HubSpot Academy, 2 hours 49 minutes, free.</span></p><p><a class="lnk" href="../../../stories/#people">Brandi Dunham</a> writes LinkedIn posts for executives.</p></div>
+  <div class="blk"><h2>Sources</h2><ul class="src"><li><a class="lnk" href="https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ" rel="noopener">Amazon Associates, commission income table</a>, opened 28 December 2026</li><li><a class="lnk" href="https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers" rel="noopener">US Federal Trade Commission, Disclosures 101</a>, opened 28 December 2026</li></ul></div>
+</div>
+<section class="built" id="tailored">
+  <div class="txt">
+    <span class="tag">The tailored version</span>
+    <h2>This one was written for someone else</h2>
+    <span class="st plan">Planned</span>
+    <p class="muted">A tailored guide starts from your own situation. It is made after you ask for it, not taken off a shelf. The price is still to come.</p>
+    <a class="btn fill" href="#waitlist" data-keen-pick="tailored-guides">Join the founding list</a>
+  </div>
+  <ul>
+    <li>Built from your resume or your answers</li>
+    <li>Your country, your budget and your hours</li>
+    <li>In your language</li>
+    <li>To read, to listen to and to see as slides</li>
+  </ul>
+</section>
+<p class="more"><b>More samples:</b> <a class="lnk" href="../content-creator/">Content creator</a> · <a class="lnk" href="../print-on-demand/">Print on demand</a> · <a class="lnk" href="../local-services/">Services in your area</a> · <a class="lnk" href="../arbitrage/">Arbitrage</a> · <a class="lnk" href="../drop-shipping/">Drop shipping</a> · <a class="lnk" href="../../../library/#samples">Back to the Library</a></p>
+<section class="wl" id="waitlist" data-keen="tailored-guides">
+  <div class="txt">
+    <span class="tag">Founding list</span>
+    <h2>Be first when it opens</h2>
+    <p class="muted">Say what you want most. That tells us what to build first. Founding members get 10% extra on everything they buy, for life.</p>
+  </div>
+  <form id="wl-form" novalidate>
+    <div class="row2">
+      <div class="f"><label for="wl-keen">I want this most</label><select id="wl-keen"><option value="all">Everything Mindlytics</option><option value="ai-today">AI Today by email, weekly</option><option value="pinpoint">Pinpoint: a plan tailored to me</option><option value="podcast-recall">Podcast recall</option><option value="bloomscroll">Bloomscroll</option><option value="tailored-guides">Tailored guides and downloads</option><option value="check-my-idea">Check my idea</option><option value="where-do-i-stand">Where do I stand today?</option><option value="plot-my-path">Plot my path</option><option value="ask">Ask Mindlytics</option><option value="membership">Library membership</option></select></div>
+    </div>
+    <div><button class="btn fill" type="submit">Join the founding list</button></div>
+    <p class="note" id="wl-note" aria-live="polite">No payment. The sign-up opens on Beehiiv, where you enter your email.</p>
+  </form>
+</section>
+
+</div>
+
+<style>
+.night{background:var(--night);color:#fff}
+.night .in{max-width:1180px;margin:0 auto;padding:88px 56px;display:flex;flex-wrap:wrap;gap:40px 72px;border-left:1px solid rgba(255,255,255,.14);border-right:1px solid rgba(255,255,255,.14)}
+.night h2{flex:1 1 360px;font-size:clamp(34px,4vw,52px);line-height:1.05;font-weight:350}
+.night .pl{flex:1 1 360px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+.night .pl b{display:block;font-weight:600}
+.night .pl span.t{color:#B8C4D4;font-size:16px}
+.night audio{width:100%;max-width:460px}
+.night audio[hidden]{display:none}
+.night .listen{display:flex;flex-direction:column;gap:10px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);width:100%}
+.night .listen p{color:#B8C4D4;font-size:16px}
+.night .st.plan{color:#F2B10C}.night .st.pre{color:#fff}
+@media (max-width:760px){.night .in{padding:56px 20px}}
+</style>
+
+
+<div class="frame">
+
+<style>
+.next{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.next h2{font-size:clamp(32px,3.6vw,46px);line-height:1.08}
+.next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+</style>
+
+
+<style>
+.foot{padding:56px 56px 0;overflow:hidden}
+.cols{display:flex;flex-wrap:wrap;gap:30px 36px;font-size:15px}
+.cols div{flex:1 1 130px;display:flex;flex-direction:column;gap:9px}
+.cols b{font-weight:600}
+.cols a{color:var(--muted);text-decoration:none}
+.cols a:hover{color:var(--accent)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.mark{font-family:var(--display);font-weight:300;font-size:clamp(84px,17vw,210px);line-height:.9;letter-spacing:-.04em;color:rgba(14,27,46,.06);text-align:center;margin:24px 0 -0.12em;user-select:none;white-space:nowrap}
+@media (max-width:760px){.foot{padding:44px 20px 0}}
+</style>
+<style>.fmotto{margin:44px 0 0;text-align:center;font-family:var(--display);font-size:clamp(24px,3vw,38px);line-height:1.15;letter-spacing:-.015em}.fmotto span{display:block;margin-top:8px;font-family:var(--body);font-size:17px;letter-spacing:0;color:var(--muted)}</style>
+<footer class="foot">
+  <div class="cols">
+    <div><b>Stories</b><a href="../../../stories/">All stories</a><a href="../../../stories/#people">By starting point</a></div>
+    <div><b>Income</b><a href="../../../income/">Income paths</a><a href="../../../income/#plot">Plot my path</a></div>
+    <div><b>Skills</b><a href="../../../skills/">Skill paths</a><a href="../../../skills/#skills">Free courses</a></div>
+    <div><b>Tools</b><a href="../../../tools/">Borrow a stack</a><a href="../../../library/">The Library</a></div>
+    <div><b>AI Today</b><a href="../../../ai-today/">This week</a><a href="../../../ai-today/#shelves">Changed on our shelves</a></div>
+    <div><b>Company</b><a href="../../../about/">About us</a><a href="../../../start-here/">Start here</a><a href="../../../start-here/#status">What exists today</a><a href="../../../about/#terms">Terms and privacy</a></div>
+  </div>
+  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
+  <p class="fmotto">Be a builder, not a consumer.<span>It's not rocket science. Learn and earn.</span></p>
+  <div class="mark" aria-hidden="true">Mindlytics</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  function byId(id) { return document.getElementById(id); }
+  var btns = Array.prototype.slice.call(document.querySelectorAll("#modes button[data-mode]"));
+  var slides = Array.prototype.slice.call(document.querySelectorAll(".slide"));
+  var at = 0;
+  function show(i) {
+    at = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach(function (s, n) { s.hidden = n !== at; });
+    byId("dcount").textContent = (at + 1) + " of " + slides.length;
+  }
+  function mode(m) {
+    btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-mode") === m ? "true" : "false"); });
+    byId("see").hidden = m !== "see";
+    byId("hear").hidden = m !== "listen";
+    byId("read").hidden = m === "see";
+    if (m === "see") { show(0); byId("deck").focus(); }
+  }
+  btns.forEach(function (b) { b.addEventListener("click", function () { mode(b.getAttribute("data-mode")); }); });
+  byId("prev").addEventListener("click", function () { show(at - 1); });
+  byId("nxt").addEventListener("click", function () { show(at + 1); });
+  byId("deck").addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { show(at + 1); }
+    if (e.key === "ArrowLeft") { show(at - 1); }
+  });
+  byId("print-btn").addEventListener("click", function () { mode("read"); window.print(); });
+  var AUDIO = "media/guide.mp3";
+  if (window.fetch) {
+    fetch(AUDIO, { method: "HEAD" }).then(function (r) {
+      var type = r.headers.get("content-type") || "";
+      if (r.ok && type.indexOf("audio") === 0) {
+        var a = byId("hear-audio");
+        a.src = AUDIO;
+        a.hidden = false;
+        byId("hear-mark").className = "st pre";
+        byId("hear-mark").textContent = "Live";
+        byId("hear-line").textContent = "An AI voice reads this sample.";
+      }
+    }).catch(function () { return null; });
+  }
+  var h = (window.location.hash || "").replace("#", "");
+  if (h === "see" || h === "listen") { mode(h); }
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("wl-form");
+  if (!form) { return; }
+  var keen = document.getElementById("wl-keen");
+  var note = document.getElementById("wl-note");
+  var sec = document.getElementById("waitlist");
+  if (sec.getAttribute("data-keen")) { keen.value = sec.getAttribute("data-keen"); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-keen-pick]"), function (a) {
+    a.addEventListener("click", function () {
+      keen.value = a.getAttribute("data-keen-pick");
+      window.setTimeout(function () { keen.focus(); }, 60);
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var url = "https://mindlytics.beehiiv.com/subscribe?utm_source=mindlytics_site&utm_medium=founding_list&utm_campaign=" + encodeURIComponent(keen.value);
+    window.open(url, "_blank", "noopener");
+    note.textContent = "The sign-up opened in a new tab. Enter your email there and you are on the list.";
+  });
+})();
+</script>
+</body>
+</html>
