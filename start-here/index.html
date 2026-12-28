@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://mindlytics.xyz/start-here/">
+<title>Mindlytics in three minutes | Mindlytics</title>
+<meta name="description" content="What Mindlytics is, who it is for and what to do next, in three minutes. Five stops from a real story to your own path, with every part marked as built or planned.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet">
+<style>
+/* Same signature as the home page: framed column, hairline rails, one accent. This page's own element is the dashed path that runs down it. */
+:root{color-scheme:light;--paper:#F2F5F8;--panel:#E7ECF2;--white:#FFFFFF;--ink:#0E1B2E;--muted:#4A5A72;--line:rgba(14,27,46,.15);--night:#0C1524;--accent:#B4232C;--you:var(--accent);--story:#5F6E86;--income:#8A6200;--sun:#F2B10C;--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;--label:"Michroma","Eurostile","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin:0}
+p{margin:0}
+.frame{max-width:1180px;margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.sec{padding:76px 56px;border-bottom:1px solid var(--line)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--accent)}
+.tag::before{content:"";width:7px;height:7px;background:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn[hidden]{display:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.muted{color:var(--muted)}
+.lnk{color:var(--accent);text-underline-offset:4px}
+/* Status marks: what exists and what is planned */
+.st{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor}
+.st.pre{color:var(--accent)}.st.pre::before{background:currentColor}
+.st.old{color:var(--story)}.st.old::before{background:currentColor}
+.st.plan{color:var(--income)}
+@media (max-width:760px){.sec{padding:48px 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Mindlytics?","acceptedAnswer":{"@type":"Answer","text":"Mindlytics collects published stories of people who changed what they earn. It sets out what they learned and the tools they used, so you can plan your own path."}},
+{"@type":"Question","name":"Who is Mindlytics for?","acceptedAnswer":{"@type":"Answer","text":"People with a job, a course or a small business who want a second income or a better-paid skill, and have a few hours a week to work on it."}},
+{"@type":"Question","name":"Are the stories real?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each story comes from a named publication, with a link and a date. We summarise it in our own words and send you to the original. We have not checked anyone's records ourselves. Where the publisher says it reviewed documents, we say so."}},
+{"@type":"Question","name":"Does Mindlytics promise an income?","acceptedAnswer":{"@type":"Answer","text":"No. Each figure is what a source reported for one person. Most are revenue before costs, and every figure is marked as revenue or take-home. Your result will differ."}},
+{"@type":"Question","name":"What does Mindlytics cost?","acceptedAnswer":{"@type":"Answer","text":"Everything you can open today is free. Paid apps are planned for the Library: US$29 for one use of one app, or US$39 a month for every app. We do not discount. We give 10% extra instead."}},
+{"@type":"Question","name":"Who is behind Mindlytics?","acceptedAnswer":{"@type":"Answer","text":"Raj Singh, in Sydney. Mindlytics trades as Artigellence Augmentation Aggregator, ABN 83 988 690 362."}}
+]}
+</script>
+</head>
+<body>
+
+<style>
+.spectrum{display:flex;height:5px}
+.spectrum i{flex:1}
+.doors a{gap:10px;border-bottom:3px solid transparent}
+.doors a img{width:26px;height:26px;flex:0 0 26px}
+.doors a.t1{border-bottom-color:#0B969C}.doors a.t2{border-bottom-color:#E2952A}.doors a.t3{border-bottom-color:#57B893}.doors a.t4{border-bottom-color:#2F86D2}.doors a.t5{border-bottom-color:#6A63C2}
+.pm{display:inline-flex;align-items:center;gap:12px}
+.pm img{width:28px;height:28px;flex:0 0 28px}
+.flow{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
+.hmark{display:block;width:56px;height:56px;flex:0 0 auto}
+.hm{display:flex;align-items:center;gap:12px}
+.hm img{width:34px;height:34px;flex:0 0 34px}
+.wl{position:relative;display:flex;flex-wrap:wrap;background:var(--white);border-bottom:1px solid var(--line)}
+.wl::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#0B969C 0 20%,#57B893 20% 40%,#2F86D2 40% 60%,#6A63C2 60% 80%,#E2952A 80% 100%)}
+.wl .txt{flex:1 1 320px;padding:60px 56px 52px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.wl h2{font-size:clamp(30px,3.4vw,44px);line-height:1.08}
+.wl form{flex:1.2 1 420px;min-width:0;padding:60px 56px 52px;display:flex;flex-direction:column;gap:16px;border-left:1px solid var(--line)}
+.wl .row2{display:flex;flex-wrap:wrap;gap:12px}
+.wl .f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.wl label{font-size:14px;font-weight:600}
+.wl input,.wl select{height:48px;width:100%;border:1px solid var(--line);border-radius:2px;background:var(--paper);color:var(--ink);padding:0 12px;font:inherit;font-size:16px}
+.wl .note{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.pm{gap:8px}.pm img{width:22px;height:22px;flex-basis:22px}.plain td:last-child{overflow-wrap:anywhere}.doors a img{width:22px;height:22px;flex-basis:22px}.wl .txt{padding:44px 20px 12px}.wl form{padding:16px 20px 44px;border-left:0}}
+</style>
+<div class="spectrum" aria-hidden="true"><i style="background:#0B969C"></i><i style="background:#57B893"></i><i style="background:#2F86D2"></i><i style="background:#6A63C2"></i><i style="background:#E2952A"></i><i style="background:#DE302C;flex:0 0 5%"></i></div>
+
+<div class="frame">
+
+<style>
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 56px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:76px;height:38px;display:block}
+.brand span{font-family:var(--display);font-size:29px;font-weight:560;letter-spacing:-.025em}
+.bar nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px;font-size:16px}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{color:var(--accent)}
+.bar nav a[aria-current="page"]{color:var(--accent);text-decoration:underline;text-underline-offset:6px}
+.doors{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.doors a{flex:1 1 120px;display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 12px;border-right:1px solid var(--line);font-weight:600;font-size:16px;text-decoration:none}
+.doors a:last-child{border-right:0}
+.doors a:hover{background:var(--white);color:var(--accent)}
+@media (max-width:760px){.bar{padding:14px 20px}}
+</style>
+<header class="bar">
+  <a class="brand" href="../" aria-label="Mindlytics home">
+    <svg viewBox="0 0 76 38" aria-hidden="true"><path d="M3.69 34.58 L4.85 33.25 L6.05 31.95 L7.29 30.68 L8.55 29.45 L9.84 28.25 L11.16 27.07 L12.50 25.93 L13.85 24.81 L15.23 23.71 L16.62 22.64 L18.02 21.58 L19.43 20.54 L20.85 19.51 L22.28 18.50 L23.71 17.50 L25.14 16.50 L26.57 15.51 L28.00 14.51 L29.43 13.52 L30.85 12.52 L32.27 11.51 L33.68 10.49 L34.66 9.43 L35.16 8.07 L35.10 6.63 L34.49 5.32 L33.43 4.34 L32.07 3.84 L30.63 3.90 L29.32 4.51 L27.87 5.60 L26.44 6.74 L25.05 7.90 L23.69 9.11 L22.36 10.34 L21.06 11.60 L19.78 12.88 L18.52 14.19 L17.29 15.51 L16.08 16.86 L14.89 18.21 L13.71 19.58 L12.55 20.95 L11.40 22.34 L10.26 23.72 L9.13 25.11 L8.00 26.51 L6.87 27.90 L5.74 29.29 L4.60 30.67 L3.46 32.05 L2.31 33.42 L2.14 33.73 L2.10 34.07 L2.20 34.41 L2.42 34.69 L2.73 34.86 L3.07 34.90 L3.41 34.80 Z" fill="#0B969C" fill-opacity="0.93"/><path d="M27.97 6.38 L27.70 7.26 L27.43 8.14 L27.17 9.02 L26.93 9.90 L26.68 10.79 L26.45 11.68 L26.22 12.57 L26.01 13.46 L25.80 14.35 L25.60 15.24 L25.40 16.14 L25.22 17.04 L25.04 17.93 L24.87 18.84 L24.71 19.74 L24.56 20.64 L24.42 21.55 L24.28 22.46 L24.16 23.36 L24.04 24.28 L23.92 25.19 L23.82 26.10 L23.95 27.54 L24.62 28.82 L25.72 29.75 L27.10 30.18 L28.54 30.05 L29.82 29.38 L30.75 28.28 L31.18 26.90 L31.27 26.05 L31.38 25.20 L31.49 24.36 L31.61 23.52 L31.73 22.68 L31.87 21.84 L32.01 21.00 L32.15 20.16 L32.31 19.33 L32.47 18.49 L32.65 17.66 L32.82 16.83 L33.01 16.00 L33.20 15.18 L33.41 14.35 L33.61 13.53 L33.83 12.71 L34.05 11.89 L34.29 11.07 L34.53 10.25 L34.77 9.43 L35.03 8.62 L35.19 7.18 L34.78 5.80 L33.88 4.67 L32.62 3.97 L31.18 3.81 L29.80 4.22 L28.67 5.12 Z" fill="#57B893" fill-opacity="0.93"/><path d="M29.52 29.24 L30.51 28.52 L31.50 27.81 L32.50 27.12 L33.50 26.43 L34.52 25.76 L35.53 25.10 L36.56 24.45 L37.59 23.82 L38.63 23.19 L39.67 22.57 L40.72 21.96 L41.77 21.37 L42.83 20.78 L43.89 20.20 L44.96 19.63 L46.04 19.07 L47.11 18.51 L48.20 17.97 L49.28 17.43 L50.37 16.89 L51.47 16.37 L52.57 15.85 L53.73 15.00 L54.48 13.76 L54.70 12.33 L54.35 10.93 L53.50 9.77 L52.26 9.02 L50.83 8.80 L49.43 9.15 L48.27 9.70 L47.12 10.26 L45.98 10.84 L44.84 11.43 L43.71 12.03 L42.59 12.64 L41.48 13.26 L40.37 13.90 L39.27 14.54 L38.17 15.20 L37.08 15.86 L36.00 16.54 L34.92 17.22 L33.85 17.91 L32.79 18.62 L31.73 19.33 L30.67 20.05 L29.63 20.78 L28.58 21.51 L27.54 22.25 L26.51 23.01 L25.48 23.76 L24.58 24.75 L24.13 26.00 L24.20 27.32 L24.76 28.52 L25.75 29.42 L27.00 29.87 L28.32 29.80 Z" fill="#2F86D2" fill-opacity="0.93"/><path d="M47.49 11.32 L47.22 12.13 L46.96 12.94 L46.71 13.76 L46.47 14.57 L46.23 15.39 L46.00 16.21 L45.77 17.03 L45.56 17.85 L45.35 18.67 L45.15 19.50 L44.96 20.33 L44.77 21.15 L44.59 21.99 L44.42 22.82 L44.26 23.65 L44.10 24.49 L43.96 25.33 L43.81 26.16 L43.68 27.01 L43.56 27.85 L43.44 28.69 L43.33 29.54 L43.43 30.98 L44.08 32.27 L45.17 33.22 L46.54 33.67 L47.98 33.57 L49.27 32.92 L50.22 31.83 L50.67 30.46 L50.77 29.68 L50.88 28.90 L51.00 28.13 L51.12 27.35 L51.25 26.58 L51.38 25.81 L51.53 25.04 L51.68 24.27 L51.83 23.50 L52.00 22.74 L52.17 21.97 L52.35 21.21 L52.53 20.45 L52.72 19.69 L52.92 18.94 L53.13 18.18 L53.34 17.43 L53.56 16.67 L53.79 15.92 L54.02 15.17 L54.26 14.43 L54.51 13.68 L54.69 12.25 L54.31 10.85 L53.43 9.71 L52.18 8.99 L50.75 8.81 L49.35 9.19 L48.21 10.07 Z" fill="#6A63C2" fill-opacity="0.93"/><path d="M49.23 32.58 L50.09 31.82 L50.94 31.04 L51.79 30.26 L52.62 29.47 L53.45 28.67 L54.29 27.87 L55.12 27.06 L55.95 26.25 L56.79 25.45 L57.64 24.64 L58.49 23.85 L59.35 23.06 L60.23 22.28 L61.12 21.52 L62.03 20.77 L62.95 20.04 L63.88 19.33 L64.84 18.65 L65.82 17.99 L66.81 17.36 L67.83 16.77 L68.87 16.21 L69.11 16.02 L69.26 15.75 L69.30 15.44 L69.21 15.13 L69.02 14.89 L68.75 14.74 L68.44 14.70 L68.13 14.79 L67.07 15.33 L65.99 15.85 L64.91 16.36 L63.82 16.86 L62.73 17.36 L61.64 17.85 L60.54 18.34 L59.44 18.84 L58.34 19.34 L57.24 19.84 L56.14 20.36 L55.05 20.89 L53.96 21.44 L52.88 22.01 L51.81 22.59 L50.75 23.20 L49.71 23.83 L48.68 24.49 L47.67 25.18 L46.68 25.89 L45.71 26.64 L44.77 27.42 L43.96 28.47 L43.60 29.75 L43.77 31.07 L44.42 32.23 L45.47 33.04 L46.75 33.40 L48.07 33.23 Z" fill="#E2952A" fill-opacity="0.93"/><circle cx="69.2" cy="7.2" r="4.5" fill="#DE302C"/></svg>
+    <span>Mindlytics</span></a>
+  <nav aria-label="Main">
+    <a href="../#about">About</a>
+    <a href="../library/">The Library</a>
+    <a href="./" aria-current="page">Start here</a>
+    <a class="btn fill" href="../#ask" style="min-height:44px;padding:0 20px" aria-label="Ask Mindlytics">Ask</a>
+  </nav>
+</header>
+<nav class="doors" aria-label="Five doors">
+  <a class="t1" href="../stories/"><img src="../marks/stories.svg" alt="" width="26" height="26">Stories</a>
+  <a class="t2" href="../income/"><img src="../marks/income.svg" alt="" width="26" height="26">Income</a>
+  <a class="t3" href="../skills/"><img src="../marks/skills.svg" alt="" width="26" height="26">Skills</a>
+  <a class="t4" href="../#doors"><img src="../marks/tools.svg" alt="" width="26" height="26">Tools</a>
+  <a class="t5" href="../#doors"><img src="../marks/ai-today.svg" alt="" width="26" height="26">AI Today</a>
+</nav>
+
+<style>
+.open{display:flex;flex-wrap:wrap;gap:48px 56px;padding-top:64px;align-items:center}
+.open .copy{flex:1 1 420px;max-width:560px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.open h1{font-size:clamp(42px,5.4vw,72px);line-height:1;letter-spacing:-.03em;font-weight:350}
+.open .lede{font-size:20px;color:var(--muted);max-width:30em}
+.open .acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.open .map{flex:1 1 420px;min-width:0}
+.open .map svg{width:100%;height:auto;display:block;font-family:var(--body)}
+</style>
+<section class="sec open" id="top">
+  <div class="copy">
+    <span class="tag">Start here</span>
+    <h1>Mindlytics in three minutes</h1>
+    <p class="lede">Real stories of people who started where you are. What they earn now, what they learned and the tools they used. Then your own path.</p>
+    <div class="acts">
+      <a class="btn fill" href="#path">Read it</a>
+      <a class="btn" href="#listen" id="listen-jump" hidden>Listen instead</a>
+      <span class="muted">About 3 minutes</span>
+    </div>
+  </div>
+  <div class="map">
+    <svg viewBox="0 0 560 360" role="img" aria-label="A dashed path climbs through five stops: Story, Income, Your gap, Skills and Tools. It starts at a ringed dot marked You are here and ends at a gold ring marked The income you want.">
+      <g stroke="rgba(14,27,46,.14)" stroke-width="1"><line x1="40" y1="320" x2="540" y2="320"/><line x1="40" y1="30" x2="40" y2="320"/></g>
+      <path d="M52 300 C 120 292, 150 262, 190 240 S 270 196, 300 176 S 370 130, 410 108 S 480 70, 520 52" fill="none" style="stroke:var(--you)" stroke-width="2.4" stroke-dasharray="7 7"/>
+      <circle cx="52" cy="300" r="6" style="fill:var(--you)"/><circle cx="52" cy="300" r="13" fill="none" style="stroke:var(--you)" stroke-width="1"/>
+      <g style="fill:var(--paper);stroke:var(--you)" stroke-width="2"><circle cx="118" cy="286" r="7"/><circle cx="208" cy="230" r="7"/><circle cx="300" cy="176" r="7"/><circle cx="392" cy="118" r="7"/><circle cx="470" cy="76" r="7"/></g>
+      <g fill="#0E1B2E" font-size="15" font-weight="600"><text x="132" y="310">Story</text><text x="224" y="254">Income</text><text x="316" y="200">Your gap</text><text x="408" y="142">Skills</text><text x="486" y="100">Tools</text></g>
+      <text x="44" y="262" style="fill:var(--you)" font-size="14" font-weight="600">You are here</text>
+      <circle cx="520" cy="52" r="10" fill="none" style="stroke:var(--sun)" stroke-width="2.6"/><circle cx="520" cy="52" r="3.6" style="fill:var(--sun)"/>
+      <text x="504" y="30" fill="#4A5A72" font-size="14" text-anchor="end">The income you want</text>
+    </svg>
+  </div>
+</section>
+
+<style>
+.pathsec{display:flex;flex-wrap:wrap;padding:0}
+.pathsec .intro{flex:1 1 300px;padding:76px 56px;border-right:1px solid var(--line)}
+.pathsec .intro .stick{position:sticky;top:32px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.pathsec h2,.plain h2,.qa h2,.next h2{font-size:clamp(32px,3.6vw,46px);line-height:1.08}
+.road{flex:2 1 520px;min-width:0;padding:76px 56px 64px}
+.path{position:relative;padding-left:52px;list-style:none;margin:0}
+.path>li:not(:last-child)::after{content:"";position:absolute;left:-42px;top:27px;bottom:-1px;border-left:2px dashed var(--accent)}
+.path>li{position:relative;padding-bottom:46px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.path>li:last-child{padding-bottom:0}
+.path>li::before{content:"";position:absolute;left:-49px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:2px solid var(--accent);box-shadow:0 0 0 6px var(--paper)}
+.path>li.here::before{background:var(--accent);box-shadow:0 0 0 4px var(--paper),0 0 0 5px var(--accent),0 0 0 9px var(--paper)}
+.path>li.goal::before{border:2.6px solid var(--sun);background:radial-gradient(circle,var(--sun) 0 3px,var(--paper) 3.5px);box-shadow:0 0 0 6px var(--paper)}
+.path .where{font-size:14px;font-weight:600;color:var(--accent)}
+.path .goal .where{color:var(--income)}
+.path h3{font-size:30px;line-height:1.12}
+.path p{max-width:34em;color:var(--muted)}
+.path .row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.eg{width:100%;max-width:620px;margin-top:8px;background:var(--white);border:1px solid var(--line);padding:18px 20px;font-size:15px;line-height:1.5}
+.eg .k{font-family:var(--label);font-size:11px;letter-spacing:.08em;color:var(--story);margin-bottom:10px}
+.eg dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px 22px}
+.eg dl div{display:flex;flex-direction:column;gap:2px}
+.eg dt{color:var(--muted)}.eg dd{margin:0}
+@media (max-width:760px){.pathsec .intro{padding:48px 20px 8px;border-right:0}.pathsec .intro .stick{position:static}.road{padding:32px 20px 48px}.path{padding-left:40px}.path>li::before{left:-37px}.path>li:not(:last-child)::after{left:-30px}.path h3{font-size:26px}}
+</style>
+<section class="sec pathsec" id="path">
+  <div class="intro">
+    <div class="stick">
+      <span class="tag">The path</span>
+      <h2>Five stops, in this order</h2>
+      <p class="muted">Each stop leads to the next. You begin with one person's story and finish with a plan sized to your hours.</p>
+      <p class="muted">Every stop is marked with what exists today.</p>
+    </div>
+  </div>
+  <div class="road">
+    <ol class="path">
+      <li class="here">
+        <span class="where">You are here</span>
+        <p>A job, a course or a small business. A few hours a week. An income you would like to reach.</p>
+      </li>
+      <li>
+        <div class="row"><img src="../marks/stories.svg" alt="" width="30" height="30"><span class="where">Stop 1 · Story</span><span class="st pre">Live</span></div>
+        <h3>Start with someone like you</h3>
+        <p>Stories are filed by the work people began in, so you find the ones closest to yours. Each links to where it was published, with the date.</p>
+        <div class="eg">
+          <div class="k">A story from the first ten</div>
+          <dl>
+            <div><dt>Who</dt><dd>Kayli Robles, 26</dd></div>
+            <div><dt>Started from</dt><dd>An accounting job she lost without warning</dd></div>
+            <div><dt>What she did</dt><dd>Opened a bookkeeping firm on the side and earned a QuickBooks certification</dd></div>
+            <div><dt>Reported income</dt><dd>About US$2,800 a month in revenue. About US$1,977 after expenses.</dd></div>
+            <div><dt>Source</dt><dd><a class="lnk" href="https://www.entrepreneur.com/side-hustle/at-age-26-she-helps-people-run-their-businesses-with-a-side-hustle-that-brings-in-2800-a-month" rel="noopener">Entrepreneur, 24 July 2026</a></dd></div>
+          </dl>
+        </div>
+      </li>
+      <li>
+        <div class="row"><img src="../marks/income.svg" alt="" width="30" height="30"><span class="where">Stop 2 · Income</span><span class="st pre">Live</span></div>
+        <h3>See what the work pays</h3>
+        <p>Income appears the way the source gives it, marked as revenue or take-home. It is one person's result and never a promise.</p>
+      </li>
+      <li>
+        <div class="row"><img src="../marks/pinpoint.svg" alt="" width="30" height="30"><span class="where">Stop 3 · Your gap</span><span class="st plan">Planned</span></div>
+        <h3>Measure your gap</h3>
+        <p>You give three facts: your work today, the hours you have and the income you want. The gap is what sits between them.</p>
+      </li>
+      <li>
+        <div class="row"><img src="../marks/skills.svg" alt="" width="30" height="30"><span class="where">Stop 4 · Skills</span><span class="st pre">Live</span></div>
+        <h3>Learn the next skill, not every skill</h3>
+        <p>The first skill to learn, then the one after it, sized to your hours. Free courses come first.</p>
+      </li>
+      <li>
+        <div class="row"><img src="../marks/tools.svg" alt="" width="30" height="30"><span class="where">Stop 5 · Tools</span><span class="st plan">Planned</span></div>
+        <h3>Pick a few tools</h3>
+        <p>Chosen for the job in front of you, free tier first. Affiliate links are disclosed and never decide a pick.</p>
+      </li>
+      <li class="goal">
+        <span class="where">The income you want</span>
+        <p>Six checkpoints mark the way: week 1, month 1, month 3, month 6, year 1 and year 3. AI Today keeps each stop current as tools and jobs change.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.ways{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.ways>div{flex:1 1 240px;padding:30px 56px 32px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.ways>div:last-child{border-right:0}
+.ways b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:-.01em}
+.ways a{font-size:15px}
+.wayshead{padding:56px 56px 28px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.wayshead h2{font-size:clamp(28px,3vw,38px);line-height:1.1}
+@media (max-width:760px){.ways>div{padding:22px 20px}.wayshead{padding:44px 20px 22px}}
+</style>
+<div class="wayshead">
+  <span class="tag">Three engines</span>
+  <h2>Three ways onto the path</h2>
+</div>
+<div class="ways">
+  <div><img src="../marks/podcast-recall.svg" alt="" width="56" height="56"><b>Podcast recall</b><span class="muted">Describe what you half remember from an episode. Find the moment.</span><span class="st plan">Planned</span><a class="lnk" href="../stories/#recall">See the design on the Stories tab</a></div>
+  <div><img src="../marks/bloomscroll.svg" alt="" width="56" height="56"><b>Bloomscroll</b><span class="muted">Tell us your minutes. Spend them on purpose.</span><span class="st plan">Planned</span><a class="lnk" href="../skills/#bloomscroll">Try the planner on the Skills tab</a></div>
+  <div><img src="../marks/pinpoint.svg" alt="" width="56" height="56"><b>Pinpoint</b><span class="muted">Your situation in, your plan out.</span><span class="st pre">Live</span><a class="lnk" href="../income/#pinpoint">Open a sample plan on the Income tab</a></div>
+</div>
+
+<style>
+.plain{display:flex;flex-wrap:wrap;padding:0}
+.plain .txt{flex:1 1 300px;padding:76px 56px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.plain .tbl{flex:2 1 520px;min-width:0;padding:44px 56px 52px}
+.plain table{width:100%;border-collapse:collapse;font-size:16px}
+.plain th{text-align:left;font-family:var(--label);font-size:11px;letter-spacing:.08em;font-weight:400;color:var(--muted);padding:0 16px 12px 0}
+.plain td{padding:15px 16px 15px 0;border-top:1px solid var(--line);vertical-align:top}
+.plain td:first-child{font-weight:600}
+.plain td:last-child{color:var(--muted);padding-right:0}
+.key{display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--muted)}
+.key span{display:flex;gap:10px;align-items:baseline}
+@media (max-width:760px){.plain .txt{padding:48px 20px 20px;border-right:0}.plain .tbl{padding:20px 20px 44px}.plain table{font-size:15px}.plain td,.plain th{padding-right:10px}}
+</style>
+<img class="flow" src="../marks/flow.svg" alt="" width="1180" height="130">
+<section class="sec plain" id="status">
+  <div class="txt">
+    <span class="tag">Plain status</span>
+    <h2>What exists today, and what is planned</h2>
+    <p class="muted">Nothing here is described as finished unless you can open it.</p>
+    <div class="key">
+      <span><span class="st pre">Live</span> Built in the new look. Open it now.</span>
+      <span><span class="st old">Earlier build</span> On the earlier site, to be rebuilt.</span>
+      <span><span class="st plan">Planned</span> Not built yet.</span>
+    </div>
+  </div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th scope="col">Part</th><th scope="col">Status</th><th scope="col">Where</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pm"><img src="../marks/home.svg" alt="" width="28" height="28">Home page</span></td><td><span class="st pre">Live</span></td><td><a class="lnk" href="../">mindlytics.xyz</a></td></tr>
+        <tr><td><span class="pm"><img src="../marks/start-here.svg" alt="" width="28" height="28">Start here</span></td><td><span class="st pre">Live</span></td><td>This page</td></tr>
+        <tr><td><span class="pm"><img src="../marks/stories.svg" alt="" width="28" height="28">Stories</span></td><td><span class="st pre">Live</span></td><td><a class="lnk" href="../stories/">mindlytics.xyz/stories</a>. Ten people, six companies.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/podcast-recall.svg" alt="" width="28" height="28">Podcast recall</span></td><td><span class="st plan">Planned</span></td><td>The design is on the <a class="lnk" href="../stories/#recall">Stories tab</a>. The search is not connected yet.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/skills.svg" alt="" width="28" height="28">Skills</span></td><td><span class="st pre">Live</span></td><td><a class="lnk" href="../skills/">mindlytics.xyz/skills</a>. Twelve skills, one checked course each.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/bloomscroll.svg" alt="" width="28" height="28">Bloomscroll</span></td><td><span class="st plan">Planned</span></td><td>The planner is on the Skills tab. The feed is not connected yet.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/income.svg" alt="" width="28" height="28">Income</span></td><td><span class="st pre">Live</span></td><td><a class="lnk" href="../income/">mindlytics.xyz/income</a>. Ten reports, eight kinds of work.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/pinpoint.svg" alt="" width="28" height="28">Pinpoint</span></td><td><span class="st pre">Live</span></td><td>Eleven sample plans on the Income tab. It does not read your situation yet.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/plot-my-path.svg" alt="" width="28" height="28">Plot my path</span></td><td><span class="st plan">Planned</span></td><td>The form is on the <a class="lnk" href="../income/#plot">Income tab</a>. The engine is not connected.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/ask.svg" alt="" width="28" height="28">Ask Mindlytics</span></td><td><span class="st plan">Planned</span></td><td>Answers are not connected.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/library.svg" alt="" width="28" height="28">The Library</span></td><td><span class="st pre">Live</span></td><td><a class="lnk" href="../library/">mindlytics.xyz/library</a>. Each app is marked on its own row.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/ai-today.svg" alt="" width="28" height="28">AI Today</span></td><td><span class="st plan">Planned</span></td><td>Checked and dated updates.</td></tr>
+        <tr><td><span class="pm"><img src="../marks/listen.svg" alt="" width="28" height="28">Narration of this page</span></td><td><span class="st plan" id="listen-status">Planned</span></td><td id="listen-where">To be recorded.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<style>
+.qa{padding:0}
+.qa .head{padding:76px 56px 44px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.qa .grid{display:flex;flex-wrap:wrap;border-top:1px solid var(--line)}
+.qa .q{flex:1 1 420px;padding:30px 56px 36px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.qa .q:nth-child(even){border-right:0}
+.qa .q:nth-last-child(-n+2){border-bottom:0}
+.qa h3{font-size:25px;line-height:1.15}
+.qa .q p{color:var(--muted);max-width:32em}
+@media (max-width:1000px){.qa .q{border-right:0}.qa .q:nth-last-child(2){border-bottom:1px solid var(--line)}}
+@media (max-width:760px){.qa .head{padding:48px 20px 28px}.qa .q{padding:24px 20px 28px}}
+</style>
+<section class="sec qa" id="questions">
+  <div class="head">
+    <span class="tag">Six straight questions</span>
+    <h2>Asked plainly, answered plainly</h2>
+  </div>
+  <div class="grid">
+    <div class="q"><h3>What is Mindlytics?</h3><p>It collects published stories of people who changed what they earn. It sets out what they learned and the tools they used, so you can plan your own path.</p></div>
+    <div class="q"><h3>Who is it for?</h3><p>People with a job, a course or a small business who want a second income or a better-paid skill, and have a few hours a week to work on it.</p></div>
+    <div class="q"><h3>Are the stories real?</h3><p>Yes. Each one comes from a named publication, with a link and a date. We summarise it in our own words and send you to the original. We have not checked anyone's records ourselves. Where the publisher says it reviewed documents, we say so.</p></div>
+    <div class="q"><h3>Do you promise an income?</h3><p>No. Each figure is what a source reported for one person. Most are revenue before costs, and every figure is marked as revenue or take-home. Your result will differ.</p></div>
+    <div class="q"><h3>What does it cost?</h3><p>Everything you can open today is free. Paid apps are planned for the Library: US$29 for one use of one app, or US$39 a month for every app. We do not discount. We give 10% extra instead.</p></div>
+    <div class="q"><h3>Who is behind it?</h3><p>Raj Singh, in Sydney. Mindlytics trades as Artigellence Augmentation Aggregator, ABN 83 988 690 362. Write to <a class="lnk" href="mailto:raj@artigellence.com">raj@artigellence.com</a>.</p></div>
+  </div>
+</section>
+<section class="wl" id="waitlist" data-keen="all">
+  <div class="txt">
+    <span class="tag">Founding list</span>
+    <h2>Be first when it opens</h2>
+    <p class="muted">Leave your email and say what you want most. That tells us what to build first. Founding members get 10% extra on everything they buy, for life.</p>
+  </div>
+  <form id="wl-form" novalidate>
+    <div class="row2">
+      <div class="f"><label for="wl-email">Your email</label><input id="wl-email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+      <div class="f"><label for="wl-keen">I want this most</label><select id="wl-keen"><option value="all">Everything Mindlytics</option><option value="pinpoint">Pinpoint: a plan tailored to me</option><option value="podcast-recall">Podcast recall</option><option value="bloomscroll">Bloomscroll</option><option value="tailored-guides">Tailored guides and downloads</option><option value="check-my-idea">Check my idea</option><option value="where-do-i-stand">Where do I stand today?</option><option value="plot-my-path">Plot my path</option><option value="ask">Ask Mindlytics</option><option value="membership">Library membership</option></select></div>
+    </div>
+    <div><button class="btn fill" type="submit">Join the founding list</button></div>
+    <p class="note" id="wl-note" aria-live="polite">Free. No card. The signup opens on Beehiiv, where you confirm your email.</p>
+  </form>
+</section>
+
+</div>
+
+<style>
+.night{background:var(--night);color:#fff}
+.night .in{max-width:1180px;margin:0 auto;padding:80px 56px;display:flex;flex-wrap:wrap;gap:36px 72px;align-items:center;border-left:1px solid rgba(255,255,255,.14);border-right:1px solid rgba(255,255,255,.14)}
+.night h2{flex:1 1 340px;font-size:clamp(34px,4vw,52px);line-height:1.05;font-weight:350}
+.night .pl{flex:1 1 360px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.night .pl p{color:#B8C4D4}
+.night .pl b{color:#fff;font-weight:600}
+.night audio{width:100%;max-width:460px}
+.night audio[hidden]{display:none}
+.night .st.plan{color:#F2B10C}
+.night .st.pre{color:#fff}
+@media (max-width:760px){.night .in{padding:56px 20px}}
+</style>
+<section class="night" id="listen">
+  <div class="in">
+    <h2>Prefer to listen?</h2>
+    <div class="pl">
+      <span class="st plan" id="listen-mark">Planned</span>
+      <p id="listen-line"><b>The narration is not recorded yet.</b> It will follow this page stop by stop, in about three minutes, with an AI voice.</p>
+      <audio id="listen-audio" controls preload="none" hidden></audio>
+    </div>
+  </div>
+</section>
+
+<div class="frame">
+
+<style>
+.next{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.next .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+</style>
+<section class="sec next" id="next">
+  <span class="tag">One next step</span>
+  <h2>Find a story that starts where you are</h2>
+  <p class="muted" style="max-width:520px">Go back to the home page and choose the door that fits today.</p>
+  <div class="acts">
+    <a class="btn fill" href="../stories/">Read the stories</a>
+    <a class="btn" href="../#top">Plot my path</a>
+  </div>
+</section>
+
+<style>
+.foot{padding:56px 56px 0;overflow:hidden}
+.cols{display:flex;flex-wrap:wrap;gap:30px 36px;font-size:15px}
+.cols div{flex:1 1 130px;display:flex;flex-direction:column;gap:9px}
+.cols b{font-weight:600}
+.cols a{color:var(--muted);text-decoration:none}
+.cols a:hover{color:var(--accent)}
+.base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.mark{font-family:var(--display);font-weight:300;font-size:clamp(84px,17vw,210px);line-height:.9;letter-spacing:-.04em;color:rgba(14,27,46,.06);text-align:center;margin:24px 0 -0.12em;user-select:none;white-space:nowrap}
+@media (max-width:760px){.foot{padding:44px 20px 0}}
+</style>
+<footer class="foot">
+  <div class="cols">
+    <div><b>Stories</b><a href="../stories/">All stories</a><a href="../stories/#people">By starting point</a></div>
+    <div><b>Income</b><a href="../income/">Income paths</a><a href="../#top">Plot my path</a></div>
+    <div><b>Skills</b><a href="../skills/">Skill paths</a><a href="../skills/#skills">Free courses</a></div>
+    <div><b>Tools</b><a href="../#doors">Find a tool</a><a href="../library/">The Library</a></div>
+    <div><b>AI Today</b><a href="../#today">This week</a><a href="../#today">What changed</a></div>
+    <div><b>Company</b><a href="../#about">About us</a><a href="./">Start here</a><a href="#status">What exists today</a><a href="../classic/#legal">Terms and privacy</a></div>
+  </div>
+  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
+  <div class="mark" aria-hidden="true">Mindlytics</div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+  function byId(id) { return document.getElementById(id); }
+
+  /* Narration: stays marked as planned until the audio file is on the site */
+  var AUDIO = "media/mindlytics-in-3-minutes.mp3";
+  function showAudio() {
+    var a = byId("listen-audio");
+    a.src = AUDIO;
+    a.hidden = false;
+    byId("listen-jump").hidden = false;
+    byId("listen-mark").className = "st pre";
+    byId("listen-mark").textContent = "Live";
+    byId("listen-line").textContent = "2 minutes 42 seconds. It follows this page stop by stop. The narration is an AI voice, not a recording of Raj.";
+    byId("listen-status").className = "st pre";
+    byId("listen-status").textContent = "Live";
+    byId("listen-where").textContent = "In the Listen section of this page.";
+  }
+  if (window.fetch) {
+    fetch(AUDIO, { method: "HEAD" }).then(function (r) {
+      var type = r.headers.get("content-type") || "";
+      if (r.ok && type.indexOf("audio") === 0) { showAudio(); }
+    }).catch(function () { return null; });
+  }
+})();
+</script>
+<script>
+(function () {
+  "use strict";
+  var form = document.getElementById("wl-form");
+  if (!form) { return; }
+  var email = document.getElementById("wl-email");
+  var keen = document.getElementById("wl-keen");
+  var note = document.getElementById("wl-note");
+  var sec = document.getElementById("waitlist");
+  if (sec.getAttribute("data-keen")) { keen.value = sec.getAttribute("data-keen"); }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-keen-pick]"), function (a) {
+    a.addEventListener("click", function () {
+      keen.value = a.getAttribute("data-keen-pick");
+      window.setTimeout(function () { email.focus(); }, 60);
+    });
+  });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+      note.textContent = "Please enter a valid email address.";
+      email.focus();
+      return;
+    }
+    var url = "https://mindlytics.beehiiv.com/subscribe?email=" + encodeURIComponent(v) + "&utm_source=mindlytics_site&utm_medium=founding_list&utm_campaign=" + encodeURIComponent(keen.value);
+    window.open(url, "_blank", "noopener");
+    note.textContent = "The signup opened in a new tab. Confirm there and you are on the list.";
+  });
+})();
+</script>
+</body>
+</html>

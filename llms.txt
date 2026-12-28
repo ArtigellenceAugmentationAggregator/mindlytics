@@ -1,15 +1,32 @@
 # Mindlytics
 
-> Mindlytics (https://mindlytics.xyz) is a podcast moment-recall and planning engine from Sydney, Australia. Describe a podcast moment you half-remember — it finds the exact episode and timestamp across YouTube, Spotify and Apple Podcasts, then turns it into a personalised income, tools and skills roadmap (week 1 to year 3). It also includes Bloomscroll, a time-budget feed designer: state the minutes you have, split them across topics, receive a sequenced feed ranked by real public engagement.
+> Mindlytics collects published, sourced stories of people who changed what they earn. It sets out what they reported earning, what they learned and the tools they used, so a visitor can plan their own path. Built in Sydney, Australia, by Raj Singh.
 
-## Key facts
-- Two moats: (1) podcast moment search with Read/Listen/Watch output and minutes filters; (2) Bloomscroll time-budget feed designer.
-- Positioning: "the only one that turns the moment into a plan." Related tools (Snipd, Flect AI, Tapesearch) stop at capture or timestamp; Mindlytics adds the plan layer.
-- Free today. Planned prices (reset 28 December 2026, nothing on sale yet): US$29 for one use of one app; US$39 a month for every app in the Library; teams US$35 a seat a month. No discounts; founding members get 10% extra for life.
-- 25 input languages (15 world + 10 Indian). Multimodal in and out. Browser-only; nothing stored; no ad trackers.
-- Honest-data policy: engagement counts shown only where a real public source exists, dated; income shown as ranges, never promises.
-- Sister product: https://tools.mindlytics.xyz — situation-first roadmap engine on the same underlying engine.
-- Operator: Raj Singh, Artigellence Augmentation Aggregator, ABN 83 988 690 362, Sydney. Contact: raj@artigellence.com
+Last updated: 28 December 2026.
 
 ## Pages
-- https://mindlytics.xyz/ : main site (search, bloomscroll, roadmap, pricing, FAQ, legal)
+- [Home](https://mindlytics.xyz/): what Mindlytics is and the five tabs.
+- [Start here](https://mindlytics.xyz/start-here/): Mindlytics in three minutes, and a plain list of what is live and what is planned.
+- [Stories](https://mindlytics.xyz/stories/): ten sourced stories of people, and six company stories. Every figure links to its source.
+- [Income](https://mindlytics.xyz/income/): the ten reported incomes side by side, eight kinds of work, and eleven sample plans.
+- [Skills](https://mindlytics.xyz/skills/): twelve skills, one course each, with the provider's stated length, level and cost.
+- [The Library](https://mindlytics.xyz/library/): every app and its status.
+
+## What is live and what is planned
+- Live: the pages above.
+- Planned, not built: Podcast recall (find a moment from a podcast), Bloomscroll feed, Pinpoint tailored plans, Plot my path, Ask Mindlytics, the Tools tab and the AI Today tab.
+
+## Prices
+- Everything open today is free.
+- Planned, not on sale yet: US$29 for one use of one app; US$39 a month for Library membership; US$35 a seat a month for teams. No discounts. Founding members get 10% extra.
+
+## Rules the site follows
+- Every story has a named source and a date. Income is shown as the source states it.
+- Educational only. Not financial, legal, tax or career advice. One person's result is never a promise.
+
+## Contact
+- raj@artigellence.com
+- Mindlytics trades as Artigellence Augmentation Aggregator, ABN 83 988 690 362.
+
+## Earlier site
+- The earlier Mindlytics page is kept at https://mindlytics.xyz/classic/ for reference.
