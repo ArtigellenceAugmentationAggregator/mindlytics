@@ -172,6 +172,27 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 .eg dt{color:var(--muted)}.eg dd{margin:0}
 @media (max-width:760px){.pathsec .intro{padding:48px 20px 8px;border-right:0}.pathsec .intro .stick{position:static}.road{padding:32px 20px 48px}.path{padding-left:40px}.path>li::before{left:-37px}.path>li:not(:last-child)::after{left:-30px}.path h3{font-size:26px}}
 </style>
+<style>
+.bhd{padding:44px 56px 22px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;border-bottom:1px solid var(--line)}
+.bhd h2{font-size:clamp(28px,3.2vw,40px);line-height:1.08}
+.brow{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.bc{padding:28px 28px 30px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:9px;align-items:flex-start;text-decoration:none;color:var(--ink);background:var(--white);box-shadow:inset 0 5px 0 var(--c);min-width:0}
+.bc:last-child{border-right:0}
+.bc:hover{background:var(--paper)}
+.bc img{width:44px;height:44px}
+.bc b{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.15;letter-spacing:-.01em}
+.bc span{font-size:15px;color:var(--muted)}
+.bc .go{color:var(--accent);font-weight:600;box-shadow:inset 0 -1px 0 var(--accent);margin-top:auto}
+@media (max-width:1000px){.brow{grid-template-columns:repeat(2,1fr)}.bc{border-bottom:1px solid var(--line)}.bc:nth-child(2n){border-right:0}}
+@media (max-width:560px){.bhd{padding:36px 20px 18px}.brow{grid-template-columns:1fr}.bc{padding:22px 20px 24px;border-right:0}}
+</style>
+<div class="bhd" id="brought">
+  <span class="tag">New here?</span>
+  <h2>Pick what brought you</h2>
+  <p class="muted">One tap takes you to the part built for it.</p>
+</div>
+<div class="brow"><a class="bc" href="../stories/#recall" style="--c:#0B969C"><img src="../marks/podcast-recall.svg" alt="" width="44" height="44"><b>I heard something and forgot it</b><span>A line from a podcast, on a run or a drive. See how finding it will work.</span><span class="go">Podcast recall</span><span class="st plan">Planned</span></a><a class="bc" href="../skills/#bloomscroll" style="--c:#57B893"><img src="../marks/bloomscroll.svg" alt="" width="44" height="44"><b>I have minutes to spend well</b><span>A commute, a queue, a break. Plan a feed that fits the time you have.</span><span class="go">Bloomscroll</span><span class="st pre">The planner works</span></a><a class="bc" href="../income/#pinpoint" style="--c:#E2952A"><img src="../marks/pinpoint.svg" alt="" width="44" height="44"><b>I want to turn learning into income</b><span>Pick the situation closest to yours and read a sample plan, week 1 to year 3.</span><span class="go">Pinpoint</span><span class="st pre">Sample plans live</span></a><a class="bc" href="#path" style="--c:#6A63C2"><img src="../marks/start-here.svg" alt="" width="44" height="44"><b>Just show me around</b><span>The five stops, top to bottom, in about three minutes.</span><span class="go">The five stops</span><span class="st pre">On this page</span></a></div>
+
 <section class="sec pathsec" id="path">
   <div class="intro">
     <div class="stick">
