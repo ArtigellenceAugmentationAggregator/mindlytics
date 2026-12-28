@@ -41,28 +41,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 </head>
 <body>
 
-<style>
-.strip{background:var(--night);color:#C9D3E0;font-size:13px}
-.strip .in{max-width:1180px;margin:0 auto;padding:8px 56px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px}
-.strip .grp{display:flex;flex-wrap:wrap;gap:4px 24px}
-.strip b{font-weight:500;color:#fff}
-@media (max-width:760px){.strip .in{padding:8px 20px}}
-</style>
-<div class="strip">
-  <div class="in">
-    <div class="grp">
-      <span>Sydney <b id="clk-syd"></b></span>
-      <span>Mumbai <b id="clk-bom"></b></span>
-      <span>London <b id="clk-lon"></b></span>
-      <span>New York <b id="clk-nyc"></b></span>
-    </div>
-    <div class="grp">
-      <span>Preview, not yet public</span>
-      <span>Links checked 28 December 2026</span>
-    </div>
-  </div>
-</div>
-
 <div class="frame">
 
 <style>
@@ -89,7 +67,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     <a href="../#about">About</a>
     <a href="../library/">The Library</a>
     <a href="../start-here/">Start here</a>
-    <a class="btn fill" href="../#ask" style="min-height:44px;padding:0 20px">Ask Mindlytics</a>
+    <a class="btn fill" href="../#ask" style="min-height:44px;padding:0 20px" aria-label="Ask Mindlytics">Ask</a>
   </nav>
 </header>
 <nav class="doors" aria-label="Five doors">
@@ -437,7 +415,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
     <div><b>AI Today</b><a href="../#today">This week</a><a href="../#today">What changed</a></div>
     <div><b>Company</b><a href="../#about">About us</a><a href="../start-here/">Start here</a><a href="../start-here/#status">What exists today</a></div>
   </div>
-  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
+  <div class="base"><span>© 2026 Mindlytics. Sydney, Australia. Preview, not yet public.</span><span>Educational only. Income figures come from the sources named and are not promises.</span></div>
   <div class="mark" aria-hidden="true">Mindlytics</div>
 </footer>
 
@@ -447,20 +425,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 (function () {
   "use strict";
   function byId(id) { return document.getElementById(id); }
-
-  /* Clocks */
-  var zones = [["clk-syd", "Australia/Sydney"], ["clk-bom", "Asia/Kolkata"], ["clk-lon", "Europe/London"], ["clk-nyc", "America/New_York"]];
-  function tick() {
-    var now = new Date();
-    zones.forEach(function (z) {
-      var el = byId(z[0]);
-      if (!el) { return; }
-      try { el.textContent = new Intl.DateTimeFormat("en-AU", { timeZone: z[1], hour: "numeric", minute: "2-digit" }).format(now); }
-      catch (e) { el.textContent = ""; }
-    });
-  }
-  tick();
-  setInterval(tick, 30000);
 
   /* Where did you start: matching stories move to the top */
   var list = byId("people-list");
